@@ -124520,3 +124520,134 @@ Genres: Casual, Indie, Simulation
 Link: https://store.steampowered.com/app/4199600
 ==================================================
 
+
+--- Run: 2026-11-28 21:56:26 --- (16 new game(s) found)
+
+==================================================
+Name: Cat Fight
+Release Date: Nov 28, 2026
+Price: $11.24 (-25%, was $14.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5534530
+==================================================
+
+==================================================
+Name: ANU: Tablets of Thoth
+Release Date: Nov 28, 2026
+Price: $11.99 (-40%, was $19.99)
+Genres: Action, Adventure
+Link: https://store.steampowered.com/app/4259950
+==================================================
+
+==================================================
+Name: Yarn-Ball!
+Release Date: Nov 28, 2026
+Price: Free to Play
+Genres: Action, Adventure, Casual, Indie, Simulation, Strategy, Free To Play
+Link: https://store.steampowered.com/app/4417600
+==================================================
+
+==================================================
+Name: Card Sweeper
+Release Date: Nov 28, 2026
+Price: $2.39 (-20%, was $2.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5389830
+==================================================
+
+==================================================
+Name: Culinary Conquest
+Release Date: Nov 28, 2026
+Price: $1.19 (-40%, was $1.99)
+Genres: Action, Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/4552390
+==================================================
+
+==================================================
+Name: Console Shop Simulator
+Release Date: Nov 28, 2026
+Price: $14.39 (-10%, was $15.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/3425460
+==================================================
+
+==================================================
+Name: Golf: The Journey - Career Sim
+Release Date: Nov 28, 2026
+Price: $14.99 (-40%, was $24.99)
+Genres: Simulation, Sports
+Link: https://store.steampowered.com/app/5342570
+==================================================
+
+==================================================
+Name: GoopUpClassic
+Release Date: Nov 28, 2026
+Price: $1.39 (-30%, was $1.99)
+Genres: Action, Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/3582480
+==================================================
+
+==================================================
+Name: Please Do Not Call It a Trash Game Streamer: HAPPY NANARU
+Release Date: Nov 28, 2026
+Price: $2.70 (-10%, was $3.00)
+Genres: Indie, Simulation
+Link: https://store.steampowered.com/app/1651240
+==================================================
+
+==================================================
+Name: Horny Orc Alchemist 🧪🔞
+Release Date: Nov 28, 2026
+Price: $8.99 (-40%, was $14.99)
+Genres: Adventure, Casual, Simulation
+Link: https://store.steampowered.com/app/5100200
+==================================================
+
+==================================================
+Name: Riot Control: Europe
+Release Date: Nov 28, 2026
+Price: $4.99
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5558190
+==================================================
+
+==================================================
+Name: HalfyHalfy
+Release Date: Nov 28, 2026
+Price: $6.99
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/4918070
+==================================================
+
+==================================================
+Name: I Have a Chest
+Release Date: Nov 28, 2026
+Price: $0.59 (-40%, was $0.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5588250
+==================================================
+
+==================================================
+Name: AntiClimatic
+Release Date: Nov 28, 2026
+Price: $6.79 (-15%, was $7.99)
+Genres: Casual, Simulation
+Link: https://store.steampowered.com/app/5590510
+==================================================
+
+==================================================
+Name: Naked Pursuit
+Release Date: Nov 28, 2026
+Price: $9.99
+Genres: Action, Adventure
+Link: https://store.steampowered.com/app/5523460
+==================================================
+
+==================================================
+Name: 3A 大作
+Release Date: Nov 28, 2026
+Price: $7.99
+Genres: Action, Adventure, Casual, Indie, Racing, RPG, Simulation, Strategy
+Link: https://store.steampowered.com/app/4121780
+==================================================
+
