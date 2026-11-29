@@ -124769,3 +124769,126 @@ Genres: Casual, Indie
 Link: https://store.steampowered.com/app/5422550
 ==================================================
 
+
+--- Run: 2026-11-29 19:38:30 --- (15 new game(s) found)
+
+==================================================
+Name: ABLATION
+Release Date: Nov 29, 2026
+Price: $4.07 (-15%, was $4.79)
+Genres: Adventure, Strategy
+Link: https://store.steampowered.com/app/5311780
+==================================================
+
+==================================================
+Name: Ignite: The Ritual
+Release Date: Nov 29, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/5298480
+==================================================
+
+==================================================
+Name: En Garde Gambit
+Release Date: Nov 29, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Casual, Strategy
+Link: https://store.steampowered.com/app/4881420
+==================================================
+
+==================================================
+Name: SisterFall
+Release Date: Nov 29, 2026
+Price: $8.49 (-15%, was $9.99)
+Genres: Action
+Link: https://store.steampowered.com/app/5393560
+==================================================
+
+==================================================
+Name: Arcane Abyss
+Release Date: Nov 29, 2026
+Price: $12.74 (-15%, was $14.99)
+Genres: Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/4966990
+==================================================
+
+==================================================
+Name: FORGE
+Release Date: Nov 29, 2026
+Price: $11.69 (-10%, was $12.99)
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5535350
+==================================================
+
+==================================================
+Name: Just Take Me to My Floor!
+Release Date: Nov 29, 2026
+Price: $2.39 (-40%, was $3.99)
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/5346390
+==================================================
+
+==================================================
+Name: Skyvar Idle
+Release Date: Nov 29, 2026
+Price: $9.99
+Genres: Adventure, Casual, Indie, Massively Multiplayer, RPG
+Link: https://store.steampowered.com/app/5370390
+==================================================
+
+==================================================
+Name: Rail Rush Multiplayer
+Release Date: Nov 29, 2026
+Price: $14.99
+Genres: Action, Casual
+Link: https://store.steampowered.com/app/5502050
+==================================================
+
+==================================================
+Name: Turtle Odyssey 2
+Release Date: Nov 29, 2026
+Price: $4.99
+Genres: Action, Adventure, Casual
+Link: https://store.steampowered.com/app/5474420
+==================================================
+
+==================================================
+Name: Mine Ore Else
+Release Date: Nov 29, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5569950
+==================================================
+
+==================================================
+Name: Spooky House Maker
+Release Date: Nov 29, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Indie, Simulation
+Link: https://store.steampowered.com/app/5577930
+==================================================
+
+==================================================
+Name: Horror Simulator
+Release Date: Nov 29, 2026
+Price: $0.69 (-30%, was $0.99)
+Genres: Action, Adventure, Indie, Simulation
+Link: https://store.steampowered.com/app/5597140
+==================================================
+
+==================================================
+Name: Buzzed: An Idle Beekeeping Game
+Release Date: Nov 28, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5292600
+==================================================
+
+==================================================
+Name: I'd Choose the Bear
+Release Date: Nov 28, 2026
+Price: $7.99
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5599530
+==================================================
+
