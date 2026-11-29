@@ -124651,3 +124651,22 @@ Genres: Action, Adventure, Casual, Indie, Racing, RPG, Simulation, Strategy
 Link: https://store.steampowered.com/app/4121780
 ==================================================
 
+
+--- Run: 2026-11-29 02:43:30 --- (2 new game(s) found)
+
+==================================================
+Name: Little Bastion — A Tiny Kingdom That Defends Your Desktop
+Release Date: Nov 28, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Action, Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/5505710
+==================================================
+
+==================================================
+Name: カエルvsヒツジ娘
+Release Date: Nov 28, 2026
+Price: $0.99
+Genres: Action, Casual
+Link: https://store.steampowered.com/app/5598680
+==================================================
+
