@@ -125007,3 +125007,246 @@ Genres: Casual, Indie
 Link: https://store.steampowered.com/app/5555790
 ==================================================
 
+
+--- Run: 2026-11-30 10:44:18 --- (30 new game(s) found)
+
+==================================================
+Name: Mall Chaos
+Release Date: Nov 30, 2026
+Price: $2.79 (-30%, was $3.99)
+Genres: Simulation
+Link: https://store.steampowered.com/app/5596280
+==================================================
+
+==================================================
+Name: H.A.M. – Hamster Automated Mining
+Release Date: Coming soon
+Price: Free to Play
+Genres: Casual, Indie, Free To Play
+Link: https://store.steampowered.com/app/3784840
+==================================================
+
+==================================================
+Name: Tidy Spools
+Release Date: Nov 30, 2026
+Price: $6.99
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5601690
+==================================================
+
+==================================================
+Name: Hell Worlds Reinvigorated
+Release Date: Nov 30, 2026
+Price: $13.49 (-10%, was $14.99)
+Genres: Action, Adventure
+Link: https://store.steampowered.com/app/3511850
+==================================================
+
+==================================================
+Name: Sketchy Warfare
+Release Date: Nov 30, 2026
+Price: $2.99 (-40%, was $4.99)
+Genres: Strategy
+Link: https://store.steampowered.com/app/5278970
+==================================================
+
+==================================================
+Name: GoZen
+Release Date: Nov 30, 2026
+Price: $13.60 (-15%, was $16.00)
+Genres: Animation & Modeling, Design & Illustration, Utilities, Video Production
+Link: https://store.steampowered.com/app/4070440
+==================================================
+
+==================================================
+Name: A Heart-Stirring Date by Victoria Harbour: New Year's Eve at the Turn of the Millennium
+Release Date: Nov 30, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Adventure, Casual, Indie, RPG, Simulation
+Link: https://store.steampowered.com/app/5055310
+==================================================
+
+==================================================
+Name: XSOverlay
+Release Date: Nov 30, 2026
+Price: $9.99
+Genres: Utilities
+Link: https://store.steampowered.com/app/1173510
+==================================================
+
+==================================================
+Name: Tidy Up the Grocery Warehouse
+Release Date: Nov 30, 2026
+Price: $3.99
+Genres: Casual, Simulation
+Link: https://store.steampowered.com/app/5542070
+==================================================
+
+==================================================
+Name: HexWorldDefence
+Release Date: Nov 30, 2026
+Price: Free to Play
+Genres: Indie, Simulation, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5386090
+==================================================
+
+==================================================
+Name: 文明融合
+Release Date: Nov 29, 2026
+Price: Free to Play
+Genres: Casual, Indie, Free To Play
+Link: https://store.steampowered.com/app/5547370
+==================================================
+
+==================================================
+Name: PERSONAL COMPUTER SOCCER by David Minayo
+Release Date: Nov 29, 2026
+Price: $20.00
+Genres: Simulation, Sports, Strategy
+Link: https://store.steampowered.com/app/5228390
+==================================================
+
+==================================================
+Name: Clicker Inc. - Generational Succession
+Release Date: Nov 29, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5054850
+==================================================
+
+==================================================
+Name: Switchroom
+Release Date: Nov 29, 2026
+Price: $2.99
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5484060
+==================================================
+
+==================================================
+Name: a sproutingale
+Release Date: Nov 29, 2026
+Price: Free to Play
+Genres: Indie, Free To Play
+Link: https://store.steampowered.com/app/5103030
+==================================================
+
+==================================================
+Name: Song of Kings
+Release Date: Nov 29, 2026
+Price: $14.99
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/3985280
+==================================================
+
+==================================================
+Name: HONKSHOT
+Release Date: Nov 29, 2026
+Price: Free to Play
+Genres: Action, Casual, Indie, Racing, Free To Play
+Link: https://store.steampowered.com/app/5590730
+==================================================
+
+==================================================
+Name: Crayon Sparks
+Release Date: Nov 29, 2026
+Price: $4.24 (-15%, was $4.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5450220
+==================================================
+
+==================================================
+Name: The Sixth Die
+Release Date: Nov 29, 2026
+Price: $3.39 (-15%, was $3.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5150160
+==================================================
+
+==================================================
+Name: Artillery Deluxe
+Release Date: Nov 29, 2026
+Price: Free to Play
+Genres: Casual, Indie, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5381720
+==================================================
+
+==================================================
+Name: Best American Point-And-Click Adventury
+Release Date: Nov 29, 2026
+Price: $9.99
+Genres: Adventure
+Link: https://store.steampowered.com/app/4924860
+==================================================
+
+==================================================
+Name: Digi Dice
+Release Date: Nov 29, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/4655010
+==================================================
+
+==================================================
+Name: BE@RBRICK HEROES
+Release Date: Nov 29, 2026
+Price: Free to Play
+Genres: Action, Adventure, Casual, Massively Multiplayer, RPG, Free To Play
+Link: https://store.steampowered.com/app/5220670
+==================================================
+
+==================================================
+Name: Naishitai: The parts I'm missing.
+Release Date: Nov 29, 2026
+Price: $3.39 (-15%, was $3.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/4416070
+==================================================
+
+==================================================
+Name: Zombie Day Protocol
+Release Date: Nov 29, 2026
+Price: $4.19 (-30%, was $5.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5235560
+==================================================
+
+==================================================
+Name: SimFootball
+Release Date: Nov 29, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Casual, Simulation, Sports
+Link: https://store.steampowered.com/app/2144410
+==================================================
+
+==================================================
+Name: Esper Overload
+Release Date: Nov 29, 2026
+Price: $1.19 (-40%, was $1.99)
+Genres: Casual, Indie, RPG, Simulation
+Link: https://store.steampowered.com/app/5137580
+==================================================
+
+==================================================
+Name: Glacier Fishing
+Release Date: Nov 29, 2026
+Price: $7.19 (-20%, was $8.99)
+Genres: Action, Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5564550
+==================================================
+
+==================================================
+Name: Koishi’s Fishing Journal
+Release Date: Nov 29, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5193770
+==================================================
+
+==================================================
+Name: ROOMS EPISODE 1
+Release Date: Nov 29, 2026
+Price: $4.99
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/5079060
+==================================================
+
