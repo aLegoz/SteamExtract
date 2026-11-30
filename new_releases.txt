@@ -124892,3 +124892,118 @@ Genres: Casual, Indie, Simulation
 Link: https://store.steampowered.com/app/5599530
 ==================================================
 
+
+--- Run: 2026-11-30 01:40:47 --- (14 new game(s) found)
+
+==================================================
+Name: Occultus Vitae - Hidden Life
+Release Date: Nov 29, 2026
+Price: $11.69 (-10%, was $12.99)
+Genres: Indie
+Link: https://store.steampowered.com/app/3378830
+==================================================
+
+==================================================
+Name: hamstyping!
+Release Date: Nov 29, 2026
+Price: $0.59 (-40%, was $0.99)
+Genres: Indie
+Link: https://store.steampowered.com/app/5340690
+==================================================
+
+==================================================
+Name: Pixel Sky Waystation
+Release Date: Nov 29, 2026
+Price: $11.69 (-10%, was $12.99)
+Genres: Indie, Simulation
+Link: https://store.steampowered.com/app/5116920
+==================================================
+
+==================================================
+Name: Orion Blue
+Release Date: Nov 29, 2026
+Price: $15.29 (-15%, was $17.99)
+Genres: Adventure, Casual, Indie, RPG, Simulation, Sports
+Link: https://store.steampowered.com/app/4264000
+==================================================
+
+==================================================
+Name: Winx Club - Moonlight Quest
+Release Date: Nov 29, 2026
+Price: $39.99
+Genres: Action, Adventure, Casual
+Link: https://store.steampowered.com/app/5189950
+==================================================
+
+==================================================
+Name: MagicalTyping
+Release Date: Nov 29, 2026
+Price: $5.99 (-40%, was $9.99)
+Genres: Casual, Strategy
+Link: https://store.steampowered.com/app/4923250
+==================================================
+
+==================================================
+Name: BumperMania
+Release Date: Nov 29, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/4298340
+==================================================
+
+==================================================
+Name: REMM: Space Adjutant
+Release Date: Nov 29, 2026
+Price: $10.49 (-30%, was $14.99)
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/4075190
+==================================================
+
+==================================================
+Name: Oloid
+Release Date: Nov 29, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/5575840
+==================================================
+
+==================================================
+Name: Corporate Simulator
+Release Date: Nov 29, 2026
+Price: $1.40 (-30%, was $2.00)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5277350
+==================================================
+
+==================================================
+Name: Sternenreich
+Release Date: Nov 29, 2026
+Price: $2.99
+Genres: Indie, Strategy
+Link: https://store.steampowered.com/app/5439690
+==================================================
+
+==================================================
+Name: Horn & Dice
+Release Date: Nov 29, 2026
+Price: $8.99
+Genres: Indie, RPG
+Link: https://store.steampowered.com/app/4971770
+==================================================
+
+==================================================
+Name: Chest & Compass: Isles of Vaultara
+Release Date: Nov 29, 2026
+Price: $9.99
+Genres: RPG, Strategy
+Link: https://store.steampowered.com/app/4712290
+==================================================
+
+==================================================
+Name: D.U.B.B.I.O
+Release Date: Nov 29, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5555790
+==================================================
+
