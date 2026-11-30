@@ -125250,3 +125250,230 @@ Genres: Adventure, Indie
 Link: https://store.steampowered.com/app/5079060
 ==================================================
 
+
+--- Run: 2026-11-30 23:47:49 --- (28 new game(s) found)
+
+==================================================
+Name: Carpet Combat
+Release Date: Nov 30, 2026
+Price: Free to Play
+Genres: Free To Play
+Link: https://store.steampowered.com/app/5316320
+==================================================
+
+==================================================
+Name: CCR - Cosmic Card Realm
+Release Date: Coming soon
+Price: Free to Play
+Genres: Casual, Indie, Simulation, Free To Play
+Link: https://store.steampowered.com/app/5053550
+==================================================
+
+==================================================
+Name: Dream Broadcast Simulator
+Release Date: Nov 30, 2026
+Price: $10.49 (-30%, was $14.99)
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/3999520
+==================================================
+
+==================================================
+Name: Tileland
+Release Date: Nov 30, 2026
+Price: $3.59 (-10%, was $3.99)
+Genres: Action, Adventure, Strategy
+Link: https://store.steampowered.com/app/4192180
+==================================================
+
+==================================================
+Name: Adonai Dwelling: Christmas
+Release Date: Nov 30, 2026
+Price: Free to Play
+Genres: Adventure, Casual, Free To Play
+Link: https://store.steampowered.com/app/5407790
+==================================================
+
+==================================================
+Name: The Turbo Crown
+Release Date: Nov 30, 2026
+Price: Free to Play
+Genres: Action, Casual, Indie, Free To Play
+Link: https://store.steampowered.com/app/5077520
+==================================================
+
+==================================================
+Name: Request Stop
+Release Date: Nov 30, 2026
+Price: Free to Play
+Genres: Indie
+Link: https://store.steampowered.com/app/5364560
+==================================================
+
+==================================================
+Name: Kitchen of Gods
+Release Date: Nov 30, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Action, Casual, Strategy
+Link: https://store.steampowered.com/app/4883820
+==================================================
+
+==================================================
+Name: Witch’s Tidy-Up
+Release Date: Nov 30, 2026
+Price: $3.39 (-15%, was $3.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/4768470
+==================================================
+
+==================================================
+Name: Armory Chaos: Tidy Up
+Release Date: Nov 30, 2026
+Price: $2.69 (-10%, was $2.99)
+Genres: Casual, Simulation
+Link: https://store.steampowered.com/app/5088590
+==================================================
+
+==================================================
+Name: Nothing's Missing
+Release Date: Nov 30, 2026
+Price: $2.99 (-25%, was $3.99)
+Genres: Casual
+Link: https://store.steampowered.com/app/5578470
+==================================================
+
+==================================================
+Name: Horse Race
+Release Date: Nov 30, 2026
+Price: $3.19 (-20%, was $3.99)
+Genres: Casual, Racing, Strategy
+Link: https://store.steampowered.com/app/5073760
+==================================================
+
+==================================================
+Name: Sort of Paradise
+Release Date: Nov 30, 2026
+Price: $5.39 (-10%, was $5.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5409420
+==================================================
+
+==================================================
+Name: Fruit Squish - Merge Puzzle
+Release Date: Nov 30, 2026
+Price: $1.99
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/4690470
+==================================================
+
+==================================================
+Name: STILL BOUND
+Release Date: Nov 30, 2026
+Price: $3.49 (-30%, was $4.99)
+Genres: Indie
+Link: https://store.steampowered.com/app/4448570
+==================================================
+
+==================================================
+Name: The Lords' Game
+Release Date: Nov 30, 2026
+Price: $5.99
+Genres: Casual, Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/2853880
+==================================================
+
+==================================================
+Name: Abyss Driller: An Incremental Mining Game
+Release Date: Nov 30, 2026
+Price: $4.99
+Genres: Action, Adventure, Casual
+Link: https://store.steampowered.com/app/5308950
+==================================================
+
+==================================================
+Name: Evil Frenzy Arena
+Release Date: Nov 30, 2026
+Price: $4.24 (-15%, was $4.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5572080
+==================================================
+
+==================================================
+Name: Dicebound
+Release Date: Nov 30, 2026
+Price: $4.79 (-40%, was $7.99)
+Genres: Indie
+Link: https://store.steampowered.com/app/5321090
+==================================================
+
+==================================================
+Name: Fortnight Before Christmas
+Release Date: Nov 30, 2026
+Price: $15.99 (-20%, was $19.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5557980
+==================================================
+
+==================================================
+Name: Colonies of The Remnant
+Release Date: Nov 30, 2026
+Price: $10.49 (-25%, was $13.99)
+Genres: Action, Adventure, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/2872600
+==================================================
+
+==================================================
+Name: Last Couriers
+Release Date: Nov 30, 2026
+Price: $3.59
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/4252270
+==================================================
+
+==================================================
+Name: Shmandala
+Release Date: Nov 30, 2026
+Price: $2.99 (-40%, was $4.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/4269330
+==================================================
+
+==================================================
+Name: Cripta
+Release Date: Nov 30, 2026
+Price: Free to Play
+Genres: Action, Indie, RPG, Free To Play
+Link: https://store.steampowered.com/app/5492650
+==================================================
+
+==================================================
+Name: Seven Gates of Ur
+Release Date: Nov 30, 2026
+Price: $29.99
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5469680
+==================================================
+
+==================================================
+Name: Lairs & Lordships
+Release Date: Nov 30, 2026
+Price: $11.04 (-15%, was $12.99)
+Genres: Strategy
+Link: https://store.steampowered.com/app/5195190
+==================================================
+
+==================================================
+Name: Brewery Simulator
+Release Date: Nov 30, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: Casual, Indie, RPG, Simulation
+Link: https://store.steampowered.com/app/4536960
+==================================================
+
+==================================================
+Name: Charmbound
+Release Date: Nov 30, 2026
+Price: $4.19 (-40%, was $6.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5595710
+==================================================
+
