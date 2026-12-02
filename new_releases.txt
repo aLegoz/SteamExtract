@@ -125712,3 +125712,230 @@ Genres: Casual, Indie, RPG, Simulation
 Link: https://store.steampowered.com/app/5509920
 ==================================================
 
+
+--- Run: 2026-12-02 11:24:43 --- (28 new game(s) found)
+
+==================================================
+Name: Tip-Top Tortoise Truck
+Release Date: Dec 2, 2026
+Price: $2.99 (-40%, was $4.99)
+Genres: Indie
+Link: https://store.steampowered.com/app/5106760
+==================================================
+
+==================================================
+Name: Wickwoven
+Release Date: Dec 2, 2026
+Price: $9.99
+Genres: Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/5429360
+==================================================
+
+==================================================
+Name: Mini Grid
+Release Date: Dec 2, 2026
+Price: $7.19 (-10%, was $7.99)
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5372790
+==================================================
+
+==================================================
+Name: Crisis Cabinet
+Release Date: Dec 2, 2026
+Price: $13.99
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/4734240
+==================================================
+
+==================================================
+Name: Ink Escape: Coven Conundrum
+Release Date: Dec 2, 2026
+Price: $9.89 (-10%, was $10.99)
+Genres: Adventure
+Link: https://store.steampowered.com/app/3005720
+==================================================
+
+==================================================
+Name: Eight Legs, Seven Nights
+Release Date: Dec 2, 2026
+Price: $6.79 (-15%, was $7.99)
+Genres: Adventure, Indie, Simulation
+Link: https://store.steampowered.com/app/2801310
+==================================================
+
+==================================================
+Name: Mycelium
+Release Date: Dec 1, 2026
+Price: $4.89 (-30%, was $6.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5467790
+==================================================
+
+==================================================
+Name: Ship or Burn! Coop express
+Release Date: Dec 1, 2026
+Price: $8.99 (-10%, was $9.99)
+Genres: Action, Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/4595980
+==================================================
+
+==================================================
+Name: Cielle is Not Happy
+Release Date: Dec 1, 2026
+Price: $6.99 (-30%, was $9.99)
+Genres: Adventure, Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/4726580
+==================================================
+
+==================================================
+Name: Augment Mahjong
+Release Date: Dec 1, 2026
+Price: $6.79 (-15%, was $7.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5104790
+==================================================
+
+==================================================
+Name: I Am Konrad Voss
+Release Date: Dec 1, 2026
+Price: $8.99 (-10%, was $9.99)
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/5577450
+==================================================
+
+==================================================
+Name: Outpost Desolation
+Release Date: Dec 1, 2026
+Price: $4.99
+Genres: Action, Adventure
+Link: https://store.steampowered.com/app/2857160
+==================================================
+
+==================================================
+Name: Fracht rollt - Kein Auftrag bleibt liegen
+Release Date: Dec 1, 2026
+Price: $14.99 (-25%, was $19.99)
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5557130
+==================================================
+
+==================================================
+Name: SLICKWAVE
+Release Date: Dec 1, 2026
+Price: $5.39 (-10%, was $5.99)
+Genres: Action, Casual, Indie, RPG
+Link: https://store.steampowered.com/app/5097110
+==================================================
+
+==================================================
+Name: Agent X
+Release Date: Dec 1, 2026
+Price: Free to Play
+Genres: Massively Multiplayer, RPG, Free To Play
+Link: https://store.steampowered.com/app/5185230
+==================================================
+
+==================================================
+Name: Once,in Times of Chaos
+Release Date: Dec 1, 2026
+Price: $10.49 (-25%, was $13.99)
+Genres: Adventure, Indie, RPG
+Link: https://store.steampowered.com/app/1647220
+==================================================
+
+==================================================
+Name: Ember Camp Knight
+Release Date: Dec 1, 2026
+Price: $8.49 (-15%, was $9.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/4919510
+==================================================
+
+==================================================
+Name: OUTLIER
+Release Date: Dec 1, 2026
+Price: $4.95 (-38%, was $7.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5207980
+==================================================
+
+==================================================
+Name: SuperReap
+Release Date: Dec 1, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/4714820
+==================================================
+
+==================================================
+Name: Destroy Objects, Zone out Eventually
+Release Date: Dec 1, 2026
+Price: $3.99
+Genres: Indie
+Link: https://store.steampowered.com/app/5397850
+==================================================
+
+==================================================
+Name: Monster Cruncher
+Release Date: Dec 1, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/4865380
+==================================================
+
+==================================================
+Name: Almarti: Trade in the Woods
+Release Date: Dec 1, 2026
+Price: $3.59 (-10%, was $3.99)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/4372450
+==================================================
+
+==================================================
+Name: The Drawnjuring
+Release Date: Dec 1, 2026
+Price: $2.99
+Genres: Action, Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/3048510
+==================================================
+
+==================================================
+Name: Gridiron Foundry Pro Football Manager
+Release Date: Dec 1, 2026
+Price: $7.49 (-25%, was $9.99)
+Genres: Indie, Simulation, Sports, Strategy
+Link: https://store.steampowered.com/app/5537360
+==================================================
+
+==================================================
+Name: Symbiosis: Criticality
+Release Date: Dec 1, 2026
+Price: $7.99
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/4985040
+==================================================
+
+==================================================
+Name: Bot Jump
+Release Date: Dec 1, 2026
+Price: $3.19 (-20%, was $3.99)
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/5331770
+==================================================
+
+==================================================
+Name: Precious Feather
+Release Date: Dec 1, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/3691230
+==================================================
+
+==================================================
+Name: Text Shelter
+Release Date: Dec 1, 2026
+Price: $1.59 (-20%, was $1.99)
+Genres: Adventure, Indie, Strategy
+Link: https://store.steampowered.com/app/5078860
+==================================================
+
