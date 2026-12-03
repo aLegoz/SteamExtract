@@ -125939,3 +125939,206 @@ Genres: Adventure, Indie, Strategy
 Link: https://store.steampowered.com/app/5078860
 ==================================================
 
+
+--- Run: 2026-12-03 14:00:08 --- (25 new game(s) found)
+
+==================================================
+Name: Sex Drive Isekai
+Release Date: Dec 3, 2026
+Price: Free to Play
+Genres: Adventure, Casual, Massively Multiplayer, RPG, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5076560
+==================================================
+
+==================================================
+Name: TySina
+Release Date: Dec 3, 2026
+Price: $2.69 (-10%, was $2.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5303430
+==================================================
+
+==================================================
+Name: Reflections at Frostkorn
+Release Date: Dec 3, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Adventure
+Link: https://store.steampowered.com/app/4751080
+==================================================
+
+==================================================
+Name: 28 Days Train Wreck Survivor
+Release Date: Dec 3, 2026
+Price: $5.59 (-20%, was $6.99)
+Genres: Action, Adventure, Indie, Simulation
+Link: https://store.steampowered.com/app/5112120
+==================================================
+
+==================================================
+Name: ManaPop!
+Release Date: Dec 3, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5468090
+==================================================
+
+==================================================
+Name: Baggage Belt
+Release Date: Dec 3, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/4787330
+==================================================
+
+==================================================
+Name: The First Pixel
+Release Date: Dec 3, 2026
+Price: $4.01 (-33%, was $5.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5219900
+==================================================
+
+==================================================
+Name: Hop & Pop!
+Release Date: Dec 3, 2026
+Price: $4.24 (-15%, was $4.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/4153240
+==================================================
+
+==================================================
+Name: Mossvale: Pixel MMORPG
+Release Date: Dec 3, 2026
+Price: Free to Play
+Genres: Adventure, Indie, RPG, Free To Play
+Link: https://store.steampowered.com/app/4936460
+==================================================
+
+==================================================
+Name: Possessed Kingdom
+Release Date: Dec 3, 2026
+Price: $10.39 (-20%, was $12.99)
+Genres: Indie, Strategy
+Link: https://store.steampowered.com/app/4254920
+==================================================
+
+==================================================
+Name: Hexa-Gone
+Release Date: Dec 3, 2026
+Price: $6.00
+Genres: Action, Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/4955120
+==================================================
+
+==================================================
+Name: Autobahn Police Simulator 4
+Release Date: Dec 3, 2026
+Price: $29.99
+Genres: Action, Simulation
+Link: https://store.steampowered.com/app/4218970
+==================================================
+
+==================================================
+Name: Lords of Pain
+Release Date: Dec 3, 2026
+Price: $3.39 (-15%, was $3.99)
+Genres: Indie, RPG, Simulation, Strategy
+Link: https://store.steampowered.com/app/3646330
+==================================================
+
+==================================================
+Name: Gate Rogue
+Release Date: Dec 3, 2026
+Price: $6.39 (-20%, was $7.99)
+Genres: Adventure, Indie, RPG
+Link: https://store.steampowered.com/app/5450460
+==================================================
+
+==================================================
+Name: FreeStyle Football 2
+Release Date: Dec 3, 2026
+Price: $29.99
+Genres: Action, Massively Multiplayer, Sports
+Link: https://store.steampowered.com/app/4004820
+==================================================
+
+==================================================
+Name: Liminal Space But You Have to Kabaddi
+Release Date: Dec 3, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Casual
+Link: https://store.steampowered.com/app/5373010
+==================================================
+
+==================================================
+Name: Idle Agency
+Release Date: Dec 3, 2026
+Price: $8.94 (-15%, was $10.52)
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/4855890
+==================================================
+
+==================================================
+Name: SumeruRunes
+Release Date: Dec 3, 2026
+Price: $1.69 (-15%, was $1.99)
+Genres: Strategy
+Link: https://store.steampowered.com/app/5615130
+==================================================
+
+==================================================
+Name: PixelHeroLegend
+Release Date: Dec 3, 2026
+Price: $8.99 (-40%, was $14.99)
+Genres: Adventure, Casual, Indie, RPG, Simulation
+Link: https://store.steampowered.com/app/5584110
+==================================================
+
+==================================================
+Name: DD成王
+Release Date: Dec 3, 2026
+Price: $0.99
+Genres: Casual, Strategy
+Link: https://store.steampowered.com/app/4868330
+==================================================
+
+==================================================
+Name: Gravith
+Release Date: Dec 3, 2026
+Price: $4.24 (-15%, was $4.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5178940
+==================================================
+
+==================================================
+Name: Deadstate Heroes
+Release Date: Dec 3, 2026
+Price: Free to Play
+Genres: Massively Multiplayer, RPG, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5166830
+==================================================
+
+==================================================
+Name: Eldritch Exterminators
+Release Date: Dec 3, 2026
+Price: $4.99
+Genres: Action, RPG
+Link: https://store.steampowered.com/app/2493910
+==================================================
+
+==================================================
+Name: Edge of Memories
+Release Date: Dec 3, 2026
+Price: $31.49 (-10%, was $34.99)
+Genres: RPG
+Link: https://store.steampowered.com/app/2738170
+==================================================
+
+==================================================
+Name: Flag Boom! Chronicles
+Release Date: Dec 3, 2026
+Price: $5.99 (-40%, was $9.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5608020
+==================================================
+
