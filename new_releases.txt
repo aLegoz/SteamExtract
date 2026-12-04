@@ -126142,3 +126142,246 @@ Genres: Casual, Indie, Strategy
 Link: https://store.steampowered.com/app/5608020
 ==================================================
 
+
+--- Run: 2026-12-04 08:28:18 --- (30 new game(s) found)
+
+==================================================
+Name: Farmed & Dangerous
+Release Date: Dec 3, 2026
+Price: $4.89 (-30%, was $6.99)
+Genres: Action, Adventure, Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/4533230
+==================================================
+
+==================================================
+Name: Jarnvard
+Release Date: Dec 3, 2026
+Price: $7.99
+Genres: Action, Indie, RPG
+Link: https://store.steampowered.com/app/5397860
+==================================================
+
+==================================================
+Name: Tilemancer
+Release Date: Dec 3, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Indie
+Link: https://store.steampowered.com/app/5178950
+==================================================
+
+==================================================
+Name: FIND KITTENS 12: Cave Town
+Release Date: Dec 3, 2026
+Price: $1.67 (-16%, was $1.99)
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/3986560
+==================================================
+
+==================================================
+Name: 桂冠之人 Laureate
+Release Date: Dec 3, 2026
+Price: $1.59 (-20%, was $1.99)
+Genres: Adventure, Indie, RPG
+Link: https://store.steampowered.com/app/4040480
+==================================================
+
+==================================================
+Name: 九州之士
+Release Date: Dec 3, 2026
+Price: $5.59 (-20%, was $6.99)
+Genres: Action, Adventure, Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/3001460
+==================================================
+
+==================================================
+Name: 龙之传奇
+Release Date: Dec 3, 2026
+Price: Free to Play
+Genres: Action, Massively Multiplayer, RPG, Free To Play
+Link: https://store.steampowered.com/app/5261400
+==================================================
+
+==================================================
+Name: ARROW ARROW BROKEN
+Release Date: Dec 3, 2026
+Price: $3.19 (-20%, was $3.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5580440
+==================================================
+
+==================================================
+Name: Endless War: Defense
+Release Date: Dec 3, 2026
+Price: $6.79 (-15%, was $7.99)
+Genres: Strategy
+Link: https://store.steampowered.com/app/4559160
+==================================================
+
+==================================================
+Name: GOC-GODS OF CRICKET
+Release Date: Dec 3, 2026
+Price: Free to Play
+Genres: Casual, Indie, Massively Multiplayer, RPG, Simulation, Sports, Strategy, Free To Play
+Link: https://store.steampowered.com/app/3411800
+==================================================
+
+==================================================
+Name: The Heroic Tale of Illumina: 0
+Release Date: Dec 3, 2026
+Price: $9.59 (-20%, was $11.99)
+Genres: Adventure, RPG
+Link: https://store.steampowered.com/app/4419990
+==================================================
+
+==================================================
+Name: Popcoooorn Party
+Release Date: Dec 3, 2026
+Price: $1.79 (-40%, was $2.99)
+Genres: Action, Casual, Indie, Massively Multiplayer
+Link: https://store.steampowered.com/app/5602530
+==================================================
+
+==================================================
+Name: Case Unknown: The Complete Files
+Release Date: Dec 3, 2026
+Price: $10.99
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/5584830
+==================================================
+
+==================================================
+Name: LET'S GO! PANJANDRUM
+Release Date: Dec 3, 2026
+Price: $5.99
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5151240
+==================================================
+
+==================================================
+Name: Evil Among Shadows: Hollow Creek
+Release Date: Dec 3, 2026
+Price: $8.39 (-30%, was $11.99)
+Genres: Action
+Link: https://store.steampowered.com/app/5119780
+==================================================
+
+==================================================
+Name: SkateFPS
+Release Date: Dec 3, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/4565900
+==================================================
+
+==================================================
+Name: Ad Iterum
+Release Date: Dec 3, 2026
+Price: $11.69 (-10%, was $12.99)
+Genres: Action, Adventure, Indie, RPG
+Link: https://store.steampowered.com/app/4149030
+==================================================
+
+==================================================
+Name: Coaches Box 27
+Release Date: Dec 3, 2026
+Price: $17.99 (-10%, was $19.99)
+Genres: Indie, Simulation, Sports, Strategy
+Link: https://store.steampowered.com/app/5577120
+==================================================
+
+==================================================
+Name: Space Supermarket Chaos
+Release Date: Dec 3, 2026
+Price: $3.59 (-10%, was $3.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5472360
+==================================================
+
+==================================================
+Name: A Dazzling Affair: Forbidden Trysts with a Coworker
+Release Date: Dec 3, 2026
+Price: $7.19 (-10%, was $7.99)
+Genres: Casual, RPG, Simulation
+Link: https://store.steampowered.com/app/4219400
+==================================================
+
+==================================================
+Name: Billiard Cat
+Release Date: Dec 3, 2026
+Price: $2.99 (-40%, was $4.99)
+Genres: Casual, Indie, Simulation, Sports
+Link: https://store.steampowered.com/app/5379500
+==================================================
+
+==================================================
+Name: Sooooooooooo: Strike, Scream, Run!
+Release Date: Dec 3, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Casual
+Link: https://store.steampowered.com/app/5015740
+==================================================
+
+==================================================
+Name: Ex Death Game
+Release Date: Dec 3, 2026
+Price: Free to Play
+Genres: Adventure, RPG, Simulation, Free To Play
+Link: https://store.steampowered.com/app/5476940
+==================================================
+
+==================================================
+Name: Lingering Shadow
+Release Date: Dec 3, 2026
+Price: $7.19 (-10%, was $7.99)
+Genres: Adventure, Indie, RPG
+Link: https://store.steampowered.com/app/4427280
+==================================================
+
+==================================================
+Name: No Such Person
+Release Date: Dec 3, 2026
+Price: $6.29 (-10%, was $6.99)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/4922070
+==================================================
+
+==================================================
+Name: 异星归途 Alien Homebound
+Release Date: Dec 3, 2026
+Price: $1.59 (-20%, was $1.99)
+Genres: Adventure, Casual, Indie, RPG
+Link: https://store.steampowered.com/app/5093800
+==================================================
+
+==================================================
+Name: ONE SHOT
+Release Date: Dec 3, 2026
+Price: $2.40 (-40%, was $4.00)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/4830330
+==================================================
+
+==================================================
+Name: Tokyo Pawn Shop Simulator
+Release Date: Dec 3, 2026
+Price: $7.19 (-20%, was $8.99)
+Genres: Adventure, Indie, Simulation
+Link: https://store.steampowered.com/app/5519160
+==================================================
+
+==================================================
+Name: Hentai Tales: Papa Katsu APP - Healed With Her Boobs
+Release Date: Dec 3, 2026
+Price: $0.59 (-40%, was $0.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5316880
+==================================================
+
+==================================================
+Name: Akashic Slingshot
+Release Date: Dec 3, 2026
+Price: $8.99 (-10%, was $9.99)
+Genres: Action, Adventure, Indie, RPG
+Link: https://store.steampowered.com/app/3484610
+==================================================
+
