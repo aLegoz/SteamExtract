@@ -126385,3 +126385,246 @@ Genres: Action, Adventure, Indie, RPG
 Link: https://store.steampowered.com/app/3484610
 ==================================================
 
+
+--- Run: 2026-12-04 17:31:22 --- (30 new game(s) found)
+
+==================================================
+Name: Statue Gallery: Back in One Piece
+Release Date: Dec 4, 2026
+Price: $3.19 (-20%, was $3.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5045910
+==================================================
+
+==================================================
+Name: Golden Trivia Show
+Release Date: Dec 4, 2026
+Price: $5.59 (-30%, was $7.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5226410
+==================================================
+
+==================================================
+Name: Pop Dynasty
+Release Date: Dec 4, 2026
+Price: $8.49 (-15%, was $9.99)
+Genres: Indie
+Link: https://store.steampowered.com/app/5577900
+==================================================
+
+==================================================
+Name: Sekira
+Release Date: Dec 4, 2026
+Price: $8.99 (-10%, was $9.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/3392230
+==================================================
+
+==================================================
+Name: Beaked!
+Release Date: Dec 4, 2026
+Price: Free to Play
+Genres: Casual, Indie, Free To Play
+Link: https://store.steampowered.com/app/5412730
+==================================================
+
+==================================================
+Name: Cult Crasher
+Release Date: Dec 4, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/4987400
+==================================================
+
+==================================================
+Name: Firebase
+Release Date: Dec 4, 2026
+Price: $5.99 (-25%, was $7.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/4844190
+==================================================
+
+==================================================
+Name: Death and Tactics
+Release Date: Dec 4, 2026
+Price: $8.99 (-10%, was $9.99)
+Genres: Indie, RPG, Simulation, Strategy
+Link: https://store.steampowered.com/app/3096320
+==================================================
+
+==================================================
+Name: Chunk DAW
+Release Date: Dec 4, 2026
+Price: $12.74 (-15%, was $14.99)
+Genres: Casual, Indie, Massively Multiplayer, Simulation
+Link: https://store.steampowered.com/app/4940350
+==================================================
+
+==================================================
+Name: A Working Solution
+Release Date: Dec 4, 2026
+Price: Free to Play
+Genres: Indie, Free To Play
+Link: https://store.steampowered.com/app/5258950
+==================================================
+
+==================================================
+Name: Hopperstride
+Release Date: Dec 4, 2026
+Price: Free to Play
+Genres: Action, Casual, Indie, Free To Play
+Link: https://store.steampowered.com/app/5163890
+==================================================
+
+==================================================
+Name: Anseium
+Release Date: Dec 4, 2026
+Price: $3.19 (-20%, was $3.99)
+Genres: Indie
+Link: https://store.steampowered.com/app/4993830
+==================================================
+
+==================================================
+Name: Spectral Surplus
+Release Date: Dec 4, 2026
+Price: $12.74 (-15%, was $14.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5342560
+==================================================
+
+==================================================
+Name: Femboys in Parkour
+Release Date: Dec 4, 2026
+Price: $2.79 (-30%, was $3.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/4485030
+==================================================
+
+==================================================
+Name: Terminal Drift
+Release Date: Dec 4, 2026
+Price: $9.89 (-34%, was $14.99)
+Genres: Action, RPG
+Link: https://store.steampowered.com/app/4560830
+==================================================
+
+==================================================
+Name: Rogoz Fishing
+Release Date: Dec 4, 2026
+Price: $6.39 (-20%, was $7.99)
+Genres: Simulation, Sports
+Link: https://store.steampowered.com/app/4832370
+==================================================
+
+==================================================
+Name: 101 Cats: Hamburg
+Release Date: Dec 4, 2026
+Price: $0.59 (-40%, was $0.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5606190
+==================================================
+
+==================================================
+Name: My Own Hero Party
+Release Date: Dec 4, 2026
+Price: $4.89 (-30%, was $6.99)
+Genres: Casual
+Link: https://store.steampowered.com/app/4833220
+==================================================
+
+==================================================
+Name: Hook & Loot
+Release Date: Dec 4, 2026
+Price: $5.39 (-10%, was $5.99)
+Genres: Casual, Simulation
+Link: https://store.steampowered.com/app/5446500
+==================================================
+
+==================================================
+Name: DeskDash: Desktop Widgets
+Release Date: Dec 4, 2026
+Price: $9.74 (-35%, was $14.99)
+Genres: Utilities
+Link: https://store.steampowered.com/app/5385210
+==================================================
+
+==================================================
+Name: Murder Sudoku: The Brinkhaven Cases
+Release Date: Dec 4, 2026
+Price: $2.99 (-40%, was $4.99)
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/5550610
+==================================================
+
+==================================================
+Name: A Tidy Konbini
+Release Date: Dec 4, 2026
+Price: $2.69 (-10%, was $2.99)
+Genres: Casual, Simulation
+Link: https://store.steampowered.com/app/4914230
+==================================================
+
+==================================================
+Name: Grave Wire
+Release Date: Dec 4, 2026
+Price: $8.49 (-15%, was $9.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5488190
+==================================================
+
+==================================================
+Name: Spire Song
+Release Date: Dec 4, 2026
+Price: $5.39 (-10%, was $5.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5537150
+==================================================
+
+==================================================
+Name: X-Force Genesis 2
+Release Date: Dec 4, 2026
+Price: $5.09 (-15%, was $5.99)
+Genres: Action, Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/5479330
+==================================================
+
+==================================================
+Name: Football Story
+Release Date: Dec 4, 2026
+Price: $11.99 (-20%, was $14.99)
+Genres: Adventure, Casual, Indie, RPG, Simulation, Sports
+Link: https://store.steampowered.com/app/757550
+==================================================
+
+==================================================
+Name: Heidi's Legacy: Mountains Calling
+Release Date: Dec 4, 2026
+Price: $14.44 (-15%, was $16.99)
+Genres: Adventure, Indie, Simulation
+Link: https://store.steampowered.com/app/3589430
+==================================================
+
+==================================================
+Name: Coloratis
+Release Date: Dec 4, 2026
+Price: $5.09 (-15%, was $5.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5384260
+==================================================
+
+==================================================
+Name: 7 Eclipsed Fates
+Release Date: Dec 4, 2026
+Price: $9.80 (-30%, was $14.00)
+Genres: Adventure, Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/5562520
+==================================================
+
+==================================================
+Name: Guild Adventures
+Release Date: Dec 4, 2026
+Price: Free to Play
+Genres: Casual, Indie, RPG, Free To Play
+Link: https://store.steampowered.com/app/5390930
+==================================================
+
