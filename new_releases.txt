@@ -127213,3 +127213,78 @@ Genres: Indie
 Link: https://store.steampowered.com/app/4826880
 ==================================================
 
+
+--- Run: 2026-12-05 23:32:18 --- (9 new game(s) found)
+
+==================================================
+Name: Voxenvale
+Release Date: Dec 5, 2026
+Price: Free to Play
+Genres: Adventure, Massively Multiplayer, Simulation, Free To Play
+Link: https://store.steampowered.com/app/4786480
+==================================================
+
+==================================================
+Name: Gop-Stop Increment: Defend the Block
+Release Date: Dec 5, 2026
+Price: $0.59 (-40%, was $0.99)
+Genres: Action, Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5590880
+==================================================
+
+==================================================
+Name: Cartel Cargo Simulator: Open World Tycoon
+Release Date: Dec 5, 2026
+Price: $5.99 (-40%, was $9.99)
+Genres: Action, Indie, Simulation
+Link: https://store.steampowered.com/app/5615060
+==================================================
+
+==================================================
+Name: H-1B, Be Mine
+Release Date: Dec 5, 2026
+Price: $4.19 (-40%, was $6.99)
+Genres: Adventure, Simulation
+Link: https://store.steampowered.com/app/5470960
+==================================================
+
+==================================================
+Name: Heroes of the Forgotten Land
+Release Date: Dec 5, 2026
+Price: $3.99
+Genres: Indie, Strategy
+Link: https://store.steampowered.com/app/5581480
+==================================================
+
+==================================================
+Name: Deckbound
+Release Date: Dec 5, 2026
+Price: Free to Play
+Genres: Action, Indie, RPG, Free To Play
+Link: https://store.steampowered.com/app/5365780
+==================================================
+
+==================================================
+Name: Blind Box Party
+Release Date: Dec 5, 2026
+Price: $1.99
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5576730
+==================================================
+
+==================================================
+Name: ChannelVR
+Release Date: Dec 5, 2026
+Price: $14.99 (-25%, was $19.99)
+Genres: Design & Illustration, Utilities
+Link: https://store.steampowered.com/app/4882300
+==================================================
+
+==================================================
+Name: SHADOW LINK～Two Of Me～
+Release Date: Dec 5, 2026
+Price: $2.70 (-10%, was $3.00)
+Genres: Action, Casual
+Link: https://store.steampowered.com/app/4650180
+==================================================
+
