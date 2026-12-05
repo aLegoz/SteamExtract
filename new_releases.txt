@@ -126628,3 +126628,230 @@ Genres: Casual, Indie, RPG, Free To Play
 Link: https://store.steampowered.com/app/5390930
 ==================================================
 
+
+--- Run: 2026-12-05 00:19:32 --- (28 new game(s) found)
+
+==================================================
+Name: Enforcers Revolt
+Release Date: Dec 4, 2026
+Price: $4.99
+Genres: Action
+Link: https://store.steampowered.com/app/2889940
+==================================================
+
+==================================================
+Name: Tidy Up the Christmas Market
+Release Date: Dec 4, 2026
+Price: $5.99
+Genres: Adventure, Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5224820
+==================================================
+
+==================================================
+Name: Get Your Cards in a Row
+Release Date: Dec 4, 2026
+Price: $5.59 (-20%, was $6.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5577270
+==================================================
+
+==================================================
+Name: Town of Tinysville
+Release Date: Dec 4, 2026
+Price: $8.99 (-10%, was $9.99)
+Genres: Strategy
+Link: https://store.steampowered.com/app/4264060
+==================================================
+
+==================================================
+Name: Brownie Clicker
+Release Date: Dec 4, 2026
+Price: $6.29 (-10%, was $6.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5518660
+==================================================
+
+==================================================
+Name: ASCII Realms
+Release Date: Dec 4, 2026
+Price: Free to Play
+Genres: Action, Adventure, Indie, Massively Multiplayer, RPG, Free To Play
+Link: https://store.steampowered.com/app/5469630
+==================================================
+
+==================================================
+Name: DEAD TIME
+Release Date: Dec 4, 2026
+Price: $4.89 (-30%, was $6.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5176820
+==================================================
+
+==================================================
+Name: Kitchen Tidy
+Release Date: Dec 4, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5020760
+==================================================
+
+==================================================
+Name: Final Fist
+Release Date: Dec 4, 2026
+Price: $0.99
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/5189870
+==================================================
+
+==================================================
+Name: Grounds Crew
+Release Date: Dec 4, 2026
+Price: $5.99 (-25%, was $7.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5481640
+==================================================
+
+==================================================
+Name: Office Sluts
+Release Date: Dec 4, 2026
+Price: $8.99 (-40%, was $14.99)
+Genres: Adventure, Casual
+Link: https://store.steampowered.com/app/4334960
+==================================================
+
+==================================================
+Name: Last Latch
+Release Date: Dec 4, 2026
+Price: $14.69 (-30%, was $20.99)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/5623210
+==================================================
+
+==================================================
+Name: Slimy Dude
+Release Date: Dec 4, 2026
+Price: $2.50 (-15%, was $2.95)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/4868530
+==================================================
+
+==================================================
+Name: V!be Bunny
+Release Date: Dec 4, 2026
+Price: $14.99
+Genres: Indie
+Link: https://store.steampowered.com/app/4664320
+==================================================
+
+==================================================
+Name: Sea of Tranquility
+Release Date: Dec 4, 2026
+Price: $9.89 (-10%, was $10.99)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/3784750
+==================================================
+
+==================================================
+Name: Evil Of Fate
+Release Date: Dec 4, 2026
+Price: $5.59 (-20%, was $6.99)
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/2212680
+==================================================
+
+==================================================
+Name: Shadow Sovereign
+Release Date: Dec 4, 2026
+Price: $9.99
+Genres: Casual, Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/5001210
+==================================================
+
+==================================================
+Name: Snoozin' Santa: Gift Heist
+Release Date: Dec 4, 2026
+Price: Free to Play
+Genres: Action, Casual, Indie, Free To Play
+Link: https://store.steampowered.com/app/5620620
+==================================================
+
+==================================================
+Name: Reliquary
+Release Date: Dec 4, 2026
+Price: $2.99
+Genres: Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/5559390
+==================================================
+
+==================================================
+Name: Cyber Arena
+Release Date: Dec 4, 2026
+Price: $8.99 (-10%, was $9.99)
+Genres: Action, Casual, Strategy
+Link: https://store.steampowered.com/app/3431530
+==================================================
+
+==================================================
+Name: Caracol - Wars of Religion in the 17th Century
+Release Date: Dec 4, 2026
+Price: $14.99 (-25%, was $19.99)
+Genres: Indie, Strategy
+Link: https://store.steampowered.com/app/4701930
+==================================================
+
+==================================================
+Name: Sort the Red Pandas: Tidy Up & Shelve
+Release Date: Dec 4, 2026
+Price: $5.39 (-10%, was $5.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5320000
+==================================================
+
+==================================================
+Name: Neonverse Defenders
+Release Date: Dec 4, 2026
+Price: $7.49 (-25%, was $9.99)
+Genres: Indie, Strategy
+Link: https://store.steampowered.com/app/1540920
+==================================================
+
+==================================================
+Name: MEMOLOGY: THE 2000's
+Release Date: Dec 4, 2026
+Price: $1.79 (-10%, was $1.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5213840
+==================================================
+
+==================================================
+Name: LYSSA: Goddess of Rage
+Release Date: Dec 4, 2026
+Price: Free to Play
+Genres: Action, Adventure, Massively Multiplayer, RPG, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5096020
+==================================================
+
+==================================================
+Name: Scrappy Craft
+Release Date: Dec 4, 2026
+Price: $4.79 (-40%, was $7.99)
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/4359360
+==================================================
+
+==================================================
+Name: Shellcrushers
+Release Date: Dec 4, 2026
+Price: $10.39 (-20%, was $12.99)
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5536190
+==================================================
+
+==================================================
+Name: Too Many Capybaras: Sort Together
+Release Date: Dec 4, 2026
+Price: $3.74 (-25%, was $4.99)
+Genres: Casual, Simulation
+Link: https://store.steampowered.com/app/5306780
+==================================================
+
