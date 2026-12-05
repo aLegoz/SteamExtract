@@ -127034,3 +127034,182 @@ Genres: Adventure
 Link: https://store.steampowered.com/app/4799980
 ==================================================
 
+
+--- Run: 2026-12-05 17:35:02 --- (22 new game(s) found)
+
+==================================================
+Name: CellMates
+Release Date: Dec 5, 2026
+Price: $3.49 (-30%, was $4.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5546050
+==================================================
+
+==================================================
+Name: Pay To Die
+Release Date: Dec 5, 2026
+Price: $8.99 (-10%, was $9.99)
+Genres: Adventure, Casual
+Link: https://store.steampowered.com/app/5528530
+==================================================
+
+==================================================
+Name: The Regreening
+Release Date: Dec 5, 2026
+Price: $14.39 (-10%, was $15.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/3419080
+==================================================
+
+==================================================
+Name: Oomi’s Nook
+Release Date: Dec 5, 2026
+Price: $7.49 (-25%, was $9.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/4164330
+==================================================
+
+==================================================
+Name: Pub Brawl
+Release Date: Dec 5, 2026
+Price: $7.99
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5598600
+==================================================
+
+==================================================
+Name: Void Sirens
+Release Date: Dec 5, 2026
+Price: Free to Play
+Genres: Action, Adventure, Casual, Indie, RPG, Strategy, Free To Play
+Link: https://store.steampowered.com/app/4207470
+==================================================
+
+==================================================
+Name: IS THIS FEMBOY TAKEN⁉️
+Release Date: Dec 5, 2026
+Price: $8.99 (-40%, was $14.99)
+Genres: Adventure, Casual, RPG, Simulation
+Link: https://store.steampowered.com/app/5180060
+==================================================
+
+==================================================
+Name: RBQ
+Release Date: Dec 5, 2026
+Price: Free to Play
+Genres: Simulation, Free To Play
+Link: https://store.steampowered.com/app/5607090
+==================================================
+
+==================================================
+Name: The Plushie Atelier
+Release Date: Dec 5, 2026
+Price: $11.19 (-20%, was $13.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5533980
+==================================================
+
+==================================================
+Name: Used Car Dealer Simulator
+Release Date: Dec 5, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Casual, Simulation
+Link: https://store.steampowered.com/app/4763810
+==================================================
+
+==================================================
+Name: Spot the Symbol
+Release Date: Dec 5, 2026
+Price: $1.19 (-40%, was $1.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5556050
+==================================================
+
+==================================================
+Name: Reign of Hollow
+Release Date: Dec 5, 2026
+Price: $14.99 (-25%, was $19.99)
+Genres: Action
+Link: https://store.steampowered.com/app/5265530
+==================================================
+
+==================================================
+Name: Saltwind: Idle Island Tycoon
+Release Date: Dec 5, 2026
+Price: $6.99
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5529360
+==================================================
+
+==================================================
+Name: BENEATH PARADISE
+Release Date: Dec 5, 2026
+Price: $4.79 (-40%, was $7.99)
+Genres: Action, Adventure, RPG
+Link: https://store.steampowered.com/app/5500750
+==================================================
+
+==================================================
+Name: Wakelocked
+Release Date: Dec 5, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: Adventure, Indie, RPG
+Link: https://store.steampowered.com/app/5558520
+==================================================
+
+==================================================
+Name: Techfront
+Release Date: Dec 5, 2026
+Price: $11.99
+Genres: Indie, Strategy
+Link: https://store.steampowered.com/app/5170690
+==================================================
+
+==================================================
+Name: ExcessiveFirepower
+Release Date: Dec 5, 2026
+Price: $7.19 (-10%, was $7.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5553910
+==================================================
+
+==================================================
+Name: PRINCESS QUEST
+Release Date: Dec 5, 2026
+Price: $2.99
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/4591820
+==================================================
+
+==================================================
+Name: My Otaku Girlfriend
+Release Date: Dec 5, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Casual, Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/5002300
+==================================================
+
+==================================================
+Name: Shapeless
+Release Date: Dec 5, 2026
+Price: $5.00
+Genres: Adventure, Indie, Strategy
+Link: https://store.steampowered.com/app/5392310
+==================================================
+
+==================================================
+Name: PAGANS
+Release Date: Dec 5, 2026
+Price: $3.99
+Genres: Indie, Strategy
+Link: https://store.steampowered.com/app/4822040
+==================================================
+
+==================================================
+Name: Plunderfall
+Release Date: Dec 4, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Indie
+Link: https://store.steampowered.com/app/4826880
+==================================================
+
