@@ -127288,3 +127288,62 @@ Genres: Action, Casual
 Link: https://store.steampowered.com/app/4650180
 ==================================================
 
+
+--- Run: 2026-12-06 04:33:34 --- (7 new game(s) found)
+
+==================================================
+Name: XENOBLAST
+Release Date: Dec 5, 2026
+Price: $4.99
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/4371490
+==================================================
+
+==================================================
+Name: Snowcraft Multiplayer
+Release Date: Dec 5, 2026
+Price: Free to Play
+Genres: Casual, Free To Play
+Link: https://store.steampowered.com/app/5501920
+==================================================
+
+==================================================
+Name: The Digital Void
+Release Date: Dec 5, 2026
+Price: $2.99 (-40%, was $4.99)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/2872640
+==================================================
+
+==================================================
+Name: Stock Den
+Release Date: Dec 5, 2026
+Price: $3.59 (-20%, was $4.49)
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5459660
+==================================================
+
+==================================================
+Name: 通魂纸 Tonghun Paper
+Release Date: Dec 5, 2026
+Price: $7.99
+Genres: Adventure
+Link: https://store.steampowered.com/app/5330150
+==================================================
+
+==================================================
+Name: Avalanca
+Release Date: Dec 5, 2026
+Price: $9.99
+Genres: Action, Adventure, Casual, Racing, Sports
+Link: https://store.steampowered.com/app/2435520
+==================================================
+
+==================================================
+Name: Moscow Lizards vs Aliens
+Release Date: Dec 5, 2026
+Price: $0.59 (-40%, was $0.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5590870
+==================================================
+
