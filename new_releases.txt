@@ -127486,3 +127486,158 @@ Genres: Casual
 Link: https://store.steampowered.com/app/4094490
 ==================================================
 
+
+--- Run: 2026-12-06 22:08:19 --- (19 new game(s) found)
+
+==================================================
+Name: Your Drunken Girl
+Release Date: Dec 6, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Casual, Simulation
+Link: https://store.steampowered.com/app/4605230
+==================================================
+
+==================================================
+Name: JIGSEUM: Assemble Jigsaws with Magic
+Release Date: Dec 6, 2026
+Price: $5.09 (-15%, was $5.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5137230
+==================================================
+
+==================================================
+Name: Garment Line
+Release Date: Dec 6, 2026
+Price: $8.99 (-10%, was $9.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5408620
+==================================================
+
+==================================================
+Name: Spaceship Merchant Phouli
+Release Date: Dec 6, 2026
+Price: $7.99
+Genres: Action, Indie, Simulation
+Link: https://store.steampowered.com/app/5370530
+==================================================
+
+==================================================
+Name: Sort & Sorcery
+Release Date: Dec 6, 2026
+Price: $3.19 (-20%, was $3.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5620120
+==================================================
+
+==================================================
+Name: Jibbers
+Release Date: Dec 6, 2026
+Price: $19.99 (-20%, was $24.99)
+Genres: Indie, Simulation, Sports
+Link: https://store.steampowered.com/app/4314170
+==================================================
+
+==================================================
+Name: ConsoleMouse
+Release Date: Dec 6, 2026
+Price: $11.99 (-20%, was $14.99)
+Genres: Utilities
+Link: https://store.steampowered.com/app/5417970
+==================================================
+
+==================================================
+Name: Little Kingdom Xiangqi
+Release Date: Dec 6, 2026
+Price: $7.99
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5608340
+==================================================
+
+==================================================
+Name: Undercrown: Protect the Deadland
+Release Date: Dec 6, 2026
+Price: $9.99
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5540910
+==================================================
+
+==================================================
+Name: Diving Club
+Release Date: Dec 6, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Sports
+Link: https://store.steampowered.com/app/5618940
+==================================================
+
+==================================================
+Name: Gnomes Garden: Fairy Kingdom
+Release Date: Dec 6, 2026
+Price: $19.99
+Genres: Casual, Simulation, Strategy
+Link: https://store.steampowered.com/app/5482850
+==================================================
+
+==================================================
+Name: Trade Rivals - Goblin Age
+Release Date: Dec 6, 2026
+Price: $3.15 (-25%, was $4.20)
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/3420920
+==================================================
+
+==================================================
+Name: Team Buddies
+Release Date: Dec 6, 2026
+Price: $16.99
+Genres: Action, Adventure, Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/3521810
+==================================================
+
+==================================================
+Name: 3D Printing Store Simulator
+Release Date: Dec 6, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: Indie, Simulation
+Link: https://store.steampowered.com/app/5353020
+==================================================
+
+==================================================
+Name: Its Just Rocks
+Release Date: Dec 6, 2026
+Price: Free to Play
+Genres: Casual, Indie, Simulation, Free To Play
+Link: https://store.steampowered.com/app/5587630
+==================================================
+
+==================================================
+Name: Infinite Bookshelf
+Release Date: Dec 6, 2026
+Price: $0.99
+Genres: Casual
+Link: https://store.steampowered.com/app/5612980
+==================================================
+
+==================================================
+Name: Gorgeous Mother & Daughter Submit to Me
+Release Date: Dec 6, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: RPG
+Link: https://store.steampowered.com/app/4876370
+==================================================
+
+==================================================
+Name: Zombies Idle Defense Tycoon
+Release Date: Dec 6, 2026
+Price: $3.34 (-33%, was $4.99)
+Genres: Casual, Strategy
+Link: https://store.steampowered.com/app/5434890
+==================================================
+
+==================================================
+Name: Don't Touch Me - Goblin Zombies
+Release Date: Dec 6, 2026
+Price: $1.80 (-10%, was $2.00)
+Genres: Action, Casual, Indie, RPG
+Link: https://store.steampowered.com/app/5158270
+==================================================
+
