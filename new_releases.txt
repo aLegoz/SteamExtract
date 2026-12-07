@@ -127748,3 +127748,230 @@ Genres: Casual, Indie
 Link: https://store.steampowered.com/app/3590370
 ==================================================
 
+
+--- Run: 2026-12-07 14:22:28 --- (28 new game(s) found)
+
+==================================================
+Name: The Edutainment Vortex Diner
+Release Date: Dec 7, 2026
+Price: Free to Play
+Genres: Casual, Indie, Free To Play
+Link: https://store.steampowered.com/app/4993020
+==================================================
+
+==================================================
+Name: Fary-Clary!
+Release Date: Dec 7, 2026
+Price: $1.19 (-40%, was $1.99)
+Genres: Action, Casual
+Link: https://store.steampowered.com/app/5023180
+==================================================
+
+==================================================
+Name: Dose of Order: Pharmacy Tidy Up
+Release Date: Dec 7, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Simulation
+Link: https://store.steampowered.com/app/5535150
+==================================================
+
+==================================================
+Name: Trisfera
+Release Date: Dec 7, 2026
+Price: $7.64 (-15%, was $8.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5490760
+==================================================
+
+==================================================
+Name: OverWorked: Santa's Workshop
+Release Date: Dec 7, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Action, Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5572360
+==================================================
+
+==================================================
+Name: ホワイトノウェイ（Stay on the white lines）
+Release Date: Dec 7, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Action, Adventure, Casual
+Link: https://store.steampowered.com/app/4652090
+==================================================
+
+==================================================
+Name: Unmatched Ego 2 - Soccer Action
+Release Date: Dec 7, 2026
+Price: $4.99
+Genres: Action, Simulation, Sports
+Link: https://store.steampowered.com/app/5098490
+==================================================
+
+==================================================
+Name: Too Fun
+Release Date: Dec 7, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5563130
+==================================================
+
+==================================================
+Name: Counting Sand in the Sahara
+Release Date: Dec 7, 2026
+Price: $1.19 (-40%, was $1.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5330350
+==================================================
+
+==================================================
+Name: Dogfight Era: Origins
+Release Date: Dec 7, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Action, Indie, Simulation
+Link: https://store.steampowered.com/app/4846880
+==================================================
+
+==================================================
+Name: Populus Run: Encore
+Release Date: Dec 7, 2026
+Price: $5.59 (-20%, was $6.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/3989220
+==================================================
+
+==================================================
+Name: Death by Taxes
+Release Date: Dec 7, 2026
+Price: $5.39 (-10%, was $5.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/4696280
+==================================================
+
+==================================================
+Name: Pantheon
+Release Date: Dec 7, 2026
+Price: $4.99
+Genres: RPG
+Link: https://store.steampowered.com/app/4599180
+==================================================
+
+==================================================
+Name: Tidy Up The Christmas Shop
+Release Date: Dec 7, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5191240
+==================================================
+
+==================================================
+Name: Sushi On Wheels
+Release Date: Dec 7, 2026
+Price: $9.74 (-25%, was $12.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/3749760
+==================================================
+
+==================================================
+Name: Retro Game Collector Simulator
+Release Date: Dec 7, 2026
+Price: $11.04 (-15%, was $12.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5355930
+==================================================
+
+==================================================
+Name: Ragdoll Ranch
+Release Date: Dec 7, 2026
+Price: $5.99
+Genres: Action, Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5387980
+==================================================
+
+==================================================
+Name: VTC - Voice To Chat
+Release Date: Dec 7, 2026
+Price: $2.39 (-20%, was $2.99)
+Genres: Utilities
+Link: https://store.steampowered.com/app/4794280
+==================================================
+
+==================================================
+Name: Nail It Or Fail It
+Release Date: Dec 7, 2026
+Price: $4.80 (-20%, was $6.00)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/4577740
+==================================================
+
+==================================================
+Name: Retro Party
+Release Date: Dec 7, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Action, Adventure, Casual, Indie, Racing, Sports, Strategy
+Link: https://store.steampowered.com/app/5534140
+==================================================
+
+==================================================
+Name: Pro Football GM 2026
+Release Date: Dec 7, 2026
+Price: $10.79 (-10%, was $11.99)
+Genres: Indie, Simulation, Sports, Strategy
+Link: https://store.steampowered.com/app/5541770
+==================================================
+
+==================================================
+Name: DETONUMBER!
+Release Date: Dec 7, 2026
+Price: $2.39 (-20%, was $2.99)
+Genres: Action, Strategy
+Link: https://store.steampowered.com/app/5555520
+==================================================
+
+==================================================
+Name: Stellar Mage
+Release Date: Dec 7, 2026
+Price: $6.39 (-20%, was $7.99)
+Genres: Action, RPG
+Link: https://store.steampowered.com/app/5616510
+==================================================
+
+==================================================
+Name: ChopZPT
+Release Date: Dec 7, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5630660
+==================================================
+
+==================================================
+Name: Clarity's Calling
+Release Date: Dec 7, 2026
+Price: Free to Play
+Genres: Indie, Free To Play
+Link: https://store.steampowered.com/app/5476310
+==================================================
+
+==================================================
+Name: Desktop Forge
+Release Date: Dec 7, 2026
+Price: Free to Play
+Genres: Indie, Simulation, Free To Play
+Link: https://store.steampowered.com/app/5016990
+==================================================
+
+==================================================
+Name: Seek Shellter
+Release Date: Dec 7, 2026
+Price: $11.99 (-20%, was $14.99)
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/4520870
+==================================================
+
+==================================================
+Name: Supreme Legend
+Release Date: Dec 6, 2026
+Price: Free to Play
+Genres: Action, Adventure, Casual, Massively Multiplayer, Racing, RPG, Strategy, Free To Play
+Link: https://store.steampowered.com/app/3656280
+==================================================
+
