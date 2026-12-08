@@ -128210,3 +128210,190 @@ Genres: Casual, Indie, Simulation
 Link: https://store.steampowered.com/app/5595120
 ==================================================
 
+
+--- Run: 2026-12-08 14:59:42 --- (23 new game(s) found)
+
+==================================================
+Name: King Dies Rich
+Release Date: Dec 8, 2026
+Price: $4.19 (-40%, was $6.99)
+Genres: Action, Indie, RPG
+Link: https://store.steampowered.com/app/5377410
+==================================================
+
+==================================================
+Name: Unexpected Consequences
+Release Date: Dec 8, 2026
+Price: $6.99 (-30%, was $9.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/2552130
+==================================================
+
+==================================================
+Name: La Famiglia
+Release Date: Dec 8, 2026
+Price: $7.19 (-10%, was $7.99)
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/4943660
+==================================================
+
+==================================================
+Name: Something is Wrong with the Library
+Release Date: Dec 8, 2026
+Price: $8.99 (-10%, was $9.99)
+Genres: Simulation
+Link: https://store.steampowered.com/app/3971340
+==================================================
+
+==================================================
+Name: Pickle Factory
+Release Date: Dec 8, 2026
+Price: $6.79 (-15%, was $7.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5307680
+==================================================
+
+==================================================
+Name: ExoImperium: Space Tycoon
+Release Date: Dec 8, 2026
+Price: Free to Play
+Genres: Indie, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5606340
+==================================================
+
+==================================================
+Name: Astral Echelons
+Release Date: Dec 8, 2026
+Price: $9.99
+Genres: Action, Adventure, Indie, RPG, Simulation
+Link: https://store.steampowered.com/app/4600800
+==================================================
+
+==================================================
+Name: 跃向天空
+Release Date: Dec 8, 2026
+Price: Free to Play
+Genres: Free To Play
+Link: https://store.steampowered.com/app/5479460
+==================================================
+
+==================================================
+Name: Drunken Goddess Reflux
+Release Date: Dec 8, 2026
+Price: $4.99
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/4150720
+==================================================
+
+==================================================
+Name: 领航员计划 Navigator Project
+Release Date: Dec 8, 2026
+Price: $11.19 (-20%, was $13.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/3123420
+==================================================
+
+==================================================
+Name: MegaMagnate
+Release Date: Dec 8, 2026
+Price: Free to Play
+Genres: Indie, Simulation, Strategy, Free To Play
+Link: https://store.steampowered.com/app/2863700
+==================================================
+
+==================================================
+Name: Tour - Chess Puzzles
+Release Date: Dec 8, 2026
+Price: $11.04 (-15%, was $12.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/3885850
+==================================================
+
+==================================================
+Name: The Last Grave Job
+Release Date: Dec 8, 2026
+Price: $4.89 (-30%, was $6.99)
+Genres: Indie
+Link: https://store.steampowered.com/app/4574740
+==================================================
+
+==================================================
+Name: Propanol
+Release Date: Dec 8, 2026
+Price: $11.99
+Genres: Indie, Racing, Sports
+Link: https://store.steampowered.com/app/5158560
+==================================================
+
+==================================================
+Name: DraFG
+Release Date: Dec 8, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: Action, Adventure, Indie, RPG, Utilities
+Link: https://store.steampowered.com/app/4934180
+==================================================
+
+==================================================
+Name: Blood of Rome
+Release Date: Dec 8, 2026
+Price: $8.99 (-10%, was $9.99)
+Genres: Action, Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/2659460
+==================================================
+
+==================================================
+Name: Summer for ANT
+Release Date: Dec 8, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Casual, Simulation
+Link: https://store.steampowered.com/app/5162770
+==================================================
+
+==================================================
+Name: Basketball Manager 2027
+Release Date: Dec 8, 2026
+Price: $19.99
+Genres: Simulation, Sports, Strategy
+Link: https://store.steampowered.com/app/5628430
+==================================================
+
+==================================================
+Name: Little Bettas
+Release Date: Dec 8, 2026
+Price: $9.95 (-17%, was $11.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5127690
+==================================================
+
+==================================================
+Name: The Unhidden
+Release Date: Dec 8, 2026
+Price: $9.99
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/5226140
+==================================================
+
+==================================================
+Name: Typing Frankenstein
+Release Date: Dec 8, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Casual
+Link: https://store.steampowered.com/app/4550810
+==================================================
+
+==================================================
+Name: Giri-Jump Star Rush
+Release Date: Dec 8, 2026
+Price: $4.24 (-15%, was $4.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/4207890
+==================================================
+
+==================================================
+Name: Shattered Realm Rebirth
+Release Date: Dec 8, 2026
+Price: $11.19 (-20%, was $13.99)
+Genres: Action, Adventure, Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/4112640
+==================================================
+
