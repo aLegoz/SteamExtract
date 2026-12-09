@@ -128397,3 +128397,214 @@ Genres: Action, Adventure, Indie, RPG, Strategy
 Link: https://store.steampowered.com/app/4112640
 ==================================================
 
+
+--- Run: 2026-12-09 01:09:57 --- (26 new game(s) found)
+
+==================================================
+Name: The Isolated
+Release Date: Dec 8, 2026
+Price: $0.69 (-30%, was $0.99)
+Genres: Action, Adventure, Simulation
+Link: https://store.steampowered.com/app/3328940
+==================================================
+
+==================================================
+Name: Immortum
+Release Date: Dec 8, 2026
+Price: $9.74 (-25%, was $12.99)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/3484010
+==================================================
+
+==================================================
+Name: The Last Curator
+Release Date: Dec 8, 2026
+Price: $8.99 (-10%, was $9.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5343300
+==================================================
+
+==================================================
+Name: H.I.V.E. UNIT
+Release Date: Dec 8, 2026
+Price: $7.19 (-20%, was $8.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/4822910
+==================================================
+
+==================================================
+Name: EYESIGHT
+Release Date: Dec 8, 2026
+Price: $7.19 (-10%, was $7.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5525950
+==================================================
+
+==================================================
+Name: Hallbound Baseball Life
+Release Date: Dec 8, 2026
+Price: Free to Play
+Genres: Indie, RPG, Simulation, Sports, Free To Play
+Link: https://store.steampowered.com/app/5604040
+==================================================
+
+==================================================
+Name: Gooner Theft Auto Sex
+Release Date: Dec 8, 2026
+Price: $3.74 (-25%, was $4.99)
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/5189130
+==================================================
+
+==================================================
+Name: Snake Ultimate
+Release Date: Dec 8, 2026
+Price: Free to Play
+Genres: Adventure, Casual, Free To Play
+Link: https://store.steampowered.com/app/3426640
+==================================================
+
+==================================================
+Name: When Pigs Fly
+Release Date: Dec 8, 2026
+Price: $6.29 (-10%, was $6.99)
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/4887270
+==================================================
+
+==================================================
+Name: Elf Delivery
+Release Date: Dec 8, 2026
+Price: $2.24 (-25%, was $2.99)
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/5565260
+==================================================
+
+==================================================
+Name: SqueeGee: Window Cleaning Simulator
+Release Date: Dec 8, 2026
+Price: $2.99
+Genres: Simulation
+Link: https://store.steampowered.com/app/5424560
+==================================================
+
+==================================================
+Name: Echoes of Another Sky
+Release Date: Dec 8, 2026
+Price: $8.99 (-10%, was $9.99)
+Genres: Action, Adventure, RPG
+Link: https://store.steampowered.com/app/5363310
+==================================================
+
+==================================================
+Name: My Snake Likes Apples
+Release Date: Dec 8, 2026
+Price: $2.69 (-10%, was $2.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5026980
+==================================================
+
+==================================================
+Name: Loop One: Done
+Release Date: Dec 8, 2026
+Price: $11.99 (-20%, was $14.99)
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/4530230
+==================================================
+
+==================================================
+Name: Sluismaker
+Release Date: Dec 8, 2026
+Price: $2.99 (-40%, was $4.99)
+Genres: Action, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5586130
+==================================================
+
+==================================================
+Name: OnlyFarms: Tidy Up! 
+Release Date: Dec 8, 2026
+Price: $5.39 (-10%, was $5.99)
+Genres: Adventure, Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5403760
+==================================================
+
+==================================================
+Name: The Rift Machine
+Release Date: Dec 8, 2026
+Price: $5.09 (-15%, was $5.99)
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/3694460
+==================================================
+
+==================================================
+Name: Stolen Ballots, Stolen Kisses
+Release Date: Dec 8, 2026
+Price: $4.19 (-40%, was $6.99)
+Genres: Adventure, Simulation
+Link: https://store.steampowered.com/app/5485740
+==================================================
+
+==================================================
+Name: Chad Billionaire
+Release Date: Dec 8, 2026
+Price: Free to Play
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5381380
+==================================================
+
+==================================================
+Name: Slop Slop
+Release Date: Dec 8, 2026
+Price: Free to Play
+Genres: Action, Free To Play
+Link: https://store.steampowered.com/app/4799050
+==================================================
+
+==================================================
+Name: Pokermancer
+Release Date: Dec 8, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5008370
+==================================================
+
+==================================================
+Name: Toñita
+Release Date: Dec 8, 2026
+Price: $2.24 (-25%, was $2.99)
+Genres: Action, Indie, Racing
+Link: https://store.steampowered.com/app/5219760
+==================================================
+
+==================================================
+Name: YOLKA: 90s New Year Simulator
+Release Date: Dec 8, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Adventure, Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/4843140
+==================================================
+
+==================================================
+Name: Deck Forge
+Release Date: Dec 8, 2026
+Price: $6.99 (-30%, was $9.99)
+Genres: Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/4874970
+==================================================
+
+==================================================
+Name: Club XV: Rugby Manager
+Release Date: Dec 8, 2026
+Price: $19.99
+Genres: Simulation, Sports
+Link: https://store.steampowered.com/app/5589790
+==================================================
+
+==================================================
+Name: Tiny Industry
+Release Date: Dec 8, 2026
+Price: $5.24 (-25%, was $6.99)
+Genres: Casual, Simulation
+Link: https://store.steampowered.com/app/5020100
+==================================================
+
