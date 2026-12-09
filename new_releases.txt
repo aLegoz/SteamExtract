@@ -128608,3 +128608,214 @@ Genres: Casual, Simulation
 Link: https://store.steampowered.com/app/5020100
 ==================================================
 
+
+--- Run: 2026-12-09 13:51:20 --- (26 new game(s) found)
+
+==================================================
+Name: Silent Still 3
+Release Date: Dec 9, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Indie, Simulation
+Link: https://store.steampowered.com/app/4366240
+==================================================
+
+==================================================
+Name: InOut
+Release Date: Dec 9, 2026
+Price: $7.64 (-10%, was $8.49)
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/3798350
+==================================================
+
+==================================================
+Name: OPEN UP! IT'S ME
+Release Date: Dec 9, 2026
+Price: $5.39 (-10%, was $5.99)
+Genres: Indie
+Link: https://store.steampowered.com/app/5418810
+==================================================
+
+==================================================
+Name: Rig'n'Roll: GOLD
+Release Date: Dec 9, 2026
+Price: $6.29 (-10%, was $6.99)
+Genres: Racing, Simulation
+Link: https://store.steampowered.com/app/5568300
+==================================================
+
+==================================================
+Name: Tiny RTS
+Release Date: Dec 9, 2026
+Price: Free to Play
+Genres: Action, RPG, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5328060
+==================================================
+
+==================================================
+Name: Party Rounds
+Release Date: Dec 9, 2026
+Price: $4.24 (-15%, was $4.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5330960
+==================================================
+
+==================================================
+Name: Hop & Push
+Release Date: Dec 9, 2026
+Price: $3.99
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5589710
+==================================================
+
+==================================================
+Name: Avian Deity
+Release Date: Dec 9, 2026
+Price: $3.59 (-10%, was $3.99)
+Genres: Indie, Strategy
+Link: https://store.steampowered.com/app/4612030
+==================================================
+
+==================================================
+Name: Mycelium Protocol: Prologue
+Release Date: Dec 9, 2026
+Price: Free to Play
+Genres: Adventure, Free To Play
+Link: https://store.steampowered.com/app/5167940
+==================================================
+
+==================================================
+Name: Abyss Haul
+Release Date: Dec 9, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/4868800
+==================================================
+
+==================================================
+Name: Meowward
+Release Date: Dec 9, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Indie, Massively Multiplayer, Simulation
+Link: https://store.steampowered.com/app/5548680
+==================================================
+
+==================================================
+Name: Pages of Tomorrow
+Release Date: Dec 9, 2026
+Price: $8.09 (-10%, was $8.99)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/4021250
+==================================================
+
+==================================================
+Name: Siberian Prison Builder
+Release Date: Dec 9, 2026
+Price: $15.29 (-10%, was $16.99)
+Genres: Simulation
+Link: https://store.steampowered.com/app/5510860
+==================================================
+
+==================================================
+Name: Lumenflow
+Release Date: Dec 9, 2026
+Price: $0.99
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/5629580
+==================================================
+
+==================================================
+Name: Sweep PC
+Release Date: Dec 9, 2026
+Price: $1.19 (-40%, was $1.99)
+Genres: Utilities
+Link: https://store.steampowered.com/app/5538440
+==================================================
+
+==================================================
+Name: Rock Racer GOLD
+Release Date: Dec 9, 2026
+Price: $4.99
+Genres: Action, Racing, Sports
+Link: https://store.steampowered.com/app/5606120
+==================================================
+
+==================================================
+Name: Sir, You see that Dons?
+Release Date: Dec 9, 2026
+Price: $3.49 (-30%, was $4.99)
+Genres: Action, Indie, Strategy
+Link: https://store.steampowered.com/app/5599590
+==================================================
+
+==================================================
+Name: Doody Calls - Turd World War
+Release Date: Dec 9, 2026
+Price: $4.99
+Genres: Action
+Link: https://store.steampowered.com/app/5604300
+==================================================
+
+==================================================
+Name: Geometry Loop
+Release Date: Dec 9, 2026
+Price: $1.99
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/3718640
+==================================================
+
+==================================================
+Name: 过关斩将
+Release Date: Dec 9, 2026
+Price: $7.19 (-10%, was $7.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5601820
+==================================================
+
+==================================================
+Name: Shogi: AI’s Forbidden Move
+Release Date: Dec 9, 2026
+Price: $3.19 (-20%, was $3.99)
+Genres: Strategy
+Link: https://store.steampowered.com/app/3971680
+==================================================
+
+==================================================
+Name: Achievement Clicker Pro
+Release Date: Dec 9, 2026
+Price: $1.19 (-40%, was $1.99)
+Genres: Action, Indie, Simulation
+Link: https://store.steampowered.com/app/5508960
+==================================================
+
+==================================================
+Name: Mercenary Survivors
+Release Date: Dec 9, 2026
+Price: $4.24 (-15%, was $4.99)
+Genres: Action, Indie, RPG
+Link: https://store.steampowered.com/app/5637870
+==================================================
+
+==================================================
+Name: GAEKGWI
+Release Date: Dec 9, 2026
+Price: $5.09 (-15%, was $5.99)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/5456460
+==================================================
+
+==================================================
+Name: Carpet Forge
+Release Date: Dec 9, 2026
+Price: $7.64 (-15%, was $8.99)
+Genres: Strategy
+Link: https://store.steampowered.com/app/5623810
+==================================================
+
+==================================================
+Name: Midnight Toybox
+Release Date: Dec 9, 2026
+Price: $1.79 (-40%, was $2.99)
+Genres: Adventure, Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5191130
+==================================================
+
