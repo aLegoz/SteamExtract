@@ -129054,3 +129054,230 @@ Genres: Adventure, Casual
 Link: https://store.steampowered.com/app/5209580
 ==================================================
 
+
+--- Run: 2026-12-10 20:24:24 --- (28 new game(s) found)
+
+==================================================
+Name: Backframes: Escape Together
+Release Date: Dec 10, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/3344520
+==================================================
+
+==================================================
+Name: Arithmancy
+Release Date: Dec 10, 2026
+Price: $14.99
+Genres: Adventure, Indie, Strategy
+Link: https://store.steampowered.com/app/4807210
+==================================================
+
+==================================================
+Name: Spray to Grail
+Release Date: Dec 10, 2026
+Price: $4.19 (-30%, was $5.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5069580
+==================================================
+
+==================================================
+Name: Shapes N Music
+Release Date: Dec 10, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/3903050
+==================================================
+
+==================================================
+Name: Sisyphus Inc.
+Release Date: Dec 10, 2026
+Price: $4.24 (-15%, was $4.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/4536530
+==================================================
+
+==================================================
+Name: Roll them all
+Release Date: Dec 10, 2026
+Price: $3.49 (-30%, was $4.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5095150
+==================================================
+
+==================================================
+Name: TV Station Tycoon
+Release Date: Dec 10, 2026
+Price: $5.35 (-33%, was $7.99)
+Genres: Simulation, Strategy
+Link: https://store.steampowered.com/app/5080430
+==================================================
+
+==================================================
+Name: Undying Knights
+Release Date: Dec 10, 2026
+Price: $6.39 (-20%, was $7.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/4001660
+==================================================
+
+==================================================
+Name: Lost Pirates
+Release Date: Dec 10, 2026
+Price: $17.99 (-10%, was $19.99)
+Genres: Indie, Strategy
+Link: https://store.steampowered.com/app/5164990
+==================================================
+
+==================================================
+Name: AWZ Wrestling : THE VIDEO GAME
+Release Date: Dec 10, 2026
+Price: $24.99
+Genres: Action, Adventure, Indie, Simulation, Sports
+Link: https://store.steampowered.com/app/5579060
+==================================================
+
+==================================================
+Name: Galaxization
+Release Date: Dec 10, 2026
+Price: $7.19 (-10%, was $7.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5579400
+==================================================
+
+==================================================
+Name: Screen Nook
+Release Date: Dec 10, 2026
+Price: $6.99
+Genres: Casual
+Link: https://store.steampowered.com/app/5141170
+==================================================
+
+==================================================
+Name: DIEATHLON
+Release Date: Dec 10, 2026
+Price: $6.39 (-20%, was $7.99)
+Genres: Action, Racing
+Link: https://store.steampowered.com/app/4212790
+==================================================
+
+==================================================
+Name: 10 Million Pixels
+Release Date: Dec 10, 2026
+Price: $5.99 (-25%, was $7.99)
+Genres: Adventure, Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/4738100
+==================================================
+
+==================================================
+Name: Hold The Mine
+Release Date: Dec 10, 2026
+Price: $9.74 (-35%, was $14.99)
+Genres: Strategy
+Link: https://store.steampowered.com/app/3164960
+==================================================
+
+==================================================
+Name: Red Rising
+Release Date: Dec 10, 2026
+Price: $17.99 (-10%, was $19.99)
+Genres: Casual, Strategy
+Link: https://store.steampowered.com/app/4653530
+==================================================
+
+==================================================
+Name: Starfuse
+Release Date: Dec 10, 2026
+Price: $4.24 (-15%, was $4.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5579170
+==================================================
+
+==================================================
+Name: Hoop Land
+Release Date: Dec 10, 2026
+Price: $13.49 (-10%, was $14.99)
+Genres: Simulation, Sports
+Link: https://store.steampowered.com/app/2453660
+==================================================
+
+==================================================
+Name: Breeder Protocol
+Release Date: Dec 10, 2026
+Price: $12.74 (-15%, was $14.99)
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/5507200
+==================================================
+
+==================================================
+Name: The Crooked Table
+Release Date: Dec 10, 2026
+Price: $3.19 (-20%, was $3.99)
+Genres: Casual
+Link: https://store.steampowered.com/app/5528270
+==================================================
+
+==================================================
+Name: Hell Control
+Release Date: Dec 10, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Action, Adventure
+Link: https://store.steampowered.com/app/5364070
+==================================================
+
+==================================================
+Name: Frogball
+Release Date: Dec 10, 2026
+Price: $4.99
+Genres: Indie
+Link: https://store.steampowered.com/app/5319740
+==================================================
+
+==================================================
+Name: Gemheart Valley
+Release Date: Dec 10, 2026
+Price: $15.99 (-20%, was $19.99)
+Genres: Adventure, Indie, Simulation
+Link: https://store.steampowered.com/app/5390180
+==================================================
+
+==================================================
+Name: Project Angels 2 - Visual Novel
+Release Date: Dec 10, 2026
+Price: $8.99 (-10%, was $9.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/4766910
+==================================================
+
+==================================================
+Name: Sweet Pet 2
+Release Date: Dec 10, 2026
+Price: $0.89 (-10%, was $0.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5251700
+==================================================
+
+==================================================
+Name: Deep Beep
+Release Date: Dec 10, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5545220
+==================================================
+
+==================================================
+Name: Neural Defense
+Release Date: Dec 10, 2026
+Price: $9.99
+Genres: Action, Indie, Strategy
+Link: https://store.steampowered.com/app/4922380
+==================================================
+
+==================================================
+Name: Delivery Claus: Santa Saves Christmas
+Release Date: Dec 10, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5626580
+==================================================
+
