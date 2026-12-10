@@ -128819,3 +128819,238 @@ Genres: Adventure, Casual, Indie, Strategy
 Link: https://store.steampowered.com/app/5191130
 ==================================================
 
+
+--- Run: 2026-12-10 04:46:16 --- (29 new game(s) found)
+
+==================================================
+Name: Dungeon: The Lantern Bearer
+Release Date: Dec 9, 2026
+Price: $6.99 (-30%, was $9.99)
+Genres: Action, Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/5324080
+==================================================
+
+==================================================
+Name: Idle War Legion: WW2
+Release Date: Dec 9, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Simulation
+Link: https://store.steampowered.com/app/5480090
+==================================================
+
+==================================================
+Name: GACHA MASH FIGHT
+Release Date: Dec 9, 2026
+Price: Free to Play
+Genres: Casual, Free To Play
+Link: https://store.steampowered.com/app/5201590
+==================================================
+
+==================================================
+Name: 履歴死ョ
+Release Date: Dec 9, 2026
+Price: $3.39 (-15%, was $3.99)
+Genres: Adventure, Indie, Simulation
+Link: https://store.steampowered.com/app/5113930
+==================================================
+
+==================================================
+Name: Recovered Occurrence
+Release Date: Dec 9, 2026
+Price: $4.99
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/4304150
+==================================================
+
+==================================================
+Name: Abyssal Lapidary
+Release Date: Dec 9, 2026
+Price: $15.83 (-12%, was $17.99)
+Genres: Indie, RPG, Simulation
+Link: https://store.steampowered.com/app/3797790
+==================================================
+
+==================================================
+Name: Sword Enhance
+Release Date: Dec 9, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5604770
+==================================================
+
+==================================================
+Name: OATHFRONT
+Release Date: Dec 9, 2026
+Price: $5.39 (-10%, was $5.99)
+Genres: Casual, Massively Multiplayer, RPG, Simulation, Strategy
+Link: https://store.steampowered.com/app/5534130
+==================================================
+
+==================================================
+Name: PUBPET SS
+Release Date: Dec 9, 2026
+Price: $9.89 (-10%, was $10.99)
+Genres: Casual, Simulation
+Link: https://store.steampowered.com/app/4107690
+==================================================
+
+==================================================
+Name: Her in the Abyss
+Release Date: Dec 9, 2026
+Price: $2.69 (-10%, was $2.99)
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/4145840
+==================================================
+
+==================================================
+Name: Lusty Tavern Rush
+Release Date: Dec 9, 2026
+Price: $14.99 (-25%, was $19.99)
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/4547820
+==================================================
+
+==================================================
+Name: 露娜2：拾光之约
+Release Date: Dec 9, 2026
+Price: Free to Play
+Genres: Action, Adventure, Massively Multiplayer, RPG, Free To Play
+Link: https://store.steampowered.com/app/5144040
+==================================================
+
+==================================================
+Name: A-Train 9 PRIME LINE
+Release Date: Dec 9, 2026
+Price: $69.99
+Genres: Simulation
+Link: https://store.steampowered.com/app/5006320
+==================================================
+
+==================================================
+Name: Digging Deeper Digger
+Release Date: Dec 9, 2026
+Price: $4.24 (-15%, was $4.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5641660
+==================================================
+
+==================================================
+Name: FIND ALL 10: Greece
+Release Date: Dec 9, 2026
+Price: $1.67 (-16%, was $1.99)
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/5118820
+==================================================
+
+==================================================
+Name: The Transforming Detective - Gay Bara RPG Game
+Release Date: Dec 9, 2026
+Price: $19.99
+Genres: Indie, RPG, Simulation
+Link: https://store.steampowered.com/app/5052840
+==================================================
+
+==================================================
+Name: Merry Crisis
+Release Date: Dec 9, 2026
+Price: $9.59 (-20%, was $11.99)
+Genres: Indie
+Link: https://store.steampowered.com/app/3975250
+==================================================
+
+==================================================
+Name: Saimin Gakuen: Intrusion Edition
+Release Date: Dec 9, 2026
+Price: $19.99 (-20%, was $24.99)
+Genres: Adventure
+Link: https://store.steampowered.com/app/4093040
+==================================================
+
+==================================================
+Name: CATastraffic
+Release Date: Dec 9, 2026
+Price: $4.49
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5218410
+==================================================
+
+==================================================
+Name: Hero Sling
+Release Date: Dec 9, 2026
+Price: $3.49 (-30%, was $4.99)
+Genres: Action, Casual, Indie, RPG
+Link: https://store.steampowered.com/app/5611350
+==================================================
+
+==================================================
+Name: PONG EMOTIONAL
+Release Date: Dec 9, 2026
+Price: $1.59 (-20%, was $1.99)
+Genres: Action
+Link: https://store.steampowered.com/app/3752720
+==================================================
+
+==================================================
+Name: Seven Nights Ghost 2
+Release Date: Dec 9, 2026
+Price: $9.59 (-20%, was $11.99)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/4426010
+==================================================
+
+==================================================
+Name: We Need More Nails
+Release Date: Dec 9, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Action, Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/4247170
+==================================================
+
+==================================================
+Name: CTRL+ALT+BURN
+Release Date: Dec 9, 2026
+Price: $6.79 (-15%, was $7.99)
+Genres: Casual, Simulation
+Link: https://store.steampowered.com/app/5586200
+==================================================
+
+==================================================
+Name: Drawnsters
+Release Date: Dec 9, 2026
+Price: $8.00
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/4999030
+==================================================
+
+==================================================
+Name: The Sons of Earth
+Release Date: Dec 9, 2026
+Price: $4.49 (-25%, was $5.99)
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/4658040
+==================================================
+
+==================================================
+Name: Colony on the Run
+Release Date: Dec 9, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Action, Strategy
+Link: https://store.steampowered.com/app/5087400
+==================================================
+
+==================================================
+Name: Whimpact!
+Release Date: Dec 9, 2026
+Price: $14.99
+Genres: Action, Casual, Indie, RPG
+Link: https://store.steampowered.com/app/3131260
+==================================================
+
+==================================================
+Name: Raftcraft
+Release Date: Dec 9, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Adventure, Casual
+Link: https://store.steampowered.com/app/5209580
+==================================================
+
