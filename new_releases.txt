@@ -129516,3 +129516,238 @@ Genres: Adventure, RPG
 Link: https://store.steampowered.com/app/4466080
 ==================================================
 
+
+--- Run: 2026-12-12 03:50:03 --- (29 new game(s) found)
+
+==================================================
+Name: SMASH EDEN
+Release Date: Dec 11, 2026
+Price: $2.99 (-40%, was $4.99)
+Genres: Action, Indie, Sports
+Link: https://store.steampowered.com/app/5361240
+==================================================
+
+==================================================
+Name: Genius Witch's Roper Ranch
+Release Date: Dec 11, 2026
+Price: $8.79 (-20%, was $10.99)
+Genres: RPG, Simulation
+Link: https://store.steampowered.com/app/5089270
+==================================================
+
+==================================================
+Name: Too Many Jellies
+Release Date: Dec 11, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5523510
+==================================================
+
+==================================================
+Name: Super Marble Machine
+Release Date: Dec 11, 2026
+Price: $2.00 (-33%, was $2.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5167150
+==================================================
+
+==================================================
+Name: Tugboat's Boneventure
+Release Date: Dec 11, 2026
+Price: Free to Play
+Genres: Action, Adventure, Free To Play
+Link: https://store.steampowered.com/app/1959420
+==================================================
+
+==================================================
+Name: GEARSMITH
+Release Date: Dec 11, 2026
+Price: $6.02 (-33%, was $8.99)
+Genres: Action, Adventure, Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/5467120
+==================================================
+
+==================================================
+Name: Road to FIRE
+Release Date: Dec 11, 2026
+Price: $6.99 (-30%, was $9.99)
+Genres: Adventure, Indie, Strategy
+Link: https://store.steampowered.com/app/4951760
+==================================================
+
+==================================================
+Name: VehicleLog
+Release Date: Dec 11, 2026
+Price: $1.19 (-40%, was $1.99)
+Genres: Utilities
+Link: https://store.steampowered.com/app/5573660
+==================================================
+
+==================================================
+Name: Flightless
+Release Date: Dec 11, 2026
+Price: Free to Play
+Genres: Adventure, Simulation, Free To Play
+Link: https://store.steampowered.com/app/5458530
+==================================================
+
+==================================================
+Name: Writer's Block
+Release Date: Dec 11, 2026
+Price: $4.99
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/3724030
+==================================================
+
+==================================================
+Name: Shark Bait
+Release Date: Dec 11, 2026
+Price: $3.19 (-20%, was $3.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5029640
+==================================================
+
+==================================================
+Name: StoryFlow Editor
+Release Date: Dec 11, 2026
+Price: $29.99
+Genres: RPG, Utilities, Web Publishing, Game Development
+Link: https://store.steampowered.com/app/4088380
+==================================================
+
+==================================================
+Name: Neon Chemistry VR
+Release Date: Dec 11, 2026
+Price: $11.99 (-40%, was $19.99)
+Genres: Adventure, Indie, Simulation
+Link: https://store.steampowered.com/app/5646430
+==================================================
+
+==================================================
+Name: Hole Survivor : Isla Caliente
+Release Date: Dec 11, 2026
+Price: $13.99
+Genres: Casual, Strategy
+Link: https://store.steampowered.com/app/5336580
+==================================================
+
+==================================================
+Name: Arms Race
+Release Date: Dec 11, 2026
+Price: $8.99 (-10%, was $9.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/4573500
+==================================================
+
+==================================================
+Name: Deidthraw
+Release Date: Dec 11, 2026
+Price: $5.24 (-25%, was $6.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/2475220
+==================================================
+
+==================================================
+Name: Become a Real Estate Tycoon
+Release Date: Dec 11, 2026
+Price: $5.99 (-40%, was $9.99)
+Genres: Simulation
+Link: https://store.steampowered.com/app/5556120
+==================================================
+
+==================================================
+Name: Cheat The Chess
+Release Date: Dec 11, 2026
+Price: $4.99
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5283600
+==================================================
+
+==================================================
+Name: Brew & Dash
+Release Date: Dec 11, 2026
+Price: $2.69 (-10%, was $2.99)
+Genres: Adventure, Casual, Indie, Racing
+Link: https://store.steampowered.com/app/4144590
+==================================================
+
+==================================================
+Name: Taboo University Book Two
+Release Date: Dec 11, 2026
+Price: $17.69
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/4234910
+==================================================
+
+==================================================
+Name: Jolly Good: Tea and Scones
+Release Date: Dec 11, 2026
+Price: $10.04 (-33%, was $14.99)
+Genres: Adventure, Indie, RPG
+Link: https://store.steampowered.com/app/2663170
+==================================================
+
+==================================================
+Name: Drums & Steel
+Release Date: Dec 11, 2026
+Price: $4.89 (-30%, was $6.99)
+Genres: Action, Indie, Strategy
+Link: https://store.steampowered.com/app/5148610
+==================================================
+
+==================================================
+Name: Afterglow
+Release Date: Dec 11, 2026
+Price: Free to Play
+Genres: Indie, Racing, Sports, Free To Play
+Link: https://store.steampowered.com/app/4522450
+==================================================
+
+==================================================
+Name: Mall Santa Mayhem
+Release Date: Dec 11, 2026
+Price: $6.99
+Genres: Action, Casual, Racing
+Link: https://store.steampowered.com/app/5522070
+==================================================
+
+==================================================
+Name: Seed State
+Release Date: Dec 11, 2026
+Price: Free to Play
+Genres: Action, Casual, Indie, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5083420
+==================================================
+
+==================================================
+Name: Punch Upon a Time
+Release Date: Dec 11, 2026
+Price: $7.99
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/4485570
+==================================================
+
+==================================================
+Name: Girls of the Deep
+Release Date: Dec 11, 2026
+Price: $5.59 (-20%, was $6.99)
+Genres: Indie
+Link: https://store.steampowered.com/app/4591850
+==================================================
+
+==================================================
+Name: MicroRacers: RC Multiplayer
+Release Date: Dec 11, 2026
+Price: $8.99 (-10%, was $9.99)
+Genres: Action, Simulation, Sports
+Link: https://store.steampowered.com/app/5490890
+==================================================
+
+==================================================
+Name: Sea Drillers
+Release Date: Dec 11, 2026
+Price: $15.29 (-10%, was $16.99)
+Genres: Simulation, Strategy
+Link: https://store.steampowered.com/app/3591010
+==================================================
+
