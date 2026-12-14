@@ -130360,3 +130360,222 @@ Genres: Action, Adventure, Indie, RPG
 Link: https://store.steampowered.com/app/5557100
 ==================================================
 
+
+--- Run: 2026-12-14 15:00:08 --- (27 new game(s) found)
+
+==================================================
+Name: Beer Thirty
+Release Date: Dec 14, 2026
+Price: $5.99 (-25%, was $7.99)
+Genres: Action, Indie, Simulation
+Link: https://store.steampowered.com/app/5499680
+==================================================
+
+==================================================
+Name: Crystal Adventures: The Ascent
+Release Date: Dec 14, 2026
+Price: $3.19 (-20%, was $3.99)
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/3888530
+==================================================
+
+==================================================
+Name: NOEMA
+Release Date: Dec 14, 2026
+Price: $2.96 (-15%, was $3.49)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5253880
+==================================================
+
+==================================================
+Name: Photoncytosis
+Release Date: Dec 14, 2026
+Price: $1.99
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5372120
+==================================================
+
+==================================================
+Name: Waywardens
+Release Date: Dec 14, 2026
+Price: $7.64 (-15%, was $8.99)
+Genres: RPG, Strategy
+Link: https://store.steampowered.com/app/4682090
+==================================================
+
+==================================================
+Name: [방탈출] 문손실 방지 프로젝트
+Release Date: Dec 14, 2026
+Price: $3.99
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/5623330
+==================================================
+
+==================================================
+Name: A Place for Hue
+Release Date: Dec 14, 2026
+Price: $5.39 (-10%, was $5.99)
+Genres: Casual, Simulation
+Link: https://store.steampowered.com/app/5307120
+==================================================
+
+==================================================
+Name: Crawlers
+Release Date: Dec 14, 2026
+Price: $8.00 (-20%, was $10.00)
+Genres: Action, Strategy
+Link: https://store.steampowered.com/app/5576930
+==================================================
+
+==================================================
+Name: BIGGER BEASTS!
+Release Date: Dec 14, 2026
+Price: $5.99 (-40%, was $9.99)
+Genres: Indie, RPG, Simulation
+Link: https://store.steampowered.com/app/5375270
+==================================================
+
+==================================================
+Name: Maybe... I'll go to the beach
+Release Date: Dec 14, 2026
+Price: $1.39 (-30%, was $1.99)
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5108680
+==================================================
+
+==================================================
+Name: Space Guardian
+Release Date: Dec 14, 2026
+Price: $0.99
+Genres: Action, Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/2382210
+==================================================
+
+==================================================
+Name: Demidoff Corp Pico
+Release Date: Dec 14, 2026
+Price: Free to Play
+Genres: Action, Adventure, Free To Play
+Link: https://store.steampowered.com/app/5326090
+==================================================
+
+==================================================
+Name: GOSIWON: THE 3CM GAP
+Release Date: Dec 14, 2026
+Price: $2.99 (-40%, was $4.99)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/5108090
+==================================================
+
+==================================================
+Name: Secret of Circadia
+Release Date: Dec 14, 2026
+Price: $15.99
+Genres: Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/4683730
+==================================================
+
+==================================================
+Name: Early Birds
+Release Date: Dec 14, 2026
+Price: $4.89 (-30%, was $6.99)
+Genres: Action, Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/5611200
+==================================================
+
+==================================================
+Name: MineSweeper::HardMode
+Release Date: Dec 14, 2026
+Price: Free to Play
+Genres: Casual, Indie, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5568820
+==================================================
+
+==================================================
+Name: Decision Maker
+Release Date: Dec 14, 2026
+Price: Free to Play
+Genres: Indie, Simulation, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5633640
+==================================================
+
+==================================================
+Name: JOOCOURT
+Release Date: Dec 14, 2026
+Price: Free to Play
+Genres: Simulation, Free To Play
+Link: https://store.steampowered.com/app/5277530
+==================================================
+
+==================================================
+Name: Whale Simulator
+Release Date: Dec 14, 2026
+Price: $5.59 (-30%, was $7.99)
+Genres: Casual, Simulation, Strategy
+Link: https://store.steampowered.com/app/4933740
+==================================================
+
+==================================================
+Name: Tribes of the Ridge
+Release Date: Dec 14, 2026
+Price: $9.99
+Genres: Indie, Strategy
+Link: https://store.steampowered.com/app/2413370
+==================================================
+
+==================================================
+Name: Dog Escape: Extraction Shooter
+Release Date: Dec 14, 2026
+Price: $7.99
+Genres: Action, Adventure, RPG
+Link: https://store.steampowered.com/app/5150590
+==================================================
+
+==================================================
+Name: Snap & Print
+Release Date: Dec 14, 2026
+Price: $6.99 (-30%, was $9.99)
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/3946330
+==================================================
+
+==================================================
+Name: Two Billion Chimneys
+Release Date: Dec 14, 2026
+Price: $3.59 (-10%, was $3.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5650640
+==================================================
+
+==================================================
+Name: Out of Memory
+Release Date: Dec 14, 2026
+Price: $1.19 (-40%, was $1.99)
+Genres: Action
+Link: https://store.steampowered.com/app/5651770
+==================================================
+
+==================================================
+Name: Sort Them Flags
+Release Date: Dec 14, 2026
+Price: $3.04 (-39%, was $4.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5653040
+==================================================
+
+==================================================
+Name: Christmas Wonderland 17: Collector's Edition
+Release Date: Dec 14, 2026
+Price: $9.99
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/5644180
+==================================================
+
+==================================================
+Name: Shogi2
+Release Date: Dec 14, 2026
+Price: $4.19 (-40%, was $6.99)
+Genres: Indie, Strategy
+Link: https://store.steampowered.com/app/5457060
+==================================================
+
