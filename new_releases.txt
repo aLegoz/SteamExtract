@@ -130173,3 +130173,190 @@ Genres: Action, Casual, Indie, Simulation, Sports
 Link: https://store.steampowered.com/app/5648870
 ==================================================
 
+
+--- Run: 2026-12-14 00:16:13 --- (23 new game(s) found)
+
+==================================================
+Name: My Summer, Your Silence
+Release Date: Dec 13, 2026
+Price: $3.99
+Genres: RPG
+Link: https://store.steampowered.com/app/5607470
+==================================================
+
+==================================================
+Name: Mystic Cleaver
+Release Date: Dec 13, 2026
+Price: $1.69 (-15%, was $1.99)
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/3633500
+==================================================
+
+==================================================
+Name: Lock Loop
+Release Date: Dec 13, 2026
+Price: Free to Play
+Genres: Action, Adventure, Indie, Free To Play
+Link: https://store.steampowered.com/app/2960140
+==================================================
+
+==================================================
+Name: Terra Machina
+Release Date: Dec 13, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5339480
+==================================================
+
+==================================================
+Name: A Long Journey
+Release Date: Dec 13, 2026
+Price: $8.79 (-12%, was $9.99)
+Genres: Adventure
+Link: https://store.steampowered.com/app/3447230
+==================================================
+
+==================================================
+Name: Billard Masters Legacy
+Release Date: Dec 13, 2026
+Price: Free to Play
+Genres: Casual, Indie, Simulation, Sports, Free To Play
+Link: https://store.steampowered.com/app/5625200
+==================================================
+
+==================================================
+Name: Noël macabre
+Release Date: Dec 13, 2026
+Price: $8.99 (-10%, was $9.99)
+Genres: Action, Adventure, RPG
+Link: https://store.steampowered.com/app/3900700
+==================================================
+
+==================================================
+Name: Chess Pit
+Release Date: Dec 13, 2026
+Price: Free to Play
+Genres: Action, Indie, Strategy, Free To Play
+Link: https://store.steampowered.com/app/4975010
+==================================================
+
+==================================================
+Name: Fall Off Reach
+Release Date: Dec 13, 2026
+Price: $7.49 (-25%, was $9.99)
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/4907220
+==================================================
+
+==================================================
+Name: Toxic Dating Simulator
+Release Date: Dec 13, 2026
+Price: $1.79 (-10%, was $1.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/4821930
+==================================================
+
+==================================================
+Name: Deepest Maze
+Release Date: Dec 13, 2026
+Price: Free to Play
+Genres: Free To Play
+Link: https://store.steampowered.com/app/5587250
+==================================================
+
+==================================================
+Name: Russian Blocks 2026
+Release Date: Dec 13, 2026
+Price: $5.99
+Genres: Casual, Racing, Strategy
+Link: https://store.steampowered.com/app/5630320
+==================================================
+
+==================================================
+Name: Seolhwa Dungeon
+Release Date: Dec 13, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Indie, RPG
+Link: https://store.steampowered.com/app/5544070
+==================================================
+
+==================================================
+Name: Professor & Reporter Bow to Me
+Release Date: Dec 13, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: RPG
+Link: https://store.steampowered.com/app/4924040
+==================================================
+
+==================================================
+Name: OKEverything: Realm of Humanity
+Release Date: Dec 13, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: RPG
+Link: https://store.steampowered.com/app/4059810
+==================================================
+
+==================================================
+Name: Fiery Queen of Ruins Carriage
+Release Date: Dec 13, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: RPG
+Link: https://store.steampowered.com/app/4377090
+==================================================
+
+==================================================
+Name: Wonderful Handhelds
+Release Date: Dec 13, 2026
+Price: $2.39 (-40%, was $3.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/3079720
+==================================================
+
+==================================================
+Name: Mahjong: Bai Xiang Pai
+Release Date: Dec 13, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5193510
+==================================================
+
+==================================================
+Name: InfiniteConflict
+Release Date: Dec 13, 2026
+Price: Free to Play
+Genres: Massively Multiplayer, Strategy, Free To Play
+Link: https://store.steampowered.com/app/4882620
+==================================================
+
+==================================================
+Name: Light Hunters: Journey
+Release Date: Dec 13, 2026
+Price: $4.24 (-15%, was $4.99)
+Genres: Action, Indie, Strategy
+Link: https://store.steampowered.com/app/5384430
+==================================================
+
+==================================================
+Name: 你摆我猜
+Release Date: Dec 13, 2026
+Price: $2.00
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5617830
+==================================================
+
+==================================================
+Name: Radio Fox Hunt
+Release Date: Dec 13, 2026
+Price: $1.19 (-40%, was $1.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5540650
+==================================================
+
+==================================================
+Name: フィルネティアの魔法雑貨店
+Release Date: Dec 12, 2026
+Price: $4.79 (-40%, was $7.99)
+Genres: Action, Adventure, Indie, RPG
+Link: https://store.steampowered.com/app/5557100
+==================================================
+
