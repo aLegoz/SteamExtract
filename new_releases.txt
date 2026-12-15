@@ -130579,3 +130579,230 @@ Genres: Indie, Strategy
 Link: https://store.steampowered.com/app/5457060
 ==================================================
 
+
+--- Run: 2026-12-15 11:50:27 --- (28 new game(s) found)
+
+==================================================
+Name: Three Kingdoms Online
+Release Date: Dec 15, 2026
+Price: $14.99
+Genres: Simulation, Strategy
+Link: https://store.steampowered.com/app/5029800
+==================================================
+
+==================================================
+Name: Crushed Nuts
+Release Date: Dec 15, 2026
+Price: $4.99
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/3431310
+==================================================
+
+==================================================
+Name: Rox Solid Pro Football
+Release Date: Dec 15, 2026
+Price: $15.99 (-20%, was $19.99)
+Genres: Simulation, Sports, Strategy
+Link: https://store.steampowered.com/app/5229150
+==================================================
+
+==================================================
+Name: Above Water, Below Hell - Prologue
+Release Date: Dec 15, 2026
+Price: Free to Play
+Genres: Action, Adventure, Indie, Simulation, Free To Play
+Link: https://store.steampowered.com/app/5561290
+==================================================
+
+==================================================
+Name: Whispers of the sands
+Release Date: Dec 15, 2026
+Price: Free to Play
+Genres: Adventure, Indie, Free To Play
+Link: https://store.steampowered.com/app/2703140
+==================================================
+
+==================================================
+Name: No More Seats
+Release Date: Dec 15, 2026
+Price: $2.40 (-40%, was $4.00)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/5202450
+==================================================
+
+==================================================
+Name: Mo or Do
+Release Date: Dec 15, 2026
+Price: $5.99
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5715010
+==================================================
+
+==================================================
+Name: Vlad Voievod Dracula The Crusaders Tomb
+Release Date: Dec 15, 2026
+Price: $4.99
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/5073290
+==================================================
+
+==================================================
+Name: Cartridge Garden
+Release Date: Dec 15, 2026
+Price: $0.59 (-40%, was $0.99)
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/5632470
+==================================================
+
+==================================================
+Name: Crimson Haze
+Release Date: Dec 15, 2026
+Price: $14.99 (-25%, was $19.99)
+Genres: Simulation, Strategy
+Link: https://store.steampowered.com/app/5497130
+==================================================
+
+==================================================
+Name: LIMINAL: Within
+Release Date: Dec 15, 2026
+Price: $8.29 (-17%, was $9.99)
+Genres: Adventure, Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/4952700
+==================================================
+
+==================================================
+Name: 灵台;RESONANCE
+Release Date: Dec 15, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/5459890
+==================================================
+
+==================================================
+Name: Lost Gifts
+Release Date: Dec 15, 2026
+Price: $5.59 (-20%, was $6.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5655740
+==================================================
+
+==================================================
+Name: The Waiting Game
+Release Date: Dec 15, 2026
+Price: Free to Play
+Genres: Adventure, Casual, Indie, RPG, Simulation, Free To Play
+Link: https://store.steampowered.com/app/3163460
+==================================================
+
+==================================================
+Name: YGGDRA: Path of Relics
+Release Date: Dec 15, 2026
+Price: $8.09 (-10%, was $8.99)
+Genres: Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/4513660
+==================================================
+
+==================================================
+Name: Genuine Article
+Release Date: Dec 15, 2026
+Price: $8.99
+Genres: Adventure, Indie, Simulation
+Link: https://store.steampowered.com/app/5089930
+==================================================
+
+==================================================
+Name: Chicken Must Fry
+Release Date: Dec 15, 2026
+Price: $3.59 (-10%, was $3.99)
+Genres: Action, Casual
+Link: https://store.steampowered.com/app/4463630
+==================================================
+
+==================================================
+Name: Pilot Phase
+Release Date: Dec 15, 2026
+Price: $2.99
+Genres: Action, Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5606290
+==================================================
+
+==================================================
+Name: PixelRift
+Release Date: Dec 15, 2026
+Price: $7.99
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/4846670
+==================================================
+
+==================================================
+Name: One Twisted Boxing Day
+Release Date: Dec 14, 2026
+Price: $1.94 (-35%, was $2.99)
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5588160
+==================================================
+
+==================================================
+Name: Mini Chess
+Release Date: Dec 14, 2026
+Price: $1.34 (-10%, was $1.49)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5311410
+==================================================
+
+==================================================
+Name: Terminal Madness - Revelations
+Release Date: Dec 14, 2026
+Price: $11.24 (-25%, was $14.99)
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/2000530
+==================================================
+
+==================================================
+Name: Golfever
+Release Date: Dec 14, 2026
+Price: Free to Play
+Genres: Casual, Indie, Racing, Sports, Strategy, Free To Play
+Link: https://store.steampowered.com/app/4942830
+==================================================
+
+==================================================
+Name: Castle Explorer: Library
+Release Date: Dec 14, 2026
+Price: $3.00 (-40%, was $5.00)
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/5297410
+==================================================
+
+==================================================
+Name: Node Wars
+Release Date: Dec 14, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5482890
+==================================================
+
+==================================================
+Name: 麻将塔防 MahJong Tower Defense
+Release Date: Dec 14, 2026
+Price: $1.99
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5587990
+==================================================
+
+==================================================
+Name: Celestial Lumina
+Release Date: Dec 14, 2026
+Price: $3.49 (-30%, was $4.99)
+Genres: Action, Adventure, Indie, RPG
+Link: https://store.steampowered.com/app/3963060
+==================================================
+
+==================================================
+Name: Mirrored Realms: Grotwin Shores Awakenings
+Release Date: Dec 14, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: Adventure, Casual, Indie, RPG
+Link: https://store.steampowered.com/app/5614080
+==================================================
+
