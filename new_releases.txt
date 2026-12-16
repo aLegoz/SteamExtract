@@ -130806,3 +130806,246 @@ Genres: Adventure, Casual, Indie, RPG
 Link: https://store.steampowered.com/app/5614080
 ==================================================
 
+
+--- Run: 2026-12-16 05:19:43 --- (30 new game(s) found)
+
+==================================================
+Name: SZKELETAL: Estrogen Dracul's Potato Hunger
+Release Date: Dec 15, 2026
+Price: $3.88 (-30%, was $5.55)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/4754300
+==================================================
+
+==================================================
+Name: FrogPop
+Release Date: Dec 15, 2026
+Price: Free to Play
+Genres: Action, Indie, Free To Play
+Link: https://store.steampowered.com/app/5067810
+==================================================
+
+==================================================
+Name: Together in Pieces: Jigsaw Puzzles
+Release Date: Dec 15, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/4873010
+==================================================
+
+==================================================
+Name: Kitty Killshot
+Release Date: Dec 15, 2026
+Price: Free to Play
+Genres: Action, Adventure, Casual, Indie, Free To Play
+Link: https://store.steampowered.com/app/5476160
+==================================================
+
+==================================================
+Name: PROJECT SENA
+Release Date: Dec 15, 2026
+Price: $11.99 (-20%, was $14.99)
+Genres: Action, Indie, RPG
+Link: https://store.steampowered.com/app/5172630
+==================================================
+
+==================================================
+Name: Starfall Samurai
+Release Date: Dec 15, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/4967630
+==================================================
+
+==================================================
+Name: The Rite
+Release Date: Dec 15, 2026
+Price: Free to Play
+Genres: Adventure, Casual, Indie, Free To Play
+Link: https://store.steampowered.com/app/2876020
+==================================================
+
+==================================================
+Name: Touhou Chihaya Battle Festival
+Release Date: Dec 15, 2026
+Price: $6.99 (-30%, was $9.99)
+Genres: Action, Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/5580470
+==================================================
+
+==================================================
+Name: How to Train Your Spirit: The Exorcism of a Busty Ghost
+Release Date: Dec 15, 2026
+Price: $14.39 (-10%, was $15.99)
+Genres: Casual, Simulation
+Link: https://store.steampowered.com/app/4327690
+==================================================
+
+==================================================
+Name: Campfire Simulator
+Release Date: Dec 15, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5403890
+==================================================
+
+==================================================
+Name: Spoilage
+Release Date: Dec 15, 2026
+Price: Free to Play
+Genres: Indie, Simulation, Free To Play
+Link: https://store.steampowered.com/app/5366310
+==================================================
+
+==================================================
+Name: ButtonBox
+Release Date: Dec 15, 2026
+Price: $1.19 (-40%, was $1.99)
+Genres: Utilities, Video Production
+Link: https://store.steampowered.com/app/5538840
+==================================================
+
+==================================================
+Name: CHIP & THE RED STORM
+Release Date: Dec 15, 2026
+Price: $4.99
+Genres: Action, Adventure, Casual, Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/4720160
+==================================================
+
+==================================================
+Name: Lucky Sip
+Release Date: Dec 15, 2026
+Price: $6.29 (-10%, was $6.99)
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/4382360
+==================================================
+
+==================================================
+Name: Battles of Helaman
+Release Date: Dec 15, 2026
+Price: Free to Play
+Genres: Indie, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5546650
+==================================================
+
+==================================================
+Name: Freeway Fever
+Release Date: Dec 15, 2026
+Price: $10.79 (-10%, was $11.99)
+Genres: Racing
+Link: https://store.steampowered.com/app/5303410
+==================================================
+
+==================================================
+Name: Bakery Simulator Online
+Release Date: Dec 15, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: Casual, Simulation
+Link: https://store.steampowered.com/app/4826100
+==================================================
+
+==================================================
+Name: Dokimon Frontier
+Release Date: Dec 15, 2026
+Price: Free to Play
+Genres: Action, Indie, RPG, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5589330
+==================================================
+
+==================================================
+Name: Adults Only
+Release Date: Dec 15, 2026
+Price: $9.99
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/2359740
+==================================================
+
+==================================================
+Name: Rocket Lamps
+Release Date: Dec 15, 2026
+Price: $3.74 (-25%, was $4.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5507400
+==================================================
+
+==================================================
+Name: Kana Quiz
+Release Date: Dec 15, 2026
+Price: $2.99
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/4988210
+==================================================
+
+==================================================
+Name: Cosmo Leap
+Release Date: Dec 15, 2026
+Price: Free to Play
+Genres: Casual, Indie, Free To Play
+Link: https://store.steampowered.com/app/4271470
+==================================================
+
+==================================================
+Name: O My Cozy
+Release Date: Dec 15, 2026
+Price: $11.99 (-20%, was $14.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/4225720
+==================================================
+
+==================================================
+Name: Panic at the Pole
+Release Date: Dec 15, 2026
+Price: $5.59 (-20%, was $6.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5317130
+==================================================
+
+==================================================
+Name: TypeSlingers
+Release Date: Dec 15, 2026
+Price: $2.69 (-10%, was $2.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/4788370
+==================================================
+
+==================================================
+Name: Mind Keeper
+Release Date: Dec 15, 2026
+Price: $6.59 (-40%, was $10.99)
+Genres: Indie
+Link: https://store.steampowered.com/app/2711210
+==================================================
+
+==================================================
+Name: Gloom Hunters
+Release Date: Dec 15, 2026
+Price: Free to Play
+Genres: Action, Indie, Strategy, Free To Play
+Link: https://store.steampowered.com/app/4465520
+==================================================
+
+==================================================
+Name: Lanternfall
+Release Date: Dec 15, 2026
+Price: $4.99
+Genres: Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/5556890
+==================================================
+
+==================================================
+Name: Lucha Pop!
+Release Date: Dec 15, 2026
+Price: $2.39 (-20%, was $2.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/4714190
+==================================================
+
+==================================================
+Name: The Village Rises
+Release Date: Dec 15, 2026
+Price: $3.49 (-30%, was $4.99)
+Genres: Adventure, Indie, RPG
+Link: https://store.steampowered.com/app/4281530
+==================================================
+
