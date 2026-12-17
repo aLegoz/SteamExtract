@@ -132040,3 +132040,198 @@ Genres: Action, Adventure, Casual, Indie, Strategy
 Link: https://store.steampowered.com/app/5219410
 ==================================================
 
+
+--- Run: 2026-12-17 20:57:40 --- (24 new game(s) found)
+
+==================================================
+Name: Burning Mountain and Sea: Kunlun Mirror Array
+Release Date: Dec 17, 2026
+Price: $2.39 (-20%, was $2.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5488050
+==================================================
+
+==================================================
+Name: Adventure Reznara
+Release Date: Dec 17, 2026
+Price: $8.99 (-10%, was $9.99)
+Genres: Adventure, Casual, Indie, RPG
+Link: https://store.steampowered.com/app/5049520
+==================================================
+
+==================================================
+Name: Monotony Idle
+Release Date: Dec 17, 2026
+Price: $1.49 (-50%, was $2.99)
+Genres: Casual, Indie, RPG, Simulation
+Link: https://store.steampowered.com/app/4909910
+==================================================
+
+==================================================
+Name: The Lost Hearts Ball
+Release Date: Dec 17, 2026
+Price: $17.99 (-10%, was $19.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5631220
+==================================================
+
+==================================================
+Name: The Moth and the Moon
+Release Date: Dec 17, 2026
+Price: Free to Play
+Genres: Action, Indie, Free To Play
+Link: https://store.steampowered.com/app/5066440
+==================================================
+
+==================================================
+Name: hold space.
+Release Date: Dec 17, 2026
+Price: $1.79 (-10%, was $1.99)
+Genres: Casual, Indie, Massively Multiplayer
+Link: https://store.steampowered.com/app/5455490
+==================================================
+
+==================================================
+Name: Mudheim
+Release Date: Dec 17, 2026
+Price: $5.59 (-20%, was $6.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/4430290
+==================================================
+
+==================================================
+Name: Sticker Chaos
+Release Date: Dec 17, 2026
+Price: $5.39 (-10%, was $5.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5190820
+==================================================
+
+==================================================
+Name: Territory Battle
+Release Date: Dec 17, 2026
+Price: $5.99 (-40%, was $9.99)
+Genres: Indie, Strategy
+Link: https://store.steampowered.com/app/5346440
+==================================================
+
+==================================================
+Name: Whenster
+Release Date: Dec 17, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/4849900
+==================================================
+
+==================================================
+Name: PBA Pro Bowling 2027
+Release Date: Dec 17, 2026
+Price: $39.99
+Genres: Simulation, Sports
+Link: https://store.steampowered.com/app/4522670
+==================================================
+
+==================================================
+Name: The Nugget
+Release Date: Dec 17, 2026
+Price: $11.99 (-20%, was $14.99)
+Genres: Indie, Simulation
+Link: https://store.steampowered.com/app/5277580
+==================================================
+
+==================================================
+Name: Five Nights at Blackjack's
+Release Date: Dec 17, 2026
+Price: $5.59 (-20%, was $6.99)
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/4145560
+==================================================
+
+==================================================
+Name: Napoleon at War
+Release Date: Dec 17, 2026
+Price: $17.99 (-10%, was $19.99)
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5563200
+==================================================
+
+==================================================
+Name: The Fallen Ronin
+Release Date: Dec 17, 2026
+Price: $9.99
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5624320
+==================================================
+
+==================================================
+Name: Hotel Milgram
+Release Date: Dec 17, 2026
+Price: $1.79 (-10%, was $1.99)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/5438330
+==================================================
+
+==================================================
+Name: Keep Printing
+Release Date: Dec 17, 2026
+Price: $2.99
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/4597910
+==================================================
+
+==================================================
+Name: Collectible Cars Shop Simulator
+Release Date: Dec 17, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Indie, Simulation
+Link: https://store.steampowered.com/app/4075210
+==================================================
+
+==================================================
+Name: Archimedes III: Done with the Wind 
+Release Date: Dec 17, 2026
+Price: $9.59 (-20%, was $11.99)
+Genres: Adventure, Casual, Strategy
+Link: https://store.steampowered.com/app/5682110
+==================================================
+
+==================================================
+Name: Love Love Mr. Wolf & Mr. Cow
+Release Date: Dec 17, 2026
+Price: $17.99 (-10%, was $19.99)
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/5562610
+==================================================
+
+==================================================
+Name: ONSIGHT
+Release Date: Dec 17, 2026
+Price: $4.99
+Genres: Action
+Link: https://store.steampowered.com/app/5044050
+==================================================
+
+==================================================
+Name: AJ's Anomaly
+Release Date: Dec 17, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Adventure, Casual
+Link: https://store.steampowered.com/app/4877120
+==================================================
+
+==================================================
+Name: One More Asteroid
+Release Date: Dec 17, 2026
+Price: $2.99 (-25%, was $3.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5557460
+==================================================
+
+==================================================
+Name: Marble Mill
+Release Date: Dec 17, 2026
+Price: $2.99
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5077600
+==================================================
+
