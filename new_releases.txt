@@ -131527,3 +131527,158 @@ Genres: Adventure, Casual, Indie, Simulation
 Link: https://store.steampowered.com/app/5180920
 ==================================================
 
+
+--- Run: 2026-12-17 03:43:15 --- (19 new game(s) found)
+
+==================================================
+Name: 100 PET LOVE
+Release Date: Dec 16, 2026
+Price: $1.79 (-40%, was $2.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5512630
+==================================================
+
+==================================================
+Name: My Little Chick
+Release Date: Dec 16, 2026
+Price: $5.90
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5589190
+==================================================
+
+==================================================
+Name: Did You See That?
+Release Date: Dec 16, 2026
+Price: $6.79 (-15%, was $7.99)
+Genres: Action, Adventure, Indie, Simulation
+Link: https://store.steampowered.com/app/4830110
+==================================================
+
+==================================================
+Name: Kaiju Princess: Super Survivor Showdown
+Release Date: Dec 16, 2026
+Price: $7.19 (-10%, was $7.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/4234750
+==================================================
+
+==================================================
+Name: 红楼梦：林黛玉与北静王
+Release Date: Dec 16, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Casual, Indie, RPG, Simulation, Strategy
+Link: https://store.steampowered.com/app/5470850
+==================================================
+
+==================================================
+Name: Card Master
+Release Date: Dec 16, 2026
+Price: $3.59 (-10%, was $3.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/4916510
+==================================================
+
+==================================================
+Name: Sakura no Uta -To Dance Over the Cherry Blossoms-
+Release Date: Dec 16, 2026
+Price: $27.99 (-20%, was $34.99)
+Genres: Adventure
+Link: https://store.steampowered.com/app/4818880
+==================================================
+
+==================================================
+Name: SUNSOFT is Back! Retro Game Selection 2
+Release Date: Dec 16, 2026
+Price: $17.99 (-10%, was $19.99)
+Genres: Action, Adventure, RPG
+Link: https://store.steampowered.com/app/5129770
+==================================================
+
+==================================================
+Name: SPIN HEROES: Paths of Evolution
+Release Date: Dec 16, 2026
+Price: $8.09 (-10%, was $8.99)
+Genres: Action, Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/5007320
+==================================================
+
+==================================================
+Name: Grey Staithe
+Release Date: Dec 16, 2026
+Price: Free to Play
+Genres: Adventure, Casual, Indie, RPG, Free To Play
+Link: https://store.steampowered.com/app/5461490
+==================================================
+
+==================================================
+Name: BloxFun
+Release Date: Dec 16, 2026
+Price: Free to Play
+Genres: Adventure, Casual, Massively Multiplayer, RPG, Simulation, Free To Play
+Link: https://store.steampowered.com/app/2903610
+==================================================
+
+==================================================
+Name: Too Hot to Be True
+Release Date: Dec 16, 2026
+Price: $17.99 (-10%, was $19.99)
+Genres: Adventure, RPG, Simulation
+Link: https://store.steampowered.com/app/4575010
+==================================================
+
+==================================================
+Name: Lust Island Village : Horny Waifus
+Release Date: Dec 16, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5609010
+==================================================
+
+==================================================
+Name: El Mequetrefe
+Release Date: Dec 16, 2026
+Price: $7.99
+Genres: Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/5258220
+==================================================
+
+==================================================
+Name: What do you see, Nell?
+Release Date: Dec 16, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5475220
+==================================================
+
+==================================================
+Name: Lucky Flash
+Release Date: Dec 16, 2026
+Price: $10.99
+Genres: Casual
+Link: https://store.steampowered.com/app/4126410
+==================================================
+
+==================================================
+Name: THREADMILL
+Release Date: Dec 16, 2026
+Price: $8.99 (-10%, was $9.99)
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5276760
+==================================================
+
+==================================================
+Name: Ballseye
+Release Date: Dec 16, 2026
+Price: $4.79 (-40%, was $7.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5247220
+==================================================
+
+==================================================
+Name: Primal Nights
+Release Date: Dec 16, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Action, Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5445470
+==================================================
+
