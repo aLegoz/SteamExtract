@@ -132820,3 +132820,246 @@ Genres: Adventure, Indie
 Link: https://store.steampowered.com/app/5350820
 ==================================================
 
+
+--- Run: 2026-12-18 17:26:59 --- (30 new game(s) found)
+
+==================================================
+Name: Santa's Escape
+Release Date: Dec 18, 2026
+Price: $1.19 (-40%, was $1.99)
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/4892750
+==================================================
+
+==================================================
+Name: Swish and Flick: Tidy Up Together
+Release Date: Dec 18, 2026
+Price: $6.39 (-20%, was $7.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5392270
+==================================================
+
+==================================================
+Name: Mallet Knights: The Puck of Destiny.
+Release Date: Dec 18, 2026
+Price: $9.74 (-25%, was $12.99)
+Genres: Action, Casual, Indie, Sports
+Link: https://store.steampowered.com/app/5454350
+==================================================
+
+==================================================
+Name: FARLINE
+Release Date: Dec 18, 2026
+Price: $5.00
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5354810
+==================================================
+
+==================================================
+Name: Butt Brawl: Survival
+Release Date: Dec 18, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5042640
+==================================================
+
+==================================================
+Name: Sonki's Lagoon
+Release Date: Dec 18, 2026
+Price: $6.39 (-20%, was $7.99)
+Genres: Action, Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/3976150
+==================================================
+
+==================================================
+Name: Dwarf Explorers
+Release Date: Dec 18, 2026
+Price: $8.09 (-10%, was $8.99)
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5651700
+==================================================
+
+==================================================
+Name: Block Bash
+Release Date: Dec 18, 2026
+Price: $0.59 (-40%, was $0.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5667570
+==================================================
+
+==================================================
+Name: Guns & Gargoyles
+Release Date: Dec 18, 2026
+Price: $12.00
+Genres: Action, Adventure, Indie, RPG
+Link: https://store.steampowered.com/app/5049920
+==================================================
+
+==================================================
+Name: Mightmancer
+Release Date: Dec 18, 2026
+Price: $16.14 (-15%, was $18.99)
+Genres: RPG
+Link: https://store.steampowered.com/app/5288270
+==================================================
+
+==================================================
+Name: LOTH
+Release Date: Dec 18, 2026
+Price: $4.25 (-15%, was $5.00)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5059220
+==================================================
+
+==================================================
+Name: Ultakia
+Release Date: Dec 18, 2026
+Price: $17.99 (-10%, was $19.99)
+Genres: Simulation, Strategy
+Link: https://store.steampowered.com/app/3484960
+==================================================
+
+==================================================
+Name: Feierabend
+Release Date: Dec 18, 2026
+Price: $6.30 (-10%, was $7.00)
+Genres: Adventure, Indie, Simulation
+Link: https://store.steampowered.com/app/5668070
+==================================================
+
+==================================================
+Name: Jingle Balls
+Release Date: Dec 18, 2026
+Price: $4.58 (-15%, was $5.39)
+Genres: Action, Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/4452120
+==================================================
+
+==================================================
+Name: OrdinaryTD
+Release Date: Dec 18, 2026
+Price: $7.99
+Genres: Indie, Strategy
+Link: https://store.steampowered.com/app/4935200
+==================================================
+
+==================================================
+Name: Socks Pair Up
+Release Date: Dec 18, 2026
+Price: $2.99 (-40%, was $4.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/4507500
+==================================================
+
+==================================================
+Name: Dragon Up! Together
+Release Date: Dec 18, 2026
+Price: $4.97 (-17%, was $5.99)
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/4772980
+==================================================
+
+==================================================
+Name: Portal Deep
+Release Date: Dec 18, 2026
+Price: $2.99 (-40%, was $4.99)
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/5041590
+==================================================
+
+==================================================
+Name: Empirestead
+Release Date: Dec 18, 2026
+Price: $12.99
+Genres: Adventure, Casual, Indie, RPG, Simulation, Strategy
+Link: https://store.steampowered.com/app/4931650
+==================================================
+
+==================================================
+Name: Through the Varnish
+Release Date: Dec 18, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/5623500
+==================================================
+
+==================================================
+Name: Legion of the Dusk Realm
+Release Date: Dec 18, 2026
+Price: $3.99
+Genres: Casual, Strategy
+Link: https://store.steampowered.com/app/5186180
+==================================================
+
+==================================================
+Name: Pocket Armies
+Release Date: Dec 18, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Action, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5613610
+==================================================
+
+==================================================
+Name: Fridge Organizer
+Release Date: Dec 18, 2026
+Price: $2.09 (-30%, was $2.99)
+Genres: Casual, Simulation
+Link: https://store.steampowered.com/app/5329090
+==================================================
+
+==================================================
+Name: Downhill Dummies
+Release Date: Dec 18, 2026
+Price: Free to Play
+Genres: Casual, Free To Play
+Link: https://store.steampowered.com/app/5522410
+==================================================
+
+==================================================
+Name: ユメザメの仮説
+Release Date: Dec 18, 2026
+Price: $9.89 (-10%, was $10.99)
+Genres: Adventure, Indie, Simulation
+Link: https://store.steampowered.com/app/3155670
+==================================================
+
+==================================================
+Name: Songstride
+Release Date: Dec 18, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5602280
+==================================================
+
+==================================================
+Name: Novus Deus
+Release Date: Dec 18, 2026
+Price: Free to Play
+Genres: Action, Adventure, Indie, Free To Play
+Link: https://store.steampowered.com/app/5299850
+==================================================
+
+==================================================
+Name: Dolls: The Hunt
+Release Date: Dec 18, 2026
+Price: $5.39 (-40%, was $8.99)
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/3065180
+==================================================
+
+==================================================
+Name: Gamble Taker
+Release Date: Dec 18, 2026
+Price: $5.59 (-20%, was $6.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5709890
+==================================================
+
+==================================================
+Name: Echoes of Eternity 2
+Release Date: Dec 18, 2026
+Price: $6.29 (-10%, was $6.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5065610
+==================================================
+
