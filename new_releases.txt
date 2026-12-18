@@ -132235,3 +132235,142 @@ Genres: Casual, Indie, Simulation
 Link: https://store.steampowered.com/app/5077600
 ==================================================
 
+
+--- Run: 2026-12-18 00:03:55 --- (17 new game(s) found)
+
+==================================================
+Name: SEND’N’CASE
+Release Date: Dec 17, 2026
+Price: $5.09 (-15%, was $5.99)
+Genres: Indie, Racing, Simulation, Sports
+Link: https://store.steampowered.com/app/5640040
+==================================================
+
+==================================================
+Name: Orbital Battlefront Eclipse
+Release Date: Dec 17, 2026
+Price: $13.99
+Genres: Strategy
+Link: https://store.steampowered.com/app/5420270
+==================================================
+
+==================================================
+Name: Keena the VoidSlayer
+Release Date: Dec 17, 2026
+Price: $2.99
+Genres: Action, Adventure
+Link: https://store.steampowered.com/app/3074570
+==================================================
+
+==================================================
+Name: Deal Me In
+Release Date: Dec 17, 2026
+Price: $9.99
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5150270
+==================================================
+
+==================================================
+Name: Wardwell
+Release Date: Dec 17, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Casual, Simulation, Strategy
+Link: https://store.steampowered.com/app/4971340
+==================================================
+
+==================================================
+Name: Archa
+Release Date: Dec 17, 2026
+Price: $4.99
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/4606910
+==================================================
+
+==================================================
+Name: Phantom Shapes
+Release Date: Dec 17, 2026
+Price: $5.59 (-20%, was $6.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5581730
+==================================================
+
+==================================================
+Name: Dirty Derby
+Release Date: Dec 17, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5116420
+==================================================
+
+==================================================
+Name: Pull the Weeds
+Release Date: Dec 17, 2026
+Price: $2.54 (-15%, was $2.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5614600
+==================================================
+
+==================================================
+Name: Throw a Barrel Down a Hill
+Release Date: Dec 17, 2026
+Price: $6.39 (-20%, was $7.99)
+Genres: Action
+Link: https://store.steampowered.com/app/4424050
+==================================================
+
+==================================================
+Name: windowcat
+Release Date: Dec 17, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Casual
+Link: https://store.steampowered.com/app/5560320
+==================================================
+
+==================================================
+Name: Corvy
+Release Date: Dec 17, 2026
+Price: $29.99
+Genres: Audio Production, Utilities, Video Production
+Link: https://store.steampowered.com/app/5534500
+==================================================
+
+==================================================
+Name: Full Count
+Release Date: Dec 17, 2026
+Price: $4.99
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5633010
+==================================================
+
+==================================================
+Name: One Mote
+Release Date: Dec 17, 2026
+Price: $2.99 (-25%, was $3.99)
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5480410
+==================================================
+
+==================================================
+Name: Solo Chudding
+Release Date: Dec 17, 2026
+Price: $2.99 (-40%, was $4.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/4856230
+==================================================
+
+==================================================
+Name: Make Love, Not Reunification
+Release Date: Dec 17, 2026
+Price: $2.39 (-40%, was $3.99)
+Genres: Adventure, Simulation
+Link: https://store.steampowered.com/app/5525260
+==================================================
+
+==================================================
+Name: Sam Buku Per
+Release Date: Dec 17, 2026
+Price: $0.59 (-40%, was $0.99)
+Genres: Adventure, Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5450980
+==================================================
+
