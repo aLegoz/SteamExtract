@@ -133432,3 +133432,126 @@ Genres: Casual, Indie, Strategy
 Link: https://store.steampowered.com/app/5663130
 ==================================================
 
+
+--- Run: 2026-12-19 11:09:03 --- (15 new game(s) found)
+
+==================================================
+Name: Wonils Auto Sound Router
+Release Date: Dec 19, 2026
+Price: Free to Play
+Genres: Free To Play, Utilities
+Link: https://store.steampowered.com/app/5024160
+==================================================
+
+==================================================
+Name: General
+Release Date: Dec 19, 2026
+Price: Free to Play
+Genres: Indie, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5561930
+==================================================
+
+==================================================
+Name: Mandem Wars
+Release Date: Dec 19, 2026
+Price: $4.99
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/5658570
+==================================================
+
+==================================================
+Name: Nobunaga Arena
+Release Date: Dec 18, 2026
+Price: Free to Play
+Genres: Action, Indie, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5641330
+==================================================
+
+==================================================
+Name: Dwarf Forge
+Release Date: Dec 18, 2026
+Price: $4.99
+Genres: Action, Indie, RPG
+Link: https://store.steampowered.com/app/5251550
+==================================================
+
+==================================================
+Name: Cargo Boats
+Release Date: Dec 18, 2026
+Price: $8.99 (-10%, was $9.99)
+Genres: Casual, Simulation, Strategy
+Link: https://store.steampowered.com/app/5427820
+==================================================
+
+==================================================
+Name: Basecoat: Mini Painting Studio
+Release Date: Dec 18, 2026
+Price: $29.74 (-15%, was $34.99)
+Genres: RPG, Animation & Modeling, Design & Illustration, Utilities
+Link: https://store.steampowered.com/app/4468700
+==================================================
+
+==================================================
+Name: CRACK TOSS!™
+Release Date: Dec 18, 2026
+Price: $2.69 (-10%, was $2.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5607410
+==================================================
+
+==================================================
+Name: New Dawn Protocol
+Release Date: Dec 18, 2026
+Price: $26.99 (-10%, was $29.99)
+Genres: Simulation, Strategy
+Link: https://store.steampowered.com/app/5061380
+==================================================
+
+==================================================
+Name: 剑箫行
+Release Date: Dec 18, 2026
+Price: $1.69 (-15%, was $1.99)
+Genres: Action, Adventure, Indie, RPG
+Link: https://store.steampowered.com/app/2968500
+==================================================
+
+==================================================
+Name: Run Man: Wash the Dish
+Release Date: Dec 18, 2026
+Price: $2.24 (-25%, was $2.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5215890
+==================================================
+
+==================================================
+Name: NO HALLUCINATION
+Release Date: Dec 18, 2026
+Price: $5.99
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/5337860
+==================================================
+
+==================================================
+Name: Unending Empires
+Release Date: Dec 18, 2026
+Price: $5.99 (-40%, was $9.99)
+Genres: Action, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5286470
+==================================================
+
+==================================================
+Name: The Long Way
+Release Date: Dec 18, 2026
+Price: $4.99
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5577230
+==================================================
+
+==================================================
+Name: Don't Get Fired!
+Release Date: Dec 18, 2026
+Price: $9.99
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5506540
+==================================================
+
