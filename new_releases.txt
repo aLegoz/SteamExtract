@@ -133234,3 +133234,94 @@ Genres: Design & Illustration, Photo Editing, Video Production
 Link: https://store.steampowered.com/app/1693220
 ==================================================
 
+
+--- Run: 2026-12-19 00:56:50 --- (11 new game(s) found)
+
+==================================================
+Name: The Endgame is ME
+Release Date: Dec 18, 2026
+Price: Free to Play
+Genres: Action, Casual, Indie, Free To Play
+Link: https://store.steampowered.com/app/5629950
+==================================================
+
+==================================================
+Name: Neon Syntax
+Release Date: Dec 18, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Action, Casual, Strategy
+Link: https://store.steampowered.com/app/4548520
+==================================================
+
+==================================================
+Name: Lord of War
+Release Date: Dec 18, 2026
+Price: $3.19 (-20%, was $3.99)
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5572440
+==================================================
+
+==================================================
+Name: Click Army
+Release Date: Dec 18, 2026
+Price: $3.19 (-20%, was $3.99)
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5341900
+==================================================
+
+==================================================
+Name: STICKBIT
+Release Date: Dec 18, 2026
+Price: $6.79 (-15%, was $7.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/4845370
+==================================================
+
+==================================================
+Name: Last Seed
+Release Date: Dec 18, 2026
+Price: $10.99
+Genres: Adventure, Casual, Indie, RPG, Simulation
+Link: https://store.steampowered.com/app/5662890
+==================================================
+
+==================================================
+Name: Beatspan
+Release Date: Dec 18, 2026
+Price: $19.99
+Genres: Indie, Simulation
+Link: https://store.steampowered.com/app/5220810
+==================================================
+
+==================================================
+Name: My Little Kitty
+Release Date: Dec 18, 2026
+Price: $0.99
+Genres: Casual, Indie, RPG, Simulation
+Link: https://store.steampowered.com/app/2633050
+==================================================
+
+==================================================
+Name: Hollow Barrage
+Release Date: Dec 18, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Action
+Link: https://store.steampowered.com/app/5625660
+==================================================
+
+==================================================
+Name: Boombots
+Release Date: Dec 18, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Action, Indie, Massively Multiplayer
+Link: https://store.steampowered.com/app/5626810
+==================================================
+
+==================================================
+Name: Clumsy Witch
+Release Date: Dec 18, 2026
+Price: $6.39 (-20%, was $7.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/3435940
+==================================================
+
