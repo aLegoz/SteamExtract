@@ -133622,3 +133622,86 @@ Genres: Action, Adventure, Casual, Racing, Simulation
 Link: https://store.steampowered.com/app/5671300
 ==================================================
 
+
+--- Run: 2026-12-19 19:59:11 --- (10 new game(s) found)
+
+==================================================
+Name: Chucho
+Release Date: Dec 19, 2026
+Price: $1.99
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/4033420
+==================================================
+
+==================================================
+Name: Charon's Corner
+Release Date: Dec 19, 2026
+Price: Free to Play
+Genres: Action, Casual, Indie, Free To Play
+Link: https://store.steampowered.com/app/5405790
+==================================================
+
+==================================================
+Name: Vinaigrette 3
+Release Date: Dec 19, 2026
+Price: $2.24 (-25%, was $2.99)
+Genres: Action, Indie, Massively Multiplayer
+Link: https://store.steampowered.com/app/5209780
+==================================================
+
+==================================================
+Name: Fin and Flora
+Release Date: Dec 19, 2026
+Price: $4.99
+Genres: Adventure, Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5337380
+==================================================
+
+==================================================
+Name: PawTop Cats
+Release Date: Dec 19, 2026
+Price: Free to Play
+Genres: Casual, Indie, Simulation, Free To Play
+Link: https://store.steampowered.com/app/4978610
+==================================================
+
+==================================================
+Name: Solenoid
+Release Date: Dec 19, 2026
+Price: Free to Play
+Genres: Free To Play
+Link: https://store.steampowered.com/app/4980300
+==================================================
+
+==================================================
+Name: Life Ruckus
+Release Date: Dec 19, 2026
+Price: $3.59 (-10%, was $3.99)
+Genres: Casual, Simulation, Strategy
+Link: https://store.steampowered.com/app/5636340
+==================================================
+
+==================================================
+Name: T-Ghoul :: Dorobou Yameta Youkei Poppu!
+Release Date: Dec 19, 2026
+Price: $8.49 (-15%, was $9.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/2661880
+==================================================
+
+==================================================
+Name: FateTrigger
+Release Date: Dec 18, 2026
+Price: $1.80 (-40%, was $3.00)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5657800
+==================================================
+
+==================================================
+Name: Voxel Sprite Studio
+Release Date: Dec 18, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: Animation & Modeling, Design & Illustration, Utilities, Game Development
+Link: https://store.steampowered.com/app/5670480
+==================================================
+
