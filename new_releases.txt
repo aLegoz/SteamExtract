@@ -133555,3 +133555,70 @@ Genres: Casual, Indie, Simulation
 Link: https://store.steampowered.com/app/5506540
 ==================================================
 
+
+--- Run: 2026-12-19 16:08:58 --- (8 new game(s) found)
+
+==================================================
+Name: The Battle of Santa Claus
+Release Date: Dec 19, 2026
+Price: $13.49 (-10%, was $14.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5670490
+==================================================
+
+==================================================
+Name: Digital Bench
+Release Date: Dec 19, 2026
+Price: $12.74 (-15%, was $14.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5767180
+==================================================
+
+==================================================
+Name: Not Sunk Yet!
+Release Date: Dec 19, 2026
+Price: $8.49 (-15%, was $9.99)
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/5658460
+==================================================
+
+==================================================
+Name: Doodle Academy
+Release Date: Dec 19, 2026
+Price: $5.39 (-10%, was $5.99)
+Genres: Casual, Strategy
+Link: https://store.steampowered.com/app/5125370
+==================================================
+
+==================================================
+Name: VOICES LIE
+Release Date: Dec 19, 2026
+Price: Free to Play
+Genres: Casual, Indie, Strategy, Free To Play
+Link: https://store.steampowered.com/app/3870940
+==================================================
+
+==================================================
+Name: Astral Core
+Release Date: Dec 19, 2026
+Price: $6.99
+Genres: Indie, Simulation
+Link: https://store.steampowered.com/app/5260470
+==================================================
+
+==================================================
+Name: Rubblebound
+Release Date: Dec 19, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Action, Casual, Simulation, Strategy
+Link: https://store.steampowered.com/app/5454370
+==================================================
+
+==================================================
+Name: Meme City Mayhem
+Release Date: Dec 19, 2026
+Price: $0.59 (-40%, was $0.99)
+Genres: Action, Adventure, Casual, Racing, Simulation
+Link: https://store.steampowered.com/app/5671300
+==================================================
+
