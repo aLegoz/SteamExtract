@@ -134032,3 +134032,54 @@ Genres: Casual, Indie, Simulation
 Link: https://store.steampowered.com/app/5608760
 ==================================================
 
+
+--- Run: 2026-12-20 21:11:47 --- (6 new game(s) found)
+
+==================================================
+Name: Crypto Market Rivals
+Release Date: Dec 20, 2026
+Price: Free to Play
+Genres: Indie, Simulation, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5115590
+==================================================
+
+==================================================
+Name: WinDock
+Release Date: Dec 20, 2026
+Price: $2.00
+Genres: Utilities
+Link: https://store.steampowered.com/app/5679390
+==================================================
+
+==================================================
+Name: PLOW
+Release Date: Dec 20, 2026
+Price: $1.19 (-40%, was $1.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5199430
+==================================================
+
+==================================================
+Name: Grindbound
+Release Date: Dec 20, 2026
+Price: $1.99
+Genres: Casual, Indie, RPG
+Link: https://store.steampowered.com/app/4782600
+==================================================
+
+==================================================
+Name: Pack Goblin
+Release Date: Dec 20, 2026
+Price: $3.99
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5393340
+==================================================
+
+==================================================
+Name: Feral Prince
+Release Date: Dec 20, 2026
+Price: $10.39 (-20%, was $12.99)
+Genres: Action, Indie, RPG
+Link: https://store.steampowered.com/app/4090280
+==================================================
+
