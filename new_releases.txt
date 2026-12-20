@@ -133965,3 +133965,70 @@ Genres: Casual, Indie, Simulation
 Link: https://store.steampowered.com/app/4658470
 ==================================================
 
+
+--- Run: 2026-12-20 18:00:34 --- (8 new game(s) found)
+
+==================================================
+Name: StoneEra
+Release Date: Dec 20, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5057770
+==================================================
+
+==================================================
+Name: Clayboo
+Release Date: Dec 20, 2026
+Price: $2.79 (-28%, was $3.88)
+Genres: Action, Adventure, Casual, Indie, Massively Multiplayer
+Link: https://store.steampowered.com/app/5384040
+==================================================
+
+==================================================
+Name: Bible Quest
+Release Date: Dec 20, 2026
+Price: Free to Play
+Genres: Free To Play
+Link: https://store.steampowered.com/app/5407850
+==================================================
+
+==================================================
+Name: SpaceRabbit
+Release Date: Dec 20, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/4148090
+==================================================
+
+==================================================
+Name: My Strange Plant
+Release Date: Dec 20, 2026
+Price: $5.59 (-20%, was $6.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5677900
+==================================================
+
+==================================================
+Name: Counterspin
+Release Date: Dec 20, 2026
+Price: $6.39 (-20%, was $7.99)
+Genres: Indie, Sports
+Link: https://store.steampowered.com/app/5600410
+==================================================
+
+==================================================
+Name: The Thorns of War
+Release Date: Dec 20, 2026
+Price: $19.99 (-20%, was $24.99)
+Genres: Indie, Simulation
+Link: https://store.steampowered.com/app/5515130
+==================================================
+
+==================================================
+Name: Pixel Pushers
+Release Date: Dec 20, 2026
+Price: $1.79 (-10%, was $1.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5608760
+==================================================
+
