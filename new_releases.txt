@@ -133823,3 +133823,30 @@ Genres: Strategy
 Link: https://store.steampowered.com/app/4970180
 ==================================================
 
+
+--- Run: 2026-12-20 07:15:51 --- (3 new game(s) found)
+
+==================================================
+Name: Gunshot Arcade
+Release Date: Dec 19, 2026
+Price: $4.99
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/4652050
+==================================================
+
+==================================================
+Name: Stuck in a Trench
+Release Date: Dec 19, 2026
+Price: $5.99 (-40%, was $9.99)
+Genres: RPG, Strategy
+Link: https://store.steampowered.com/app/4138540
+==================================================
+
+==================================================
+Name: The BridgeMancer
+Release Date: Dec 19, 2026
+Price: $6.79 (-15%, was $7.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/1375140
+==================================================
+
