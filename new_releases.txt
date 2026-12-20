@@ -133850,3 +133850,118 @@ Genres: Casual, Indie
 Link: https://store.steampowered.com/app/1375140
 ==================================================
 
+
+--- Run: 2026-12-20 13:53:07 --- (14 new game(s) found)
+
+==================================================
+Name: 슬롯 포지 (Slot Forge)
+Release Date: Dec 20, 2026
+Price: $2.99
+Genres: Casual, Simulation
+Link: https://store.steampowered.com/app/5771400
+==================================================
+
+==================================================
+Name: Window Engine
+Release Date: Dec 20, 2026
+Price: $2.39 (-20%, was $2.99)
+Genres: Utilities
+Link: https://store.steampowered.com/app/5673250
+==================================================
+
+==================================================
+Name: 1,000,000 Zombies
+Release Date: Dec 20, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Action, Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5673600
+==================================================
+
+==================================================
+Name: 小马
+Release Date: Dec 20, 2026
+Price: Free to Play
+Genres: Casual, Free To Play
+Link: https://store.steampowered.com/app/5634320
+==================================================
+
+==================================================
+Name: Puzzle Realms
+Release Date: Dec 20, 2026
+Price: $1.99
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/5404700
+==================================================
+
+==================================================
+Name: Mutant Alley 3
+Release Date: Dec 20, 2026
+Price: $9.99
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5654500
+==================================================
+
+==================================================
+Name: Crownibble
+Release Date: Dec 20, 2026
+Price: Free to Play
+Genres: Strategy, Free To Play
+Link: https://store.steampowered.com/app/5676100
+==================================================
+
+==================================================
+Name: HappyBirthdayOnline
+Release Date: Dec 20, 2026
+Price: $0.89 (-10%, was $0.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5466790
+==================================================
+
+==================================================
+Name: Plug the strip
+Release Date: Dec 20, 2026
+Price: $1.79 (-10%, was $1.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5672410
+==================================================
+
+==================================================
+Name: Manabit
+Release Date: Dec 19, 2026
+Price: $11.99 (-40%, was $19.99)
+Genres: Animation & Modeling, Design & Illustration, Game Development
+Link: https://store.steampowered.com/app/5267460
+==================================================
+
+==================================================
+Name: Folding to you
+Release Date: Dec 19, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Adventure, Casual
+Link: https://store.steampowered.com/app/5687000
+==================================================
+
+==================================================
+Name: Everlamp
+Release Date: Dec 19, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: Action, Indie, RPG
+Link: https://store.steampowered.com/app/5482030
+==================================================
+
+==================================================
+Name: Unbury the Gamer Girl
+Release Date: Dec 19, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Simulation
+Link: https://store.steampowered.com/app/5422310
+==================================================
+
+==================================================
+Name: Goldfish Simulator
+Release Date: Dec 19, 2026
+Price: $1.19 (-40%, was $1.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/4658470
+==================================================
+
