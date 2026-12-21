@@ -134142,3 +134142,110 @@ Genres: Indie, Simulation, Sports
 Link: https://store.steampowered.com/app/5734700
 ==================================================
 
+
+--- Run: 2026-12-21 06:34:12 --- (13 new game(s) found)
+
+==================================================
+Name: Risky Renovations
+Release Date: Dec 20, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: Indie, Simulation
+Link: https://store.steampowered.com/app/4211920
+==================================================
+
+==================================================
+Name: Iron Trails
+Release Date: Dec 20, 2026
+Price: $23.99 (-20%, was $29.99)
+Genres: Simulation
+Link: https://store.steampowered.com/app/5319080
+==================================================
+
+==================================================
+Name: Delve & Ditch
+Release Date: Dec 20, 2026
+Price: $9.95 (-17%, was $11.99)
+Genres: Casual, Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/5652860
+==================================================
+
+==================================================
+Name: Family X Project
+Release Date: Dec 20, 2026
+Price: $17.50 (-30%, was $25.00)
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/5407040
+==================================================
+
+==================================================
+Name: Salva's Ludo
+Release Date: Dec 20, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5614840
+==================================================
+
+==================================================
+Name: Exploria
+Release Date: Dec 20, 2026
+Price: Free to Play
+Genres: Action, Adventure, Indie, Massively Multiplayer, RPG, Simulation, Free To Play
+Link: https://store.steampowered.com/app/3861900
+==================================================
+
+==================================================
+Name: 殺手坦克 TK KILLER
+Release Date: Dec 20, 2026
+Price: $4.99
+Genres: Strategy
+Link: https://store.steampowered.com/app/5609130
+==================================================
+
+==================================================
+Name: KOUSAI TOSHI
+Release Date: Dec 20, 2026
+Price: $15.99 (-20%, was $19.99)
+Genres: Adventure, Casual, Simulation
+Link: https://store.steampowered.com/app/4838120
+==================================================
+
+==================================================
+Name: Ashes of the Swarm
+Release Date: Dec 20, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Strategy
+Link: https://store.steampowered.com/app/5423040
+==================================================
+
+==================================================
+Name: ReDead Frontline
+Release Date: Dec 20, 2026
+Price: $4.19 (-40%, was $6.99)
+Genres: Action, Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/4880380
+==================================================
+
+==================================================
+Name: TheDowsing / ダウジング
+Release Date: Dec 20, 2026
+Price: $3.59 (-10%, was $3.99)
+Genres: Indie
+Link: https://store.steampowered.com/app/3742700
+==================================================
+
+==================================================
+Name: Pen the Fat!
+Release Date: Dec 20, 2026
+Price: $4.54 (-35%, was $6.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5640890
+==================================================
+
+==================================================
+Name: SawedoffMysteries: Hidden Objects in Copper Gulch
+Release Date: Dec 20, 2026
+Price: $1.79 (-40%, was $2.99)
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/5659050
+==================================================
+
