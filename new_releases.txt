@@ -134083,3 +134083,62 @@ Genres: Action, Indie, RPG
 Link: https://store.steampowered.com/app/4090280
 ==================================================
 
+
+--- Run: 2026-12-21 00:49:20 --- (7 new game(s) found)
+
+==================================================
+Name: Alice's Desktop Adventure
+Release Date: Dec 20, 2026
+Price: $3.19 (-20%, was $3.99)
+Genres: Indie, RPG
+Link: https://store.steampowered.com/app/4828800
+==================================================
+
+==================================================
+Name: Christmas Tree Simulator
+Release Date: Dec 20, 2026
+Price: $7.47 (-25%, was $9.97)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5141830
+==================================================
+
+==================================================
+Name: NOITABIL
+Release Date: Dec 20, 2026
+Price: $4.99
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/4703170
+==================================================
+
+==================================================
+Name: Bastion Chess
+Release Date: Dec 20, 2026
+Price: $2.99
+Genres: Strategy
+Link: https://store.steampowered.com/app/3778460
+==================================================
+
+==================================================
+Name: Bladestone: A Tale of Sword & Sorcery
+Release Date: Dec 20, 2026
+Price: $7.79 (-40%, was $12.99)
+Genres: Action, Indie, RPG
+Link: https://store.steampowered.com/app/5518300
+==================================================
+
+==================================================
+Name: Dodge the Draft, Marry Me
+Release Date: Dec 20, 2026
+Price: $2.39 (-40%, was $3.99)
+Genres: Adventure, Simulation
+Link: https://store.steampowered.com/app/5579140
+==================================================
+
+==================================================
+Name: Football Coach Life Simulator
+Release Date: Dec 20, 2026
+Price: $3.19 (-20%, was $3.99)
+Genres: Indie, Simulation, Sports
+Link: https://store.steampowered.com/app/5734700
+==================================================
+
