@@ -134476,3 +134476,222 @@ Genres: Adventure, Indie
 Link: https://store.steampowered.com/app/5668580
 ==================================================
 
+
+--- Run: 2026-12-21 23:20:39 --- (27 new game(s) found)
+
+==================================================
+Name: Grape Stomper
+Release Date: Dec 21, 2026
+Price: $5.09 (-15%, was $5.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/4634150
+==================================================
+
+==================================================
+Name: Starlit Archive: Idle Collector
+Release Date: Dec 21, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Casual, Indie, RPG
+Link: https://store.steampowered.com/app/4433840
+==================================================
+
+==================================================
+Name: Zoocatchers
+Release Date: Dec 21, 2026
+Price: $5.19 (-35%, was $7.99)
+Genres: Adventure, Casual, Indie, Massively Multiplayer
+Link: https://store.steampowered.com/app/4781800
+==================================================
+
+==================================================
+Name: SUSHISNK
+Release Date: Dec 21, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5332210
+==================================================
+
+==================================================
+Name: Medieval Prison Cell Simulator
+Release Date: Dec 21, 2026
+Price: $2.99 (-20%, was $3.74)
+Genres: Indie, Simulation
+Link: https://store.steampowered.com/app/4068370
+==================================================
+
+==================================================
+Name: Non-League Manager
+Release Date: Dec 21, 2026
+Price: $19.99
+Genres: Simulation, Sports, Strategy
+Link: https://store.steampowered.com/app/4483600
+==================================================
+
+==================================================
+Name: Next Door Troubles
+Release Date: Dec 21, 2026
+Price: $1.99
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/5580150
+==================================================
+
+==================================================
+Name: Popwork
+Release Date: Dec 21, 2026
+Price: $2.39 (-20%, was $2.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5311470
+==================================================
+
+==================================================
+Name: Red Core Division
+Release Date: Dec 21, 2026
+Price: $3.74 (-25%, was $4.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/3629570
+==================================================
+
+==================================================
+Name: JUST SHOVEL IT!
+Release Date: Dec 21, 2026
+Price: $8.49 (-15%, was $9.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5128700
+==================================================
+
+==================================================
+Name: DRAFTYCAR 2
+Release Date: Dec 21, 2026
+Price: $11.99 (-20%, was $14.99)
+Genres: Indie, Racing, Sports
+Link: https://store.steampowered.com/app/3556350
+==================================================
+
+==================================================
+Name: Tank Battle 2026
+Release Date: Dec 21, 2026
+Price: $6.79 (-15%, was $7.99)
+Genres: Action, Adventure, Casual, Strategy
+Link: https://store.steampowered.com/app/5630310
+==================================================
+
+==================================================
+Name: Raise the Army From Zero Tactical RPG
+Release Date: Dec 21, 2026
+Price: $11.99 (-20%, was $14.99)
+Genres: Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/5504360
+==================================================
+
+==================================================
+Name: Little Shit Farm
+Release Date: Dec 21, 2026
+Price: $7.64 (-15%, was $8.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5595110
+==================================================
+
+==================================================
+Name: Tinksmith
+Release Date: Dec 21, 2026
+Price: $1.99
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5675220
+==================================================
+
+==================================================
+Name: Dream Disorder
+Release Date: Dec 21, 2026
+Price: $9.99
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/4844410
+==================================================
+
+==================================================
+Name: Sheep Loop
+Release Date: Dec 21, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5448320
+==================================================
+
+==================================================
+Name: KUROHI
+Release Date: Dec 21, 2026
+Price: $14.05 (-26%, was $18.99)
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/5378420
+==================================================
+
+==================================================
+Name: Jelly Heads
+Release Date: Dec 21, 2026
+Price: $3.59 (-40%, was $5.99)
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5563690
+==================================================
+
+==================================================
+Name: ORB1TAL: Fragment
+Release Date: Dec 21, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Action
+Link: https://store.steampowered.com/app/5637710
+==================================================
+
+==================================================
+Name: Athletics: Summer '96
+Release Date: Dec 21, 2026
+Price: $10.79 (-10%, was $11.99)
+Genres: Casual, Indie, Sports
+Link: https://store.steampowered.com/app/5674600
+==================================================
+
+==================================================
+Name: Loonyland 2: Winter Woods
+Release Date: Dec 21, 2026
+Price: $9.99
+Genres: Action, Adventure, Indie, RPG
+Link: https://store.steampowered.com/app/4499230
+==================================================
+
+==================================================
+Name: Textures Not Found
+Release Date: Dec 21, 2026
+Price: $9.99
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/4669940
+==================================================
+
+==================================================
+Name: Retro District - Game Store Simulator
+Release Date: Dec 21, 2026
+Price: $8.49 (-15%, was $9.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5629270
+==================================================
+
+==================================================
+Name: 100 Sloths in Xmas Village
+Release Date: Dec 21, 2026
+Price: $1.80
+Genres: Casual
+Link: https://store.steampowered.com/app/5734950
+==================================================
+
+==================================================
+Name: Aveos
+Release Date: Dec 21, 2026
+Price: Free to Play
+Genres: Action, Casual, Indie, Massively Multiplayer, RPG, Free To Play
+Link: https://store.steampowered.com/app/5122240
+==================================================
+
+==================================================
+Name: Ascenfell
+Release Date: Dec 21, 2026
+Price: Free to Play
+Genres: Action, Indie, RPG, Free To Play
+Link: https://store.steampowered.com/app/5539860
+==================================================
+
