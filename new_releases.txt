@@ -134249,3 +134249,230 @@ Genres: Adventure, Casual, Indie
 Link: https://store.steampowered.com/app/5659050
 ==================================================
 
+
+--- Run: 2026-12-21 16:25:09 --- (28 new game(s) found)
+
+==================================================
+Name: Parasomnia Verum 2
+Release Date: Dec 21, 2026
+Price: $6.29 (-10%, was $6.99)
+Genres: Indie
+Link: https://store.steampowered.com/app/4651290
+==================================================
+
+==================================================
+Name: Boat Trip
+Release Date: Dec 21, 2026
+Price: $6.39 (-20%, was $7.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5186840
+==================================================
+
+==================================================
+Name: Void Bounty
+Release Date: Dec 21, 2026
+Price: $5.09 (-15%, was $5.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5655890
+==================================================
+
+==================================================
+Name: The Dark Signal 
+Release Date: Dec 21, 2026
+Price: $9.99
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/4950460
+==================================================
+
+==================================================
+Name: Leaf Sorter Revolution
+Release Date: Dec 21, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5497210
+==================================================
+
+==================================================
+Name: Cry Wolf
+Release Date: Dec 21, 2026
+Price: Free to Play
+Genres: Indie, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5076310
+==================================================
+
+==================================================
+Name: Nomad Sculpt
+Release Date: Dec 21, 2026
+Price: $34.99
+Genres: Animation & Modeling, Design & Illustration
+Link: https://store.steampowered.com/app/3882070
+==================================================
+
+==================================================
+Name: Homeguard
+Release Date: Dec 21, 2026
+Price: $7.49 (-25%, was $9.99)
+Genres: Action, Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/4502660
+==================================================
+
+==================================================
+Name: Austin 2
+Release Date: Dec 21, 2026
+Price: $1.00
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/5531030
+==================================================
+
+==================================================
+Name: Yomi-no-kuni
+Release Date: Dec 21, 2026
+Price: $0.79 (-60%, was $1.99)
+Genres: Indie, Strategy
+Link: https://store.steampowered.com/app/4538780
+==================================================
+
+==================================================
+Name: Hulin Backrooms RPG
+Release Date: Dec 21, 2026
+Price: $5.39 (-10%, was $5.99)
+Genres: Adventure, Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/5661450
+==================================================
+
+==================================================
+Name: Hearth Rail
+Release Date: Dec 21, 2026
+Price: $6.39 (-20%, was $7.99)
+Genres: Indie
+Link: https://store.steampowered.com/app/5572590
+==================================================
+
+==================================================
+Name: Finish Your Meatballs!
+Release Date: Dec 21, 2026
+Price: $5.59 (-20%, was $6.99)
+Genres: Action, Casual
+Link: https://store.steampowered.com/app/4751230
+==================================================
+
+==================================================
+Name: Sendokai Champions: Rising Senkun
+Release Date: Dec 21, 2026
+Price: Free to Play
+Genres: Strategy, Free To Play
+Link: https://store.steampowered.com/app/5260790
+==================================================
+
+==================================================
+Name: YOU IN?
+Release Date: Dec 21, 2026
+Price: $6.79 (-15%, was $7.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5018930
+==================================================
+
+==================================================
+Name: ByteCrawler
+Release Date: Dec 21, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Casual, Strategy
+Link: https://store.steampowered.com/app/3944310
+==================================================
+
+==================================================
+Name: Deathless Oath
+Release Date: Dec 21, 2026
+Price: $8.49 (-15%, was $9.99)
+Genres: Action, Adventure, Indie, RPG
+Link: https://store.steampowered.com/app/4767850
+==================================================
+
+==================================================
+Name: Spin Cycle
+Release Date: Dec 21, 2026
+Price: $5.99 (-40%, was $9.99)
+Genres: Strategy
+Link: https://store.steampowered.com/app/4689930
+==================================================
+
+==================================================
+Name: Directive: Intercept
+Release Date: Dec 21, 2026
+Price: $6.29 (-10%, was $6.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/3648820
+==================================================
+
+==================================================
+Name: Night Portable
+Release Date: Dec 21, 2026
+Price: $3.63 (-25%, was $4.85)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/3991760
+==================================================
+
+==================================================
+Name: Niling Marriage: My Dowry Connects the Myriad Realms
+Release Date: Dec 21, 2026
+Price: $0.60 (-40%, was $1.00)
+Genres: Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/5231670
+==================================================
+
+==================================================
+Name: Project 14
+Release Date: Dec 21, 2026
+Price: $15.21 (-10%, was $16.90)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/5391910
+==================================================
+
+==================================================
+Name: Pack Fever
+Release Date: Dec 21, 2026
+Price: $4.99
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5427970
+==================================================
+
+==================================================
+Name: Windfire
+Release Date: Dec 21, 2026
+Price: Free to Play
+Genres: Action, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5580610
+==================================================
+
+==================================================
+Name: Hanger University: School of Explosive Arts
+Release Date: Dec 21, 2026
+Price: $1.69 (-15%, was $1.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5628190
+==================================================
+
+==================================================
+Name: War Room: Tactical Sandbox
+Release Date: Dec 21, 2026
+Price: $9.99
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/4542210
+==================================================
+
+==================================================
+Name: Snowy Day
+Release Date: Dec 21, 2026
+Price: $5.99
+Genres: Action, Adventure, Indie, Simulation
+Link: https://store.steampowered.com/app/5678440
+==================================================
+
+==================================================
+Name: Sorokoviny
+Release Date: Dec 21, 2026
+Price: $2.54 (-15%, was $2.99)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/5668580
+==================================================
+
