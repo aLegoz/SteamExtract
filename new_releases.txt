@@ -134695,3 +134695,94 @@ Genres: Action, Indie, RPG, Free To Play
 Link: https://store.steampowered.com/app/5539860
 ==================================================
 
+
+--- Run: 2026-12-22 04:37:56 --- (11 new game(s) found)
+
+==================================================
+Name: RE:CHAINED ~Links of Redemption~
+Release Date: Dec 21, 2026
+Price: $13.99
+Genres: Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/5057880
+==================================================
+
+==================================================
+Name: Dark Sanctum
+Release Date: Dec 21, 2026
+Price: $9.99
+Genres: Action, Indie, RPG
+Link: https://store.steampowered.com/app/5470330
+==================================================
+
+==================================================
+Name: Mud and Blood
+Release Date: Dec 21, 2026
+Price: $12.99
+Genres: Action, Adventure, Strategy
+Link: https://store.steampowered.com/app/1391530
+==================================================
+
+==================================================
+Name: Tabletop Rogue Playing Game
+Release Date: Dec 21, 2026
+Price: $4.99
+Genres: RPG, Strategy
+Link: https://store.steampowered.com/app/5575170
+==================================================
+
+==================================================
+Name: Battle of Gods
+Release Date: Dec 21, 2026
+Price: Free to Play
+Genres: Action, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5677060
+==================================================
+
+==================================================
+Name: Rolled Out!
+Release Date: Dec 21, 2026
+Price: $14.99 (-25%, was $19.99)
+Genres: Indie, Racing
+Link: https://store.steampowered.com/app/873270
+==================================================
+
+==================================================
+Name: Hopwood
+Release Date: Dec 21, 2026
+Price: $3.49 (-30%, was $4.99)
+Genres: Adventure
+Link: https://store.steampowered.com/app/5457150
+==================================================
+
+==================================================
+Name: The Callahan Curse
+Release Date: Dec 21, 2026
+Price: $21.24 (-15%, was $24.99)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/5028130
+==================================================
+
+==================================================
+Name: Little Colony
+Release Date: Dec 21, 2026
+Price: $4.24 (-15%, was $4.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5154680
+==================================================
+
+==================================================
+Name: DeadFront
+Release Date: Dec 21, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5336520
+==================================================
+
+==================================================
+Name: Color Cruiser
+Release Date: Dec 21, 2026
+Price: $3.59 (-10%, was $3.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/4628340
+==================================================
+
