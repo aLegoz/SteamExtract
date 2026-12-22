@@ -134786,3 +134786,190 @@ Genres: Action, Casual, Indie
 Link: https://store.steampowered.com/app/4628340
 ==================================================
 
+
+--- Run: 2026-12-22 12:14:56 --- (23 new game(s) found)
+
+==================================================
+Name: LOOT MULE
+Release Date: Dec 22, 2026
+Price: $4.89 (-30%, was $6.99)
+Genres: Indie, RPG
+Link: https://store.steampowered.com/app/5577780
+==================================================
+
+==================================================
+Name: Sea of Silence
+Release Date: Dec 22, 2026
+Price: $3.99
+Genres: Strategy
+Link: https://store.steampowered.com/app/4919750
+==================================================
+
+==================================================
+Name: Heaven's Wrath Chess Sage
+Release Date: Dec 22, 2026
+Price: $3.59 (-10%, was $3.99)
+Genres: Casual, Indie, RPG, Sports, Strategy
+Link: https://store.steampowered.com/app/5552700
+==================================================
+
+==================================================
+Name: JUST CLIMB, AI!
+Release Date: Dec 22, 2026
+Price: $7.64 (-15%, was $8.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5588290
+==================================================
+
+==================================================
+Name: Whale Community
+Release Date: Dec 22, 2026
+Price: $9.99
+Genres: Casual, RPG, Simulation
+Link: https://store.steampowered.com/app/5595470
+==================================================
+
+==================================================
+Name: Cinder Vigil
+Release Date: Dec 22, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Action, Indie, RPG
+Link: https://store.steampowered.com/app/5659500
+==================================================
+
+==================================================
+Name: Open Or Not
+Release Date: Dec 22, 2026
+Price: $6.79 (-15%, was $7.99)
+Genres: Indie, Simulation
+Link: https://store.steampowered.com/app/5678790
+==================================================
+
+==================================================
+Name: Code: Stella
+Release Date: Dec 22, 2026
+Price: $2.99
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/3044780
+==================================================
+
+==================================================
+Name: Driving Home for Christmas
+Release Date: Dec 22, 2026
+Price: $4.99
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5663280
+==================================================
+
+==================================================
+Name: Idle Isle
+Release Date: Dec 22, 2026
+Price: $2.39 (-20%, was $2.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5641170
+==================================================
+
+==================================================
+Name: PAW PARADISE Strip Memory
+Release Date: Dec 22, 2026
+Price: $6.29 (-10%, was $6.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5609790
+==================================================
+
+==================================================
+Name: Foxfire Shrine Panic
+Release Date: Dec 22, 2026
+Price: $6.29 (-10%, was $6.99)
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/5695110
+==================================================
+
+==================================================
+Name: Assign
+Release Date: Dec 22, 2026
+Price: $3.39 (-15%, was $3.99)
+Genres: Strategy
+Link: https://store.steampowered.com/app/5661840
+==================================================
+
+==================================================
+Name: 懒人挂机修仙传
+Release Date: Dec 22, 2026
+Price: $1.99
+Genres: Casual, Indie, RPG, Simulation, Strategy
+Link: https://store.steampowered.com/app/5802410
+==================================================
+
+==================================================
+Name: Nostalgia OS
+Release Date: Dec 22, 2026
+Price: $1.49 (-25%, was $1.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5678940
+==================================================
+
+==================================================
+Name: DOPAGAKI FINAL FLASH
+Release Date: Dec 22, 2026
+Price: $2.39 (-20%, was $2.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5685030
+==================================================
+
+==================================================
+Name: Bird Hockey League
+Release Date: Dec 21, 2026
+Price: $5.99
+Genres: Sports
+Link: https://store.steampowered.com/app/5396670
+==================================================
+
+==================================================
+Name: Meow Harvest
+Release Date: Dec 21, 2026
+Price: $9.99
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5166400
+==================================================
+
+==================================================
+Name: 星际自由港
+Release Date: Dec 21, 2026
+Price: $7.19 (-40%, was $11.99)
+Genres: Simulation
+Link: https://store.steampowered.com/app/5676360
+==================================================
+
+==================================================
+Name: SCRAPFLUX
+Release Date: Dec 21, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5538470
+==================================================
+
+==================================================
+Name: Card Werewolf: Buzzrow Academy
+Release Date: Dec 21, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Adventure, Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5633030
+==================================================
+
+==================================================
+Name: Snow and Loathing
+Release Date: Dec 21, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Adventure, Indie, Simulation
+Link: https://store.steampowered.com/app/5465260
+==================================================
+
+==================================================
+Name: Debtbound: Pay the Chest
+Release Date: Dec 21, 2026
+Price: $3.19 (-20%, was $3.99)
+Genres: Indie, Strategy
+Link: https://store.steampowered.com/app/5667730
+==================================================
+
