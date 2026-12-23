@@ -135625,3 +135625,246 @@ Genres: Action, Casual, Indie
 Link: https://store.steampowered.com/app/5640440
 ==================================================
 
+
+--- Run: 2026-12-23 18:38:27 --- (30 new game(s) found)
+
+==================================================
+Name: SingTogether
+Release Date: Dec 23, 2026
+Price: $5.00
+Genres: Casual
+Link: https://store.steampowered.com/app/5625250
+==================================================
+
+==================================================
+Name: KAVRO
+Release Date: Dec 23, 2026
+Price: $3.59 (-10%, was $3.99)
+Genres: Adventure, Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5773980
+==================================================
+
+==================================================
+Name: Runemoor
+Release Date: Dec 23, 2026
+Price: Free to Play
+Genres: Action, Indie, Massively Multiplayer, RPG, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5403550
+==================================================
+
+==================================================
+Name: DUNGEON ARTIFACT
+Release Date: Dec 23, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/2144220
+==================================================
+
+==================================================
+Name: Mini Shipping
+Release Date: Dec 23, 2026
+Price: $5.99
+Genres: Simulation, Strategy
+Link: https://store.steampowered.com/app/5565910
+==================================================
+
+==================================================
+Name: Driftage
+Release Date: Dec 23, 2026
+Price: $2.99 (-40%, was $4.99)
+Genres: Casual, Simulation
+Link: https://store.steampowered.com/app/5541860
+==================================================
+
+==================================================
+Name: OVERSWARM
+Release Date: Dec 23, 2026
+Price: $8.99 (-10%, was $9.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5026310
+==================================================
+
+==================================================
+Name: Go to Bed!
+Release Date: Dec 23, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Action, Adventure
+Link: https://store.steampowered.com/app/5626680
+==================================================
+
+==================================================
+Name: T-Shot
+Release Date: Dec 23, 2026
+Price: Free to Play
+Genres: Action, Casual, Indie, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5656570
+==================================================
+
+==================================================
+Name: Milky On Air
+Release Date: Dec 23, 2026
+Price: $4.99
+Genres: Action, Casual, Indie, Racing
+Link: https://store.steampowered.com/app/5680000
+==================================================
+
+==================================================
+Name: AeroStudio 3D
+Release Date: Dec 23, 2026
+Price: $1.19 (-40%, was $1.99)
+Genres: Animation & Modeling, Design & Illustration
+Link: https://store.steampowered.com/app/5573730
+==================================================
+
+==================================================
+Name: Mass3D
+Release Date: Dec 23, 2026
+Price: $1.19 (-40%, was $1.99)
+Genres: Animation & Modeling, Game Development
+Link: https://store.steampowered.com/app/5573710
+==================================================
+
+==================================================
+Name: Path of Cultivation
+Release Date: Dec 23, 2026
+Price: $9.59 (-20%, was $11.99)
+Genres: Action, Indie, RPG
+Link: https://store.steampowered.com/app/5463680
+==================================================
+
+==================================================
+Name: Little Backpack
+Release Date: Dec 23, 2026
+Price: $2.69 (-10%, was $2.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/4430400
+==================================================
+
+==================================================
+Name: Lost In Socks
+Release Date: Dec 23, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Casual, Simulation
+Link: https://store.steampowered.com/app/1828470
+==================================================
+
+==================================================
+Name: Keep It Tidy! Tiny Helpers
+Release Date: Dec 23, 2026
+Price: $6.99
+Genres: Adventure, Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5393250
+==================================================
+
+==================================================
+Name: raythm
+Release Date: Dec 23, 2026
+Price: Free to Play
+Genres: Casual, Indie, Free To Play
+Link: https://store.steampowered.com/app/4969020
+==================================================
+
+==================================================
+Name: Spherelimina
+Release Date: Dec 23, 2026
+Price: $7.14 (-35%, was $10.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/4289520
+==================================================
+
+==================================================
+Name: Dig Addict
+Release Date: Dec 23, 2026
+Price: $5.39 (-40%, was $8.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5719970
+==================================================
+
+==================================================
+Name: ROOM by ROOM
+Release Date: Dec 23, 2026
+Price: $9.99
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/4920650
+==================================================
+
+==================================================
+Name: Useless Spider Idle Simulator
+Release Date: Dec 23, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5471150
+==================================================
+
+==================================================
+Name: Renryuu: Ascension
+Release Date: Dec 23, 2026
+Price: $6.59 (-56%, was $14.99)
+Genres: Adventure, Indie, RPG
+Link: https://store.steampowered.com/app/1809530
+==================================================
+
+==================================================
+Name: Trifactor
+Release Date: Dec 23, 2026
+Price: $2.24 (-25%, was $2.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5572070
+==================================================
+
+==================================================
+Name: Black Void: HXV
+Release Date: Dec 23, 2026
+Price: $1.80 (-40%, was $3.00)
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/4705180
+==================================================
+
+==================================================
+Name: TITAN ARENA
+Release Date: Dec 23, 2026
+Price: $6.39 (-20%, was $7.99)
+Genres: Action, Casual, Indie, RPG
+Link: https://store.steampowered.com/app/5323510
+==================================================
+
+==================================================
+Name: The Bone Dancer's Bane
+Release Date: Dec 23, 2026
+Price: $7.91 (-34%, was $11.99)
+Genres: Indie, RPG
+Link: https://store.steampowered.com/app/3990050
+==================================================
+
+==================================================
+Name: Thistlewick: Town Under Siege
+Release Date: Dec 23, 2026
+Price: $3.74 (-15%, was $4.40)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5660390
+==================================================
+
+==================================================
+Name: Christmas Gnomes
+Release Date: Dec 23, 2026
+Price: $3.49 (-30%, was $4.99)
+Genres: Action, Casual, Indie, Massively Multiplayer, Simulation
+Link: https://store.steampowered.com/app/5734460
+==================================================
+
+==================================================
+Name: Sarah Baker and the Temple of Hope
+Release Date: Dec 23, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/5604780
+==================================================
+
+==================================================
+Name: PURE GRIND
+Release Date: Dec 23, 2026
+Price: $9.99
+Genres: Action, Indie, RPG
+Link: https://store.steampowered.com/app/5679510
+==================================================
+
