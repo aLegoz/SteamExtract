@@ -135446,3 +135446,182 @@ Genres: Indie, Simulation, Strategy
 Link: https://store.steampowered.com/app/5533300
 ==================================================
 
+
+--- Run: 2026-12-23 11:59:09 --- (22 new game(s) found)
+
+==================================================
+Name: Deep Blue Haven
+Release Date: Dec 23, 2026
+Price: $5.09 (-15%, was $5.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5604600
+==================================================
+
+==================================================
+Name: Ottocup: Illustrated Street Football
+Release Date: Dec 23, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Action, Casual, Indie, Sports
+Link: https://store.steampowered.com/app/5471340
+==================================================
+
+==================================================
+Name: Deep Nebula Mission
+Release Date: Dec 23, 2026
+Price: $2.99 (-40%, was $4.99)
+Genres: Casual
+Link: https://store.steampowered.com/app/5672600
+==================================================
+
+==================================================
+Name: Jurodo
+Release Date: Dec 23, 2026
+Price: $33.99 (-15%, was $39.99)
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/5673090
+==================================================
+
+==================================================
+Name: Threnvast
+Release Date: Dec 23, 2026
+Price: $1.99
+Genres: Action, Adventure, Indie, RPG
+Link: https://store.steampowered.com/app/5664110
+==================================================
+
+==================================================
+Name: Bergbau
+Release Date: Dec 23, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5737080
+==================================================
+
+==================================================
+Name: MischKastell
+Release Date: Dec 23, 2026
+Price: $6.39 (-20%, was $7.99)
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5686480
+==================================================
+
+==================================================
+Name: Laruaville 18 Collector's Edition
+Release Date: Dec 23, 2026
+Price: $13.99 (-30%, was $19.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5656840
+==================================================
+
+==================================================
+Name: 洗浴建筑师 Bathhouse Architect
+Release Date: Dec 23, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Casual, Simulation
+Link: https://store.steampowered.com/app/5673760
+==================================================
+
+==================================================
+Name: 转运三国
+Release Date: Dec 23, 2026
+Price: $6.29 (-30%, was $8.99)
+Genres: Casual, Strategy
+Link: https://store.steampowered.com/app/5702420
+==================================================
+
+==================================================
+Name: FATAL DRAW
+Release Date: Dec 23, 2026
+Price: $3.39 (-15%, was $3.99)
+Genres: Indie, Strategy
+Link: https://store.steampowered.com/app/5684000
+==================================================
+
+==================================================
+Name: Prevent the Big Crunch
+Release Date: Dec 23, 2026
+Price: $3.59 (-10%, was $3.99)
+Genres: Casual, Simulation
+Link: https://store.steampowered.com/app/5681080
+==================================================
+
+==================================================
+Name: POOOP
+Release Date: Dec 23, 2026
+Price: $3.19 (-20%, was $3.99)
+Genres: Casual, Strategy
+Link: https://store.steampowered.com/app/5438440
+==================================================
+
+==================================================
+Name: Killing Frost
+Release Date: Dec 23, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5619860
+==================================================
+
+==================================================
+Name: Gutting Goblins! 2
+Release Date: Dec 23, 2026
+Price: $9.99
+Genres: Action, Indie, RPG
+Link: https://store.steampowered.com/app/5498240
+==================================================
+
+==================================================
+Name: Buncărul
+Release Date: Dec 22, 2026
+Price: Free to Play
+Genres: Casual, Indie, Free To Play
+Link: https://store.steampowered.com/app/4891740
+==================================================
+
+==================================================
+Name: Bow Before the Horde
+Release Date: Dec 22, 2026
+Price: $4.92 (-15%, was $5.79)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5608670
+==================================================
+
+==================================================
+Name: YI JUAN XIAN TU
+Release Date: Dec 22, 2026
+Price: $3.19 (-20%, was $3.99)
+Genres: Adventure, Casual, RPG
+Link: https://store.steampowered.com/app/5151390
+==================================================
+
+==================================================
+Name: Idle Gladiator: The Endless Arena
+Release Date: Dec 22, 2026
+Price: $1.19 (-40%, was $1.99)
+Genres: Casual, Indie, RPG
+Link: https://store.steampowered.com/app/5655700
+==================================================
+
+==================================================
+Name: Drop In - VR F2P
+Release Date: Dec 22, 2026
+Price: Free to Play
+Genres: Action, Casual, Free To Play, Indie
+Link: https://store.steampowered.com/app/1144800
+==================================================
+
+==================================================
+Name: CHARON DOT PAINT
+Release Date: Dec 22, 2026
+Price: $6.29 (-10%, was $6.99)
+Genres: Design & Illustration
+Link: https://store.steampowered.com/app/5586760
+==================================================
+
+==================================================
+Name: Demon Purge
+Release Date: Dec 22, 2026
+Price: $3.99
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5640440
+==================================================
+
