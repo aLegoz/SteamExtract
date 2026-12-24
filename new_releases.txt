@@ -136031,3 +136031,126 @@ Genres: Action, Adventure, Indie, Simulation, Strategy
 Link: https://store.steampowered.com/app/5623270
 ==================================================
 
+
+--- Run: 2026-12-24 03:53:58 --- (15 new game(s) found)
+
+==================================================
+Name: Debt
+Release Date: Dec 23, 2026
+Price: $6.99
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/5756280
+==================================================
+
+==================================================
+Name: かんかくリンク
+Release Date: Dec 23, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5716050
+==================================================
+
+==================================================
+Name: F-2 MISSIONS: CASE ONE
+Release Date: Dec 23, 2026
+Price: $21.24 (-15%, was $24.99)
+Genres: Action, Simulation
+Link: https://store.steampowered.com/app/5184500
+==================================================
+
+==================================================
+Name: Break Reality
+Release Date: Dec 23, 2026
+Price: $3.59 (-40%, was $5.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5617580
+==================================================
+
+==================================================
+Name: Seize Siege TD
+Release Date: Dec 23, 2026
+Price: $3.39 (-15%, was $3.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/4883910
+==================================================
+
+==================================================
+Name: Beat Ten
+Release Date: Dec 23, 2026
+Price: $5.09 (-15%, was $5.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5021430
+==================================================
+
+==================================================
+Name: Truck or Treat
+Release Date: Dec 23, 2026
+Price: $3.49 (-30%, was $4.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5690770
+==================================================
+
+==================================================
+Name: Cherry — A Desktop Cat
+Release Date: Dec 23, 2026
+Price: $3.99
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5630570
+==================================================
+
+==================================================
+Name: SPACEL
+Release Date: Dec 23, 2026
+Price: $4.24 (-15%, was $4.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/4668830
+==================================================
+
+==================================================
+Name: Jingle Blocks
+Release Date: Dec 23, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/4498810
+==================================================
+
+==================================================
+Name: Pocket Eden
+Release Date: Dec 23, 2026
+Price: $6.99
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5564920
+==================================================
+
+==================================================
+Name: Banker Milo: Tidy Up the Bank
+Release Date: Dec 23, 2026
+Price: $3.19 (-20%, was $3.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5430380
+==================================================
+
+==================================================
+Name: Can't Escape It
+Release Date: Dec 23, 2026
+Price: $6.39 (-20%, was $7.99)
+Genres: Adventure
+Link: https://store.steampowered.com/app/4906950
+==================================================
+
+==================================================
+Name: Twoops
+Release Date: Dec 23, 2026
+Price: $4.99
+Genres: Casual
+Link: https://store.steampowered.com/app/5611830
+==================================================
+
+==================================================
+Name: Penguin Pirates
+Release Date: Dec 23, 2026
+Price: $8.99 (-10%, was $9.99)
+Genres: Action, Casual, Indie, Racing
+Link: https://store.steampowered.com/app/4519230
+==================================================
+
