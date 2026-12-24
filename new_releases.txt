@@ -136592,3 +136592,150 @@ Genres: Action, Indie
 Link: https://store.steampowered.com/app/3382070
 ==================================================
 
+
+--- Run: 2026-12-24 22:30:06 --- (18 new game(s) found)
+
+==================================================
+Name: Techmak Classic Games
+Release Date: Dec 24, 2026
+Price: $2.39 (-20%, was $2.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5707090
+==================================================
+
+==================================================
+Name: The Hero's Legacy
+Release Date: Dec 24, 2026
+Price: $11.99 (-40%, was $19.99)
+Genres: Action, Indie, RPG
+Link: https://store.steampowered.com/app/5416430
+==================================================
+
+==================================================
+Name: Spare Parts: Episode 3
+Release Date: Dec 24, 2026
+Price: $13.49 (-10%, was $14.99)
+Genres: Casual
+Link: https://store.steampowered.com/app/5615030
+==================================================
+
+==================================================
+Name: MouseJailer
+Release Date: Dec 24, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: Utilities
+Link: https://store.steampowered.com/app/5564230
+==================================================
+
+==================================================
+Name: END_LINE_65
+Release Date: Dec 24, 2026
+Price: Free to Play
+Genres: Action, Casual, Indie, Racing, Free To Play
+Link: https://store.steampowered.com/app/4979060
+==================================================
+
+==================================================
+Name: Dominoes at Home
+Release Date: Dec 24, 2026
+Price: $2.99 (-40%, was $4.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5670360
+==================================================
+
+==================================================
+Name: Dendron 64
+Release Date: Dec 24, 2026
+Price: $9.99
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/4600910
+==================================================
+
+==================================================
+Name: Thralls of Gauntmere
+Release Date: Dec 24, 2026
+Price: $9.99
+Genres: Action, Adventure, Indie, RPG
+Link: https://store.steampowered.com/app/5769260
+==================================================
+
+==================================================
+Name: Sexy Alchemy: Her Private Collection
+Release Date: Dec 24, 2026
+Price: $4.24 (-15%, was $4.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5689490
+==================================================
+
+==================================================
+Name: SCRAPSODY
+Release Date: Dec 24, 2026
+Price: $4.49 (-25%, was $5.99)
+Genres: Action, Adventure, Indie, RPG, Simulation
+Link: https://store.steampowered.com/app/5562400
+==================================================
+
+==================================================
+Name: Your Lovely Legs
+Release Date: Dec 24, 2026
+Price: $8.09 (-10%, was $8.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5602400
+==================================================
+
+==================================================
+Name: Eternal Debt: Hatch and Gun
+Release Date: Dec 24, 2026
+Price: $6.74 (-25%, was $8.99)
+Genres: Action, Adventure, Casual, Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/4730460
+==================================================
+
+==================================================
+Name: Antwork
+Release Date: Dec 24, 2026
+Price: $1.59 (-20%, was $1.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5669440
+==================================================
+
+==================================================
+Name: I Refuse the Bad Ending for fear of Muscle Loss
+Release Date: Dec 24, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/4843520
+==================================================
+
+==================================================
+Name: Promise Everything
+Release Date: Dec 24, 2026
+Price: $16.99 (-15%, was $19.99)
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5774950
+==================================================
+
+==================================================
+Name: Politics Tycoon: Corrupt State
+Release Date: Dec 24, 2026
+Price: $8.99 (-40%, was $14.99)
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5624770
+==================================================
+
+==================================================
+Name: Kakushigami | 隠し神
+Release Date: Dec 24, 2026
+Price: $3.39 (-15%, was $3.99)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/5676970
+==================================================
+
+==================================================
+Name: 履歴書書き山雛!!
+Release Date: Dec 24, 2026
+Price: $6.29 (-10%, was $6.99)
+Genres: Casual
+Link: https://store.steampowered.com/app/5765590
+==================================================
+
