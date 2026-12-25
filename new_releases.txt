@@ -136894,3 +136894,182 @@ Genres: Action, Casual, Indie
 Link: https://store.steampowered.com/app/5534330
 ==================================================
 
+
+--- Run: 2026-12-25 09:38:54 --- (22 new game(s) found)
+
+==================================================
+Name: Spring Breeze Shokudo
+Release Date: Dec 25, 2026
+Price: $9.99
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5400200
+==================================================
+
+==================================================
+Name: 纸牌矿工
+Release Date: Dec 25, 2026
+Price: $2.39 (-40%, was $3.99)
+Genres: Casual, Strategy
+Link: https://store.steampowered.com/app/5588330
+==================================================
+
+==================================================
+Name: Filthy Rich: Click Click Clean!
+Release Date: Dec 25, 2026
+Price: $3.39 (-15%, was $3.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5609820
+==================================================
+
+==================================================
+Name: Starship vs Everything
+Release Date: Dec 25, 2026
+Price: $6.79 (-15%, was $7.99)
+Genres: Action
+Link: https://store.steampowered.com/app/5493390
+==================================================
+
+==================================================
+Name: That Mini Putt Game
+Release Date: Dec 25, 2026
+Price: $8.99 (-10%, was $9.99)
+Genres: Casual, Sports
+Link: https://store.steampowered.com/app/5784420
+==================================================
+
+==================================================
+Name: Golf Orbit
+Release Date: Dec 24, 2026
+Price: Free to Play
+Genres: Casual, Sports, Free To Play
+Link: https://store.steampowered.com/app/5094770
+==================================================
+
+==================================================
+Name: Duck Duck Grenade
+Release Date: Dec 24, 2026
+Price: $3.39 (-15%, was $3.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5108340
+==================================================
+
+==================================================
+Name: VRM Mate
+Release Date: Dec 24, 2026
+Price: $11.99 (-20%, was $14.99)
+Genres: Animation & Modeling, Utilities
+Link: https://store.steampowered.com/app/4258170
+==================================================
+
+==================================================
+Name: Forturia: Trade Route Pioneers
+Release Date: Dec 24, 2026
+Price: $9.00 (-40%, was $15.00)
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/4912320
+==================================================
+
+==================================================
+Name: Tela Shuttle
+Release Date: Dec 24, 2026
+Price: $8.79 (-20%, was $10.99)
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5656660
+==================================================
+
+==================================================
+Name: Just Fuck My Shit Up
+Release Date: Dec 24, 2026
+Price: $8.79 (-20%, was $10.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5763220
+==================================================
+
+==================================================
+Name: Shardfall
+Release Date: Dec 24, 2026
+Price: $15.99 (-20%, was $19.99)
+Genres: Indie, Strategy
+Link: https://store.steampowered.com/app/5617150
+==================================================
+
+==================================================
+Name: BunnyGalSanta
+Release Date: Dec 24, 2026
+Price: $7.19 (-20%, was $8.99)
+Genres: Simulation
+Link: https://store.steampowered.com/app/5046600
+==================================================
+
+==================================================
+Name: Running Goo
+Release Date: Dec 24, 2026
+Price: $1.99
+Genres: Action, Adventure, Casual, Indie, Racing, RPG, Sports
+Link: https://store.steampowered.com/app/3660780
+==================================================
+
+==================================================
+Name: Cypris
+Release Date: Dec 24, 2026
+Price: $10.61 (-15%, was $12.49)
+Genres: Casual, Simulation
+Link: https://store.steampowered.com/app/4754730
+==================================================
+
+==================================================
+Name: VIZZA
+Release Date: Dec 24, 2026
+Price: $8.99 (-10%, was $9.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/4945920
+==================================================
+
+==================================================
+Name: Futa World: Flesh Farm of Futanari Dairy Cows
+Release Date: Dec 24, 2026
+Price: $0.59 (-40%, was $0.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5409760
+==================================================
+
+==================================================
+Name: DRAMAtical Murder re:code NITRO ARCHIVE
+Release Date: Dec 24, 2026
+Price: $20.99 (-30%, was $29.99)
+Genres: Adventure
+Link: https://store.steampowered.com/app/4172060
+==================================================
+
+==================================================
+Name: YumeGirl
+Release Date: Dec 24, 2026
+Price: $0.99 (-50%, was $1.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5219030
+==================================================
+
+==================================================
+Name: Little Cast
+Release Date: Dec 24, 2026
+Price: $0.99
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5715200
+==================================================
+
+==================================================
+Name: Gorilla vs 100 Humans
+Release Date: Dec 24, 2026
+Price: $1.99
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5663770
+==================================================
+
+==================================================
+Name: Bake Masters
+Release Date: Dec 24, 2026
+Price: $8.99 (-10%, was $9.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/4663870
+==================================================
+
