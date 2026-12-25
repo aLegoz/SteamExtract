@@ -136739,3 +136739,158 @@ Genres: Casual
 Link: https://store.steampowered.com/app/5765590
 ==================================================
 
+
+--- Run: 2026-12-25 02:50:15 --- (19 new game(s) found)
+
+==================================================
+Name: Alchemage Re
+Release Date: Dec 24, 2026
+Price: $7.19 (-20%, was $8.99)
+Genres: Adventure, Casual, RPG
+Link: https://store.steampowered.com/app/5608930
+==================================================
+
+==================================================
+Name: The Fun-gi Haven
+Release Date: Dec 24, 2026
+Price: $5.99
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/4621840
+==================================================
+
+==================================================
+Name: Paper Bride 8 Tree of Myriadborn
+Release Date: Dec 24, 2026
+Price: $8.99 (-10%, was $9.99)
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/5039610
+==================================================
+
+==================================================
+Name: Filter Faker
+Release Date: Dec 24, 2026
+Price: $2.44 (-30%, was $3.49)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5684340
+==================================================
+
+==================================================
+Name: Treug Dispute: Tabletop Interpretation
+Release Date: Dec 24, 2026
+Price: $3.60 (-10%, was $4.00)
+Genres: Indie, Strategy
+Link: https://store.steampowered.com/app/4644550
+==================================================
+
+==================================================
+Name: DANJIRI RAMPAGE
+Release Date: Dec 24, 2026
+Price: $4.79 (-40%, was $7.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/4741510
+==================================================
+
+==================================================
+Name: Rose Guns Days -Season 3-
+Release Date: Dec 24, 2026
+Price: $11.69 (-10%, was $12.99)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/4732750
+==================================================
+
+==================================================
+Name: The Echo of MeMe-For You Adrift in the Sea of Reveries
+Release Date: Dec 24, 2026
+Price: $2.69 (-10%, was $2.99)
+Genres: Adventure, Indie, RPG
+Link: https://store.steampowered.com/app/3564380
+==================================================
+
+==================================================
+Name: Garden Toy Guard
+Release Date: Dec 24, 2026
+Price: $1.50 (-25%, was $2.00)
+Genres: Indie, Strategy
+Link: https://store.steampowered.com/app/5664190
+==================================================
+
+==================================================
+Name: The Third Day: Resurrected
+Release Date: Dec 24, 2026
+Price: $4.99
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/5407410
+==================================================
+
+==================================================
+Name: Elfgineer
+Release Date: Dec 24, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Casual
+Link: https://store.steampowered.com/app/4090990
+==================================================
+
+==================================================
+Name: Santa's Plush Sorter
+Release Date: Dec 24, 2026
+Price: $6.39 (-20%, was $7.99)
+Genres: Casual
+Link: https://store.steampowered.com/app/5771780
+==================================================
+
+==================================================
+Name: PAC - Parallel Access Computer
+Release Date: Dec 24, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Simulation
+Link: https://store.steampowered.com/app/5649580
+==================================================
+
+==================================================
+Name: Mugen
+Release Date: Dec 24, 2026
+Price: $10.99
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5686850
+==================================================
+
+==================================================
+Name: Master Assassin: Stealth Ops
+Release Date: Dec 24, 2026
+Price: $2.39 (-40%, was $3.99)
+Genres: Action, Adventure, Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5654140
+==================================================
+
+==================================================
+Name: The Ancients
+Release Date: Dec 24, 2026
+Price: $4.24 (-15%, was $4.99)
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5765180
+==================================================
+
+==================================================
+Name: Slot Encounters
+Release Date: Dec 24, 2026
+Price: $10.99
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5688390
+==================================================
+
+==================================================
+Name: Deflection Dancer
+Release Date: Dec 24, 2026
+Price: $4.99
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5676930
+==================================================
+
+==================================================
+Name: MIRROR MANNEQUINS
+Release Date: Dec 24, 2026
+Price: $3.59 (-10%, was $3.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5534330
+==================================================
+
