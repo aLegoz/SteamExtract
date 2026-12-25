@@ -137073,3 +137073,246 @@ Genres: Casual, Indie, Simulation
 Link: https://store.steampowered.com/app/4663870
 ==================================================
 
+
+--- Run: 2026-12-25 16:56:31 --- (30 new game(s) found)
+
+==================================================
+Name: Billiards‌ soul
+Release Date: Dec 25, 2026
+Price: Free to Play
+Genres: Casual, Indie, Simulation, Sports, Free To Play
+Link: https://store.steampowered.com/app/5258530
+==================================================
+
+==================================================
+Name: Destroy The Datacenter
+Release Date: Coming soon
+Price: $2.99 (-40%, was $4.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5665460
+==================================================
+
+==================================================
+Name: Quarter Mile
+Release Date: Dec 25, 2026
+Price: $9.99
+Genres: Indie, Racing, Simulation, Sports
+Link: https://store.steampowered.com/app/5068300
+==================================================
+
+==================================================
+Name: NekoPonPon
+Release Date: Dec 25, 2026
+Price: $7.99
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5593770
+==================================================
+
+==================================================
+Name: Minigame Madness
+Release Date: Dec 25, 2026
+Price: $5.99 (-40%, was $9.99)
+Genres: Action, Casual, Indie, Massively Multiplayer, Simulation, Sports, Strategy
+Link: https://store.steampowered.com/app/1408080
+==================================================
+
+==================================================
+Name: Slacking Off: Idle Cultivation
+Release Date: Dec 25, 2026
+Price: $1.80 (-10%, was $2.00)
+Genres: Casual, RPG, Simulation
+Link: https://store.steampowered.com/app/5651240
+==================================================
+
+==================================================
+Name: A Healer's Almanac
+Release Date: Dec 25, 2026
+Price: $12.74 (-15%, was $14.99)
+Genres: Casual, Indie, RPG, Simulation
+Link: https://store.steampowered.com/app/4832890
+==================================================
+
+==================================================
+Name: Stovik
+Release Date: Dec 25, 2026
+Price: $4.07
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/5208400
+==================================================
+
+==================================================
+Name: After-Hours Dungeon
+Release Date: Dec 25, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Action, Casual, Indie, RPG
+Link: https://store.steampowered.com/app/5685630
+==================================================
+
+==================================================
+Name: DiceTop: Virtual Tabletop Dice Roller
+Release Date: Dec 25, 2026
+Price: Free to Play
+Genres: Casual, Indie, RPG, Simulation, Free To Play
+Link: https://store.steampowered.com/app/5774740
+==================================================
+
+==================================================
+Name: World without Time
+Release Date: Dec 25, 2026
+Price: $16.59 (-17%, was $19.99)
+Genres: Action, Adventure, RPG, Simulation
+Link: https://store.steampowered.com/app/4219000
+==================================================
+
+==================================================
+Name: ASHBOUND: The Ember Oath
+Release Date: Dec 25, 2026
+Price: $2.00 (-33%, was $2.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5669820
+==================================================
+
+==================================================
+Name: Chop to the Top
+Release Date: Dec 25, 2026
+Price: $4.99
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5531680
+==================================================
+
+==================================================
+Name: Crown & Claw
+Release Date: Dec 25, 2026
+Price: $21.24 (-15%, was $24.99)
+Genres: Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/5525960
+==================================================
+
+==================================================
+Name: The Last Blizzard
+Release Date: Dec 25, 2026
+Price: $1.69 (-15%, was $1.99)
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/5778650
+==================================================
+
+==================================================
+Name: Brickrium
+Release Date: Dec 25, 2026
+Price: $4.00 (-20%, was $5.00)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/3476280
+==================================================
+
+==================================================
+Name: Power Water Rangers
+Release Date: Dec 25, 2026
+Price: Free to Play
+Genres: Action, Casual, Indie, Simulation, Free To Play
+Link: https://store.steampowered.com/app/2955110
+==================================================
+
+==================================================
+Name: L7 PROJECT
+Release Date: Dec 25, 2026
+Price: $7.00
+Genres: Action, Casual
+Link: https://store.steampowered.com/app/3584880
+==================================================
+
+==================================================
+Name: Wheels Optional
+Release Date: Dec 25, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Casual, Indie, Racing
+Link: https://store.steampowered.com/app/5577700
+==================================================
+
+==================================================
+Name: Симулятор Бухания Online
+Release Date: Dec 25, 2026
+Price: $0.60 (-39%, was $0.99)
+Genres: Simulation
+Link: https://store.steampowered.com/app/1361330
+==================================================
+
+==================================================
+Name: Museum Curator
+Release Date: Dec 25, 2026
+Price: $5.39 (-10%, was $5.99)
+Genres: Casual, Simulation, Strategy
+Link: https://store.steampowered.com/app/5790540
+==================================================
+
+==================================================
+Name: Makarov Engineering Suite
+Release Date: Dec 25, 2026
+Price: $12.74 (-15%, was $14.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5770870
+==================================================
+
+==================================================
+Name: Dig Me Out
+Release Date: Dec 25, 2026
+Price: $4.49 (-25%, was $5.99)
+Genres: Casual, Simulation
+Link: https://store.steampowered.com/app/5788790
+==================================================
+
+==================================================
+Name: Larp It
+Release Date: Dec 25, 2026
+Price: $4.89 (-30%, was $6.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5779910
+==================================================
+
+==================================================
+Name: Biathlon Manager 2027
+Release Date: Dec 25, 2026
+Price: $11.99 (-20%, was $14.99)
+Genres: Simulation, Sports, Strategy
+Link: https://store.steampowered.com/app/5590960
+==================================================
+
+==================================================
+Name: The Real Guest
+Release Date: Dec 25, 2026
+Price: $7.19 (-10%, was $7.99)
+Genres: Indie, RPG, Simulation, Strategy
+Link: https://store.steampowered.com/app/4669140
+==================================================
+
+==================================================
+Name: Sweet Pieces
+Release Date: Dec 25, 2026
+Price: $0.99
+Genres: Casual
+Link: https://store.steampowered.com/app/5811840
+==================================================
+
+==================================================
+Name: Enter the Villain
+Release Date: Dec 25, 2026
+Price: $8.49 (-15%, was $9.99)
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/4943900
+==================================================
+
+==================================================
+Name: 3D Wallpaper Desktop - 3D桌面壁纸 - Huiyu AI
+Release Date: Dec 25, 2026
+Price: $4.19 (-30%, was $5.99)
+Genres: Indie, Animation & Modeling, Photo Editing, Utilities
+Link: https://store.steampowered.com/app/5762770
+==================================================
+
+==================================================
+Name: LIEDOKU
+Release Date: Dec 25, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Adventure, Indie, Simulation
+Link: https://store.steampowered.com/app/5737360
+==================================================
+
