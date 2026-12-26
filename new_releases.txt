@@ -137399,3 +137399,158 @@ Genres: Casual, Indie, Simulation, Strategy
 Link: https://store.steampowered.com/app/5655910
 ==================================================
 
+
+--- Run: 2026-12-26 01:54:00 --- (19 new game(s) found)
+
+==================================================
+Name: Montamon
+Release Date: Dec 25, 2026
+Price: $0.59 (-40%, was $0.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5633730
+==================================================
+
+==================================================
+Name: Mokkoji
+Release Date: Dec 25, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5188910
+==================================================
+
+==================================================
+Name: Once Apond a Time
+Release Date: Dec 25, 2026
+Price: $3.39 (-15%, was $3.99)
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/4810470
+==================================================
+
+==================================================
+Name: Hentai Age Forest
+Release Date: Dec 25, 2026
+Price: $0.79 (-20%, was $0.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5673730
+==================================================
+
+==================================================
+Name: Lunar Legend
+Release Date: Dec 25, 2026
+Price: $4.99
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/5525850
+==================================================
+
+==================================================
+Name: ENTER NETAI
+Release Date: Dec 25, 2026
+Price: $0.99
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/4356870
+==================================================
+
+==================================================
+Name: Micro Bench
+Release Date: Dec 25, 2026
+Price: $12.74 (-15%, was $14.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5789620
+==================================================
+
+==================================================
+Name: Sea Adventure
+Release Date: Dec 25, 2026
+Price: $14.99
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/5429600
+==================================================
+
+==================================================
+Name: Chaos Cinema
+Release Date: Dec 25, 2026
+Price: $10.79 (-10%, was $11.99)
+Genres: Simulation
+Link: https://store.steampowered.com/app/4939110
+==================================================
+
+==================================================
+Name: The Falling Skies
+Release Date: Dec 25, 2026
+Price: $4.99
+Genres: Adventure
+Link: https://store.steampowered.com/app/4427770
+==================================================
+
+==================================================
+Name: Operation Night Shift 2
+Release Date: Dec 25, 2026
+Price: $2.99
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5129020
+==================================================
+
+==================================================
+Name: Saint Hallow
+Release Date: Dec 25, 2026
+Price: $3.99
+Genres: Action, Adventure, Indie, Strategy
+Link: https://store.steampowered.com/app/5601650
+==================================================
+
+==================================================
+Name: Train Keeper
+Release Date: Dec 25, 2026
+Price: $5.39 (-10%, was $5.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5625470
+==================================================
+
+==================================================
+Name: Cave Crawler: Volume 2
+Release Date: Dec 25, 2026
+Price: $4.99
+Genres: Adventure
+Link: https://store.steampowered.com/app/3754310
+==================================================
+
+==================================================
+Name: The Last Vending Machine
+Release Date: Dec 25, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Casual, Simulation, Strategy
+Link: https://store.steampowered.com/app/5360810
+==================================================
+
+==================================================
+Name: Cold Start
+Release Date: Dec 25, 2026
+Price: $9.00 (-10%, was $10.00)
+Genres: Adventure
+Link: https://store.steampowered.com/app/5320030
+==================================================
+
+==================================================
+Name: Achievement Atelier
+Release Date: Dec 25, 2026
+Price: $0.89 (-10%, was $0.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/4415430
+==================================================
+
+==================================================
+Name: Totally Qualified
+Release Date: Dec 25, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5631290
+==================================================
+
+==================================================
+Name: Desktop Building Manager
+Release Date: Dec 25, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5552600
+==================================================
+
