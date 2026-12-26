@@ -137554,3 +137554,118 @@ Genres: Casual, Indie, Simulation
 Link: https://store.steampowered.com/app/5552600
 ==================================================
 
+
+--- Run: 2026-12-26 07:55:01 --- (14 new game(s) found)
+
+==================================================
+Name: Cozy Trails
+Release Date: Dec 25, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/3686020
+==================================================
+
+==================================================
+Name: MOI
+Release Date: Dec 25, 2026
+Price: $2.39 (-20%, was $2.99)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/5428300
+==================================================
+
+==================================================
+Name: Splitbeat
+Release Date: Dec 25, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5043970
+==================================================
+
+==================================================
+Name: Cursor Premier
+Release Date: Dec 25, 2026
+Price: $8.99
+Genres: Design & Illustration, Utilities
+Link: https://store.steampowered.com/app/5783210
+==================================================
+
+==================================================
+Name: Pencilman Legend
+Release Date: Dec 25, 2026
+Price: $0.99
+Genres: Strategy
+Link: https://store.steampowered.com/app/5786040
+==================================================
+
+==================================================
+Name: Akami Karubi's Hectic Burger Shop
+Release Date: Dec 25, 2026
+Price: $6.99
+Genres: Action, Casual, Simulation
+Link: https://store.steampowered.com/app/5234260
+==================================================
+
+==================================================
+Name: BUBBA PEG SURVIVORS
+Release Date: Dec 25, 2026
+Price: $2.39 (-20%, was $2.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5519820
+==================================================
+
+==================================================
+Name: Kanade Escape
+Release Date: Dec 25, 2026
+Price: $12.99
+Genres: RPG
+Link: https://store.steampowered.com/app/4908860
+==================================================
+
+==================================================
+Name: Idle Dojo
+Release Date: Dec 25, 2026
+Price: $6.79 (-15%, was $7.99)
+Genres: Indie, RPG
+Link: https://store.steampowered.com/app/5443930
+==================================================
+
+==================================================
+Name: The Pyroxene Ages
+Release Date: Dec 25, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Adventure, Indie, RPG
+Link: https://store.steampowered.com/app/4598920
+==================================================
+
+==================================================
+Name: Square Off
+Release Date: Dec 25, 2026
+Price: $5.59 (-30%, was $7.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/3625250
+==================================================
+
+==================================================
+Name: Salty Pop!
+Release Date: Dec 25, 2026
+Price: $1.00
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5772990
+==================================================
+
+==================================================
+Name: Hentai Clicker: Holly is streaming
+Release Date: Dec 25, 2026
+Price: $2.39 (-20%, was $2.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5625270
+==================================================
+
+==================================================
+Name: Super Monster Tag
+Release Date: Dec 25, 2026
+Price: $8.09 (-10%, was $8.99)
+Genres: Action, Casual
+Link: https://store.steampowered.com/app/5178860
+==================================================
+
