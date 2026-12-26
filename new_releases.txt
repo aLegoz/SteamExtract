@@ -137669,3 +137669,126 @@ Genres: Action, Casual
 Link: https://store.steampowered.com/app/5178860
 ==================================================
 
+
+--- Run: 2026-12-26 14:31:04 --- (15 new game(s) found)
+
+==================================================
+Name: Diecast Collector: Tidy Up
+Release Date: Dec 26, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Casual, Simulation
+Link: https://store.steampowered.com/app/5772680
+==================================================
+
+==================================================
+Name: A Game About Clicking A Rock
+Release Date: Dec 26, 2026
+Price: $4.99
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/4740410
+==================================================
+
+==================================================
+Name: 骑士派对
+Release Date: Dec 26, 2026
+Price: Free to Play
+Genres: Action, Adventure, Casual, Indie, RPG, Simulation, Strategy
+Link: https://store.steampowered.com/app/2520770
+==================================================
+
+==================================================
+Name: Phemx
+Release Date: Dec 26, 2026
+Price: Free to Play
+Genres: Casual, Indie, Free To Play
+Link: https://store.steampowered.com/app/4775510
+==================================================
+
+==================================================
+Name: Jiggliest Jelly
+Release Date: Dec 26, 2026
+Price: $2.79 (-30%, was $3.99)
+Genres: Casual
+Link: https://store.steampowered.com/app/5690530
+==================================================
+
+==================================================
+Name: The Rite of Quellath
+Release Date: Dec 26, 2026
+Price: $8.79 (-20%, was $10.99)
+Genres: Indie, Strategy
+Link: https://store.steampowered.com/app/5789790
+==================================================
+
+==================================================
+Name: Shovel That Snow: Nordic Cleaner
+Release Date: Dec 26, 2026
+Price: $4.79 (-40%, was $7.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5342180
+==================================================
+
+==================================================
+Name: ARUFA - The Blade of Fate
+Release Date: Dec 26, 2026
+Price: Free to Play
+Genres: Action, Free To Play
+Link: https://store.steampowered.com/app/5278520
+==================================================
+
+==================================================
+Name: TACTICTOE
+Release Date: Dec 26, 2026
+Price: Free to Play
+Genres: Casual, Indie, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5554130
+==================================================
+
+==================================================
+Name: Bloom Match
+Release Date: Dec 26, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Casual
+Link: https://store.steampowered.com/app/5673770
+==================================================
+
+==================================================
+Name: MOTHERSHIP Defence
+Release Date: Dec 26, 2026
+Price: $5.39 (-10%, was $5.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5737190
+==================================================
+
+==================================================
+Name: Pocket Lives
+Release Date: Dec 26, 2026
+Price: $10.39 (-20%, was $12.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5772870
+==================================================
+
+==================================================
+Name: Trust Me, I'm a Builder
+Release Date: Dec 26, 2026
+Price: $4.89 (-30%, was $6.99)
+Genres: Indie, Simulation
+Link: https://store.steampowered.com/app/5793640
+==================================================
+
+==================================================
+Name: Combo Smith
+Release Date: Dec 25, 2026
+Price: $5.59 (-30%, was $7.99)
+Genres: Action, Indie, Strategy
+Link: https://store.steampowered.com/app/4074240
+==================================================
+
+==================================================
+Name: Space Beans: Crystal Calamity
+Release Date: Dec 25, 2026
+Price: $1.99
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5672160
+==================================================
+
