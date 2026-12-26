@@ -137792,3 +137792,102 @@ Genres: Action, Casual, Indie
 Link: https://store.steampowered.com/app/5672160
 ==================================================
 
+
+--- Run: 2026-12-26 19:11:08 --- (12 new game(s) found)
+
+==================================================
+Name: Nebula
+Release Date: Dec 26, 2026
+Price: $15.20 (-20%, was $19.00)
+Genres: Action, Indie, Massively Multiplayer, Strategy
+Link: https://store.steampowered.com/app/5425390
+==================================================
+
+==================================================
+Name: World of Islands
+Release Date: Dec 26, 2026
+Price: $10.99
+Genres: Action, Adventure, Casual, Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/810340
+==================================================
+
+==================================================
+Name: A.M.B.E.R. PROTOCOL
+Release Date: Dec 26, 2026
+Price: $3.39 (-15%, was $3.99)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/5343140
+==================================================
+
+==================================================
+Name: Hidden Front
+Release Date: Dec 26, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Indie, Massively Multiplayer, Strategy
+Link: https://store.steampowered.com/app/5309380
+==================================================
+
+==================================================
+Name: FOED - Fantasy Of Everlasting Dream
+Release Date: Dec 26, 2026
+Price: $9.99
+Genres: Adventure, Indie, RPG
+Link: https://store.steampowered.com/app/4337870
+==================================================
+
+==================================================
+Name: Look Again
+Release Date: Dec 26, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Indie
+Link: https://store.steampowered.com/app/5066730
+==================================================
+
+==================================================
+Name: Life of Dotheg
+Release Date: Dec 26, 2026
+Price: $5.99 (-40%, was $9.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5697060
+==================================================
+
+==================================================
+Name: Don't Lowball My Art
+Release Date: Dec 26, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5792360
+==================================================
+
+==================================================
+Name: PhD Simulator
+Release Date: Dec 26, 2026
+Price: $2.45 (-18%, was $2.99)
+Genres: Casual, Indie, RPG, Simulation, Strategy
+Link: https://store.steampowered.com/app/5070490
+==================================================
+
+==================================================
+Name: Nonogram Kingdom
+Release Date: Dec 26, 2026
+Price: $2.24 (-25%, was $2.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5589210
+==================================================
+
+==================================================
+Name: Pinch N Roll
+Release Date: Dec 26, 2026
+Price: $6.99
+Genres: Action, Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/2769870
+==================================================
+
+==================================================
+Name: ALDERIC
+Release Date: Dec 25, 2026
+Price: $3.59 (-40%, was $5.99)
+Genres: Action, Indie, RPG
+Link: https://store.steampowered.com/app/5582350
+==================================================
+
