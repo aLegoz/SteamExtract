@@ -138057,3 +138057,54 @@ Genres: Adventure, Simulation
 Link: https://store.steampowered.com/app/5606800
 ==================================================
 
+
+--- Run: 2026-12-27 10:46:45 --- (6 new game(s) found)
+
+==================================================
+Name: SUMMIT
+Release Date: Dec 27, 2026
+Price: Free to Play
+Genres: Action, Adventure, Casual, Indie, Massively Multiplayer, Simulation, Free To Play
+Link: https://store.steampowered.com/app/5023050
+==================================================
+
+==================================================
+Name: Unknit This Island!
+Release Date: Dec 27, 2026
+Price: $2.69 (-10%, was $2.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5795260
+==================================================
+
+==================================================
+Name: Glitch: Living Patch
+Release Date: Dec 27, 2026
+Price: $5.99 (-25%, was $7.99)
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/5647400
+==================================================
+
+==================================================
+Name: The Hardest Game Ever
+Release Date: Dec 26, 2026
+Price: $3.59 (-10%, was $3.99)
+Genres: Indie
+Link: https://store.steampowered.com/app/5445570
+==================================================
+
+==================================================
+Name: Conveni
+Release Date: Dec 26, 2026
+Price: $5.99
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5614050
+==================================================
+
+==================================================
+Name: Esports Dynasty Manager
+Release Date: Dec 26, 2026
+Price: $12.74 (-15%, was $14.99)
+Genres: Casual, Indie, Simulation, Sports, Strategy
+Link: https://store.steampowered.com/app/5109620
+==================================================
+
