@@ -138030,3 +138030,30 @@ Genres: Casual, Indie, Simulation
 Link: https://store.steampowered.com/app/5823570
 ==================================================
 
+
+--- Run: 2026-12-27 03:05:32 --- (3 new game(s) found)
+
+==================================================
+Name: SphereFront
+Release Date: Dec 26, 2026
+Price: $3.59 (-40%, was $5.99)
+Genres: Indie, Strategy
+Link: https://store.steampowered.com/app/3127090
+==================================================
+
+==================================================
+Name: Slender Baddie
+Release Date: Dec 26, 2026
+Price: $5.99
+Genres: Adventure
+Link: https://store.steampowered.com/app/5607980
+==================================================
+
+==================================================
+Name: Improper Ideology, Proper Affair
+Release Date: Dec 26, 2026
+Price: $2.39 (-40%, was $3.99)
+Genres: Adventure, Simulation
+Link: https://store.steampowered.com/app/5606800
+==================================================
+
