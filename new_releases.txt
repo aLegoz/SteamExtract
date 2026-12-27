@@ -138263,3 +138263,86 @@ Genres: Casual, Indie
 Link: https://store.steampowered.com/app/5811120
 ==================================================
 
+
+--- Run: 2026-12-27 21:38:30 --- (10 new game(s) found)
+
+==================================================
+Name: Grinnel
+Release Date: Dec 27, 2026
+Price: $4.99
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/4309990
+==================================================
+
+==================================================
+Name: Bankside
+Release Date: Dec 27, 2026
+Price: $6.39 (-20%, was $7.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5539370
+==================================================
+
+==================================================
+Name: Arcade Collection: Snake, Brick Breaker, Falling Blocks, Tank Maze, Pinball, Maze Lights
+Release Date: Dec 27, 2026
+Price: $4.19 (-40%, was $6.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5770260
+==================================================
+
+==================================================
+Name: Trolley Problem Is Not Problem
+Release Date: Dec 27, 2026
+Price: $6.39 (-20%, was $7.99)
+Genres: Action, Indie, Strategy
+Link: https://store.steampowered.com/app/5321580
+==================================================
+
+==================================================
+Name: Royal Pawn Chess
+Release Date: Dec 27, 2026
+Price: $3.74 (-25%, was $4.99)
+Genres: Casual, Simulation, Strategy
+Link: https://store.steampowered.com/app/5611750
+==================================================
+
+==================================================
+Name: The Varitav
+Release Date: Dec 27, 2026
+Price: $4.24 (-15%, was $4.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5049610
+==================================================
+
+==================================================
+Name: Goodnight Hotline
+Release Date: Dec 27, 2026
+Price: $2.33 (-22%, was $2.99)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/5354980
+==================================================
+
+==================================================
+Name: Hanabing! ~Firework Weaver~
+Release Date: Dec 27, 2026
+Price: $6.39 (-20%, was $7.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5783910
+==================================================
+
+==================================================
+Name: Texas Hold'em Coach
+Release Date: Dec 27, 2026
+Price: $3.59 (-10%, was $3.99)
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5654950
+==================================================
+
+==================================================
+Name: 展界奇旅 - Unfold The Cubic Realms
+Release Date: Dec 27, 2026
+Price: $3.89 (-24%, was $5.12)
+Genres: Indie, Strategy
+Link: https://store.steampowered.com/app/5797990
+==================================================
+
