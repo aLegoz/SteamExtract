@@ -138108,3 +138108,158 @@ Genres: Casual, Indie, Simulation, Sports, Strategy
 Link: https://store.steampowered.com/app/5109620
 ==================================================
 
+
+--- Run: 2026-12-27 17:10:08 --- (19 new game(s) found)
+
+==================================================
+Name: Theseus' Cycle
+Release Date: Dec 27, 2026
+Price: $3.99
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/4825220
+==================================================
+
+==================================================
+Name: FUNROOMS
+Release Date: Dec 27, 2026
+Price: $1.49 (-25%, was $1.99)
+Genres: Action, Indie, Simulation
+Link: https://store.steampowered.com/app/3673110
+==================================================
+
+==================================================
+Name: Frutiger Sportsplex
+Release Date: Dec 27, 2026
+Price: $7.19 (-10%, was $7.99)
+Genres: Casual, Indie, Sports
+Link: https://store.steampowered.com/app/5793160
+==================================================
+
+==================================================
+Name: Pawns into the Dark
+Release Date: Dec 27, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/4812600
+==================================================
+
+==================================================
+Name: Dead Friendly
+Release Date: Dec 27, 2026
+Price: $3.19 (-20%, was $3.99)
+Genres: Casual
+Link: https://store.steampowered.com/app/5732400
+==================================================
+
+==================================================
+Name: Animal Folk
+Release Date: Dec 27, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5699470
+==================================================
+
+==================================================
+Name: High Tide
+Release Date: Dec 27, 2026
+Price: $9.99
+Genres: Action, Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/3662260
+==================================================
+
+==================================================
+Name: Exclusive Training of Female Officer
+Release Date: Dec 27, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: RPG
+Link: https://store.steampowered.com/app/4914290
+==================================================
+
+==================================================
+Name: Cake Watch
+Release Date: Dec 27, 2026
+Price: Free to Play
+Genres: Indie, Free To Play
+Link: https://store.steampowered.com/app/5337400
+==================================================
+
+==================================================
+Name: Your Fox Wife
+Release Date: Dec 27, 2026
+Price: $0.89 (-10%, was $0.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/3791760
+==================================================
+
+==================================================
+Name: Burrito Aftermath
+Release Date: Dec 27, 2026
+Price: Free to Play
+Genres: Action, Casual, Indie, Free To Play
+Link: https://store.steampowered.com/app/5222520
+==================================================
+
+==================================================
+Name: My Highly Educated Sub: Female Dean
+Release Date: Dec 27, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: RPG
+Link: https://store.steampowered.com/app/4924050
+==================================================
+
+==================================================
+Name: Gravebound
+Release Date: Dec 27, 2026
+Price: $4.49 (-70%, was $14.99)
+Genres: Action
+Link: https://store.steampowered.com/app/3613050
+==================================================
+
+==================================================
+Name: Snowfight
+Release Date: Dec 27, 2026
+Price: $2.69 (-10%, was $2.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5660850
+==================================================
+
+==================================================
+Name: Pinsolvent
+Release Date: Dec 27, 2026
+Price: $5.86
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5615890
+==================================================
+
+==================================================
+Name: Flowerbank: Roots to Riches
+Release Date: Dec 27, 2026
+Price: $7.49 (-25%, was $9.99)
+Genres: Casual, Simulation
+Link: https://store.steampowered.com/app/5794980
+==================================================
+
+==================================================
+Name: CATSKTOP
+Release Date: Dec 27, 2026
+Price: $1.19 (-40%, was $1.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5797490
+==================================================
+
+==================================================
+Name: The Escape
+Release Date: Dec 27, 2026
+Price: $2.99
+Genres: Adventure
+Link: https://store.steampowered.com/app/5744520
+==================================================
+
+==================================================
+Name: NEONOVA Puzzle: Yellow
+Release Date: Dec 27, 2026
+Price: $1.79 (-40%, was $2.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5811120
+==================================================
+
