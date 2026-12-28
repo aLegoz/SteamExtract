@@ -138346,3 +138346,46 @@ Genres: Indie, Strategy
 Link: https://store.steampowered.com/app/5797990
 ==================================================
 
+
+--- Run: 2026-12-28 01:46:09 --- (5 new game(s) found)
+
+==================================================
+Name: Grind With Your Friends
+Release Date: Dec 27, 2026
+Price: $13.59 (-15%, was $15.99)
+Genres: Action, Adventure, Casual, Indie, RPG
+Link: https://store.steampowered.com/app/5460950
+==================================================
+
+==================================================
+Name: Clone Duel
+Release Date: Dec 27, 2026
+Price: Free to Play
+Genres: Casual, Indie, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5793120
+==================================================
+
+==================================================
+Name: Taxi: On Duty – A Taxi Simulator
+Release Date: Dec 27, 2026
+Price: $5.76 (-20%, was $7.21)
+Genres: Simulation
+Link: https://store.steampowered.com/app/5556410
+==================================================
+
+==================================================
+Name: Refrega
+Release Date: Dec 27, 2026
+Price: $7.99
+Genres: Action, Strategy
+Link: https://store.steampowered.com/app/2836310
+==================================================
+
+==================================================
+Name: Quiet Stacks
+Release Date: Dec 27, 2026
+Price: $5.99
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5568970
+==================================================
+
