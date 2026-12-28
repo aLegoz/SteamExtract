@@ -138389,3 +138389,166 @@ Genres: Casual, Indie
 Link: https://store.steampowered.com/app/5568970
 ==================================================
 
+
+--- Run: 2026-12-28 08:57:21 --- (20 new game(s) found)
+
+==================================================
+Name: Horde Rider
+Release Date: Dec 28, 2026
+Price: $4.19 (-30%, was $5.99)
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/5794200
+==================================================
+
+==================================================
+Name: Astra Tactics
+Release Date: Dec 28, 2026
+Price: $8.09 (-10%, was $8.99)
+Genres: Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/5800290
+==================================================
+
+==================================================
+Name: Orbit Crisis
+Release Date: Dec 27, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/4703140
+==================================================
+
+==================================================
+Name: Dig Through a Mountain
+Release Date: Dec 27, 2026
+Price: $6.39 (-20%, was $7.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5672210
+==================================================
+
+==================================================
+Name: Coalescence
+Release Date: Dec 27, 2026
+Price: Free to Play
+Genres: Indie, Free To Play
+Link: https://store.steampowered.com/app/5532160
+==================================================
+
+==================================================
+Name: Brink of Broken
+Release Date: Dec 27, 2026
+Price: $4.96 (-29%, was $6.99)
+Genres: Indie, RPG
+Link: https://store.steampowered.com/app/3661680
+==================================================
+
+==================================================
+Name: LiangYu
+Release Date: Dec 27, 2026
+Price: Free to Play
+Genres: Indie, Free To Play
+Link: https://store.steampowered.com/app/5793540
+==================================================
+
+==================================================
+Name: Dice Go Boom
+Release Date: Dec 27, 2026
+Price: $5.59 (-20%, was $6.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5677710
+==================================================
+
+==================================================
+Name: Dawn of the Abyss
+Release Date: Dec 27, 2026
+Price: $13.49 (-10%, was $14.99)
+Genres: Action, Adventure, Indie, RPG
+Link: https://store.steampowered.com/app/3222720
+==================================================
+
+==================================================
+Name: Fashion Mall Story
+Release Date: Dec 27, 2026
+Price: $11.69 (-10%, was $12.99)
+Genres: Casual, Simulation
+Link: https://store.steampowered.com/app/5282060
+==================================================
+
+==================================================
+Name: 国序总署：调查部
+Release Date: Dec 27, 2026
+Price: Free to Play
+Genres: RPG, Free To Play
+Link: https://store.steampowered.com/app/5659210
+==================================================
+
+==================================================
+Name: Burn Rate
+Release Date: Dec 27, 2026
+Price: $0.99
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5774210
+==================================================
+
+==================================================
+Name: It's Just a Rescue, Bro! — Idle Hell RPG
+Release Date: Dec 27, 2026
+Price: $6.99
+Genres: Casual, Indie, RPG
+Link: https://store.steampowered.com/app/5053590
+==================================================
+
+==================================================
+Name: 雀力トレーナー
+Release Date: Dec 27, 2026
+Price: $7.19 (-10%, was $7.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5684770
+==================================================
+
+==================================================
+Name: Fearground: Monster Carnival Tycoon
+Release Date: Dec 27, 2026
+Price: $6.99 (-30%, was $9.99)
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5764780
+==================================================
+
+==================================================
+Name: Cloud Town: AI Data Center Tycoon
+Release Date: Dec 27, 2026
+Price: $6.99 (-30%, was $9.99)
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5704650
+==================================================
+
+==================================================
+Name: Shhh! Babanne's Junkyard
+Release Date: Dec 27, 2026
+Price: $4.24 (-15%, was $4.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5781860
+==================================================
+
+==================================================
+Name: 이과의 문과침공
+Release Date: Dec 27, 2026
+Price: $1.70 (-15%, was $2.00)
+Genres: Action, Indie, Strategy
+Link: https://store.steampowered.com/app/5673570
+==================================================
+
+==================================================
+Name: Chemistry Lab
+Release Date: Dec 27, 2026
+Price: $4.19 (-30%, was $5.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5143690
+==================================================
+
+==================================================
+Name: Planetarium
+Release Date: Dec 27, 2026
+Price: $4.99
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5790190
+==================================================
+
