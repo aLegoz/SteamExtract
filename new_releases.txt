@@ -138552,3 +138552,246 @@ Genres: Casual, Indie
 Link: https://store.steampowered.com/app/5790190
 ==================================================
 
+
+--- Run: 2026-12-28 19:38:19 --- (30 new game(s) found)
+
+==================================================
+Name: Sift Happens: Idle Beach Treasure
+Release Date: Dec 28, 2026
+Price: $2.61 (-25%, was $3.49)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5521920
+==================================================
+
+==================================================
+Name: Trade Up
+Release Date: Dec 28, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/3650270
+==================================================
+
+==================================================
+Name: Romance of Fangs: Part 1
+Release Date: Dec 28, 2026
+Price: $10.79 (-10%, was $11.99)
+Genres: Adventure, Indie, RPG
+Link: https://store.steampowered.com/app/4568480
+==================================================
+
+==================================================
+Name: Fab Spool
+Release Date: Dec 28, 2026
+Price: $7.64 (-15%, was $8.99)
+Genres: Simulation
+Link: https://store.steampowered.com/app/5798500
+==================================================
+
+==================================================
+Name: Desktop Cat Clicker
+Release Date: Dec 28, 2026
+Price: $2.52 (-15%, was $2.97)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/4896780
+==================================================
+
+==================================================
+Name: Gravity Overdrive
+Release Date: Dec 28, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Racing
+Link: https://store.steampowered.com/app/5771220
+==================================================
+
+==================================================
+Name: Cobblekin
+Release Date: Dec 28, 2026
+Price: $4.79 (-40%, was $7.99)
+Genres: Simulation, Strategy
+Link: https://store.steampowered.com/app/5415010
+==================================================
+
+==================================================
+Name: KFCO - Korean Flower Card Oracle
+Release Date: Dec 28, 2026
+Price: $3.99
+Genres: Education, Utilities
+Link: https://store.steampowered.com/app/5649650
+==================================================
+
+==================================================
+Name: The One Who Stands Behind
+Release Date: Dec 28, 2026
+Price: $4.24 (-15%, was $4.99)
+Genres: Indie, Strategy
+Link: https://store.steampowered.com/app/2489340
+==================================================
+
+==================================================
+Name: Web Buddy
+Release Date: Dec 28, 2026
+Price: $2.39 (-20%, was $2.99)
+Genres: Casual, Simulation
+Link: https://store.steampowered.com/app/5662250
+==================================================
+
+==================================================
+Name: Liquidators
+Release Date: Dec 28, 2026
+Price: $2.24 (-25%, was $2.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5591750
+==================================================
+
+==================================================
+Name: Ultradimensional
+Release Date: Dec 28, 2026
+Price: $6.99 (-30%, was $9.99)
+Genres: Action, Adventure, Indie, Strategy
+Link: https://store.steampowered.com/app/4913850
+==================================================
+
+==================================================
+Name: WarOS
+Release Date: Dec 28, 2026
+Price: $17.99
+Genres: Strategy
+Link: https://store.steampowered.com/app/3259910
+==================================================
+
+==================================================
+Name: PuzzleClicks
+Release Date: Dec 28, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5852820
+==================================================
+
+==================================================
+Name: The Incredible Gizmo
+Release Date: Dec 28, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5793040
+==================================================
+
+==================================================
+Name: Flood Control Protocol
+Release Date: Dec 28, 2026
+Price: $8.49 (-15%, was $9.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5629820
+==================================================
+
+==================================================
+Name: Space Opera
+Release Date: Dec 28, 2026
+Price: Free to Play
+Genres: Indie, Strategy, Free To Play
+Link: https://store.steampowered.com/app/3471780
+==================================================
+
+==================================================
+Name: AGENCY
+Release Date: Dec 28, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/4158270
+==================================================
+
+==================================================
+Name: MELT.exe
+Release Date: Dec 28, 2026
+Price: $7.19 (-10%, was $7.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5792110
+==================================================
+
+==================================================
+Name: EMOLDAU-Fairy-
+Release Date: Dec 28, 2026
+Price: Free to Play
+Genres: Casual, Indie, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5082480
+==================================================
+
+==================================================
+Name: Supermarket Clean Up 2027
+Release Date: Dec 28, 2026
+Price: $3.39 (-15%, was $3.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5698220
+==================================================
+
+==================================================
+Name: Better than Extinction: Prologue
+Release Date: Dec 28, 2026
+Price: Free to Play
+Genres: Free To Play
+Link: https://store.steampowered.com/app/5467250
+==================================================
+
+==================================================
+Name: Unlawful Assembly
+Release Date: Dec 28, 2026
+Price: $8.49 (-15%, was $9.99)
+Genres: Action, Indie, Strategy
+Link: https://store.steampowered.com/app/5787680
+==================================================
+
+==================================================
+Name: Lamplighters
+Release Date: Dec 28, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5769770
+==================================================
+
+==================================================
+Name: I Got Appointed Sex Relief Officer at a Max-Libido Women's College: My Harem Sex Life
+Release Date: Dec 28, 2026
+Price: $9.99
+Genres: Adventure, Casual, Indie, RPG, Simulation
+Link: https://store.steampowered.com/app/5554490
+==================================================
+
+==================================================
+Name: A Little Lost
+Release Date: Dec 28, 2026
+Price: Free to Play
+Genres: Adventure, Indie, Free To Play
+Link: https://store.steampowered.com/app/5020330
+==================================================
+
+==================================================
+Name: 選べ！メロス！～選択肢をミスるとセリヌンティウスが処刑～
+Release Date: Dec 28, 2026
+Price: Free to Play
+Genres: Free To Play
+Link: https://store.steampowered.com/app/4483240
+==================================================
+
+==================================================
+Name: Tower Trainer
+Release Date: Dec 28, 2026
+Price: $22.49 (-10%, was $24.99)
+Genres: Simulation, Strategy
+Link: https://store.steampowered.com/app/5671860
+==================================================
+
+==================================================
+Name: Paw Pop Breakout
+Release Date: Dec 28, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Action, Indie, Strategy
+Link: https://store.steampowered.com/app/4085280
+==================================================
+
+==================================================
+Name: Trinity Frame
+Release Date: Dec 28, 2026
+Price: $11.99 (-20%, was $14.99)
+Genres: Action
+Link: https://store.steampowered.com/app/5717390
+==================================================
+
