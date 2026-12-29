@@ -139169,3 +139169,246 @@ Genres: Casual, Indie, Strategy
 Link: https://store.steampowered.com/app/5638800
 ==================================================
 
+
+--- Run: 2026-12-29 18:23:33 --- (30 new game(s) found)
+
+==================================================
+Name: Capy of Gods
+Release Date: Dec 29, 2026
+Price: $3.19 (-60%, was $7.99)
+Genres: Action, Adventure, Casual, Indie, RPG
+Link: https://store.steampowered.com/app/4955600
+==================================================
+
+==================================================
+Name: Your Presence Is Delaying Progress
+Release Date: Dec 29, 2026
+Price: $3.74 (-25%, was $4.99)
+Genres: Indie, Strategy
+Link: https://store.steampowered.com/app/5411590
+==================================================
+
+==================================================
+Name: Fishaster
+Release Date: Dec 29, 2026
+Price: Free to Play
+Genres: Action, Casual, Indie, Free To Play
+Link: https://store.steampowered.com/app/5652210
+==================================================
+
+==================================================
+Name: DominoVIP
+Release Date: Dec 29, 2026
+Price: $5.99
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5652300
+==================================================
+
+==================================================
+Name:  Chill Boats: Sailing & Boat Simulator
+Release Date: Dec 29, 2026
+Price: $14.99
+Genres: Simulation
+Link: https://store.steampowered.com/app/5061700
+==================================================
+
+==================================================
+Name: Off the Wall!
+Release Date: Dec 29, 2026
+Price: $3.39 (-15%, was $3.99)
+Genres: Action
+Link: https://store.steampowered.com/app/5804940
+==================================================
+
+==================================================
+Name: Till the Field
+Release Date: Dec 29, 2026
+Price: $5.99 (-40%, was $9.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5596320
+==================================================
+
+==================================================
+Name: ABNORMAL HOSPITALITY
+Release Date: Dec 29, 2026
+Price: Free to Play
+Genres: Simulation, Free To Play
+Link: https://store.steampowered.com/app/5773890
+==================================================
+
+==================================================
+Name: 拆！就是这一张！Rip! That’s the One!
+Release Date: Dec 29, 2026
+Price: $2.39 (-20%, was $2.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5672510
+==================================================
+
+==================================================
+Name: Moving to Red Sands
+Release Date: Dec 29, 2026
+Price: $6.99
+Genres: Indie, RPG, Simulation
+Link: https://store.steampowered.com/app/5099240
+==================================================
+
+==================================================
+Name: Count Your Sheep
+Release Date: Dec 29, 2026
+Price: Free to Play
+Genres: Indie, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5808580
+==================================================
+
+==================================================
+Name: Swervle
+Release Date: Dec 29, 2026
+Price: $5.09 (-15%, was $5.99)
+Genres: Racing
+Link: https://store.steampowered.com/app/5192810
+==================================================
+
+==================================================
+Name: DISCIPLES OF CANADA 2
+Release Date: Dec 29, 2026
+Price: $2.24 (-25%, was $2.99)
+Genres: RPG, Strategy
+Link: https://store.steampowered.com/app/5767420
+==================================================
+
+==================================================
+Name: LifeSim: Life Simulator
+Release Date: Dec 29, 2026
+Price: $2.99 (-40%, was $4.99)
+Genres: Casual, Indie, RPG, Simulation
+Link: https://store.steampowered.com/app/5771350
+==================================================
+
+==================================================
+Name: Overbooked
+Release Date: Dec 29, 2026
+Price: $9.34 (-15%, was $10.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/4482970
+==================================================
+
+==================================================
+Name: Data Breach Inc.
+Release Date: Dec 29, 2026
+Price: $2.69 (-10%, was $2.99)
+Genres: Action, Indie, RPG, Simulation
+Link: https://store.steampowered.com/app/4671270
+==================================================
+
+==================================================
+Name: Raid Squad RPG
+Release Date: Dec 29, 2026
+Price: $3.49 (-30%, was $4.99)
+Genres: Casual, Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/5742380
+==================================================
+
+==================================================
+Name: Wait Fast
+Release Date: Dec 29, 2026
+Price: $2.69 (-10%, was $2.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5709460
+==================================================
+
+==================================================
+Name: Sea Drifter
+Release Date: Dec 29, 2026
+Price: $0.59 (-40%, was $0.99)
+Genres: Adventure, Casual, Indie, RPG
+Link: https://store.steampowered.com/app/4957170
+==================================================
+
+==================================================
+Name: My Desktop Friend
+Release Date: Dec 29, 2026
+Price: Free to Play
+Genres: Casual, Free To Play
+Link: https://store.steampowered.com/app/3705840
+==================================================
+
+==================================================
+Name: Tiara
+Release Date: Dec 29, 2026
+Price: $7.91 (-12%, was $8.99)
+Genres: Indie, RPG, Simulation
+Link: https://store.steampowered.com/app/3977770
+==================================================
+
+==================================================
+Name: Moonflock
+Release Date: Dec 29, 2026
+Price: $2.69 (-10%, was $2.99)
+Genres: Action, Adventure, Casual, Indie, RPG
+Link: https://store.steampowered.com/app/5822370
+==================================================
+
+==================================================
+Name: Goods to Declare
+Release Date: Dec 29, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Indie, Simulation
+Link: https://store.steampowered.com/app/5550490
+==================================================
+
+==================================================
+Name: PM: 23-in-1 2D Sprite & Tile Generator Studio
+Release Date: Dec 29, 2026
+Price: $47.99 (-20%, was $59.99)
+Genres: Game Development
+Link: https://store.steampowered.com/app/5792520
+==================================================
+
+==================================================
+Name: Depositional: A geology puzzle sim
+Release Date: Dec 29, 2026
+Price: $4.99
+Genres: Simulation
+Link: https://store.steampowered.com/app/5775100
+==================================================
+
+==================================================
+Name: Warlock Arena
+Release Date: Dec 29, 2026
+Price: $3.59 (-10%, was $3.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5796000
+==================================================
+
+==================================================
+Name: Reflex Blitz
+Release Date: Dec 29, 2026
+Price: Free to Play
+Genres: Adventure, Casual, Indie, Free To Play
+Link: https://store.steampowered.com/app/4179320
+==================================================
+
+==================================================
+Name: TOWERBREAK: Ten Floors of Fury
+Release Date: Dec 29, 2026
+Price: $10.99
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5811070
+==================================================
+
+==================================================
+Name: Build the Tower: Paris 1889
+Release Date: Dec 29, 2026
+Price: $3.74 (-25%, was $4.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/4303740
+==================================================
+
+==================================================
+Name: Wreck Below
+Release Date: Dec 29, 2026
+Price: $6.36 (-25%, was $8.49)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/4205180
+==================================================
+
