@@ -138795,3 +138795,198 @@ Genres: Action
 Link: https://store.steampowered.com/app/5717390
 ==================================================
 
+
+--- Run: 2026-12-29 02:40:23 --- (24 new game(s) found)
+
+==================================================
+Name: Slagmarken: Hidden Ranks
+Release Date: Dec 28, 2026
+Price: Free to Play
+Genres: Indie, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5799360
+==================================================
+
+==================================================
+Name: Carry Crew
+Release Date: Dec 28, 2026
+Price: $6.29 (-10%, was $6.99)
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/5603020
+==================================================
+
+==================================================
+Name: Super-duper NetHack
+Release Date: Dec 28, 2026
+Price: $0.99
+Genres: Adventure, Indie, RPG
+Link: https://store.steampowered.com/app/5716070
+==================================================
+
+==================================================
+Name: Warriors of Thalyrion
+Release Date: Dec 28, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/2967820
+==================================================
+
+==================================================
+Name: Lewd Manager : Great North
+Release Date: Dec 28, 2026
+Price: $11.99
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5733780
+==================================================
+
+==================================================
+Name: Hentai PromisedLand
+Release Date: Dec 28, 2026
+Price: $13.99
+Genres: Casual, Indie, RPG, Simulation, Strategy
+Link: https://store.steampowered.com/app/5669330
+==================================================
+
+==================================================
+Name: Menacetide
+Release Date: Dec 28, 2026
+Price: $3.99 (-50%, was $7.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/4095500
+==================================================
+
+==================================================
+Name: Is It Organic? - Market Stall Sim
+Release Date: Dec 28, 2026
+Price: $5.99
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5686660
+==================================================
+
+==================================================
+Name: 10 Billion Mosquitoes
+Release Date: Dec 28, 2026
+Price: $2.69 (-10%, was $2.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5803840
+==================================================
+
+==================================================
+Name: CubeRPG
+Release Date: Dec 28, 2026
+Price: $17.09 (-10%, was $18.99)
+Genres: Action, Adventure, Casual, Indie, RPG
+Link: https://store.steampowered.com/app/4900680
+==================================================
+
+==================================================
+Name: EVERYONE SAYS B
+Release Date: Dec 28, 2026
+Price: $0.59 (-40%, was $0.99)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/5308370
+==================================================
+
+==================================================
+Name: Tactical Tile Breaker Incremental
+Release Date: Dec 28, 2026
+Price: $4.11 (-38%, was $6.63)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5073470
+==================================================
+
+==================================================
+Name: Mutant Farm
+Release Date: Dec 28, 2026
+Price: $3.99
+Genres: Action, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5478930
+==================================================
+
+==================================================
+Name: Absorber 2
+Release Date: Dec 28, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Action, RPG
+Link: https://store.steampowered.com/app/3660370
+==================================================
+
+==================================================
+Name: Look-Book-Worm!
+Release Date: Dec 28, 2026
+Price: $2.54 (-15%, was $2.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5117530
+==================================================
+
+==================================================
+Name: GameClip Lab: Video Tagging Software
+Release Date: Dec 28, 2026
+Price: $4.39 (-20%, was $5.49)
+Genres: Indie, Utilities, Video Production
+Link: https://store.steampowered.com/app/5770110
+==================================================
+
+==================================================
+Name: Theatre of Steel
+Release Date: Dec 28, 2026
+Price: $4.99
+Genres: Action, Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5766910
+==================================================
+
+==================================================
+Name: 1914 POWERS IN UPHEAVAL
+Release Date: Dec 28, 2026
+Price: $11.99 (-20%, was $14.99)
+Genres: Action, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5711790
+==================================================
+
+==================================================
+Name: Ghostly Laundry
+Release Date: Dec 28, 2026
+Price: $2.00 (-20%, was $2.50)
+Genres: Casual
+Link: https://store.steampowered.com/app/5782260
+==================================================
+
+==================================================
+Name: Penguin Shop
+Release Date: Dec 28, 2026
+Price: $2.10 (-40%, was $3.50)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5586780
+==================================================
+
+==================================================
+Name: Feast, Flee or Starve
+Release Date: Dec 28, 2026
+Price: $8.99
+Genres: Indie
+Link: https://store.steampowered.com/app/5332760
+==================================================
+
+==================================================
+Name: Feast, Flee or Starve
+Release Date: Dec 28, 2026
+Price: $8.99
+Genres: Indie
+Link: https://store.steampowered.com/app/5332760
+==================================================
+
+==================================================
+Name: A Game About Stealing RAM
+Release Date: Dec 28, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5652780
+==================================================
+
+==================================================
+Name: Medieval Idle Prayer
+Release Date: Dec 28, 2026
+Price: $5.09 (-15%, was $5.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5768690
+==================================================
+
