@@ -139412,3 +139412,174 @@ Genres: Action, Indie
 Link: https://store.steampowered.com/app/4205180
 ==================================================
 
+
+--- Run: 2026-12-29 23:59:31 --- (21 new game(s) found)
+
+==================================================
+Name: OVR Space Dragger
+Release Date: Dec 29, 2026
+Price: Free to Play
+Genres: Indie, Free To Play, Utilities
+Link: https://store.steampowered.com/app/4539570
+==================================================
+
+==================================================
+Name: Goddess Crushing Earth
+Release Date: Dec 29, 2026
+Price: $5.99 (-40%, was $9.99)
+Genres: Action, Indie, Simulation
+Link: https://store.steampowered.com/app/5822140
+==================================================
+
+==================================================
+Name: METROMAGE
+Release Date: Dec 29, 2026
+Price: $2.99
+Genres: Action, Indie, RPG
+Link: https://store.steampowered.com/app/4464150
+==================================================
+
+==================================================
+Name: Zombie Siege
+Release Date: Dec 29, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Indie, Strategy
+Link: https://store.steampowered.com/app/5384840
+==================================================
+
+==================================================
+Name: Privateer Online
+Release Date: Dec 29, 2026
+Price: Free to Play
+Genres: Action, Massively Multiplayer, RPG, Simulation, Strategy, Free To Play
+Link: https://store.steampowered.com/app/3011610
+==================================================
+
+==================================================
+Name: Paradise Shore - Alcaia
+Release Date: Dec 29, 2026
+Price: $4.99
+Genres: Indie
+Link: https://store.steampowered.com/app/4643030
+==================================================
+
+==================================================
+Name: Geometry Run
+Release Date: Dec 29, 2026
+Price: $4.99
+Genres: Adventure
+Link: https://store.steampowered.com/app/4994710
+==================================================
+
+==================================================
+Name: The Singer
+Release Date: Dec 29, 2026
+Price: $5.59 (-30%, was $7.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/2900250
+==================================================
+
+==================================================
+Name: LATENT – Fragment 01
+Release Date: Dec 29, 2026
+Price: $1.59 (-20%, was $1.99)
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/5623160
+==================================================
+
+==================================================
+Name: Super Ragdoll Runner Ultimate
+Release Date: Dec 29, 2026
+Price: $3.00 (-40%, was $5.00)
+Genres: Indie
+Link: https://store.steampowered.com/app/4637480
+==================================================
+
+==================================================
+Name: Monster Konbini: Tidy-Up
+Release Date: Dec 29, 2026
+Price: $3.99
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5617640
+==================================================
+
+==================================================
+Name: Below the Silence
+Release Date: Dec 29, 2026
+Price: $0.99
+Genres: Action, Adventure, Indie, Simulation
+Link: https://store.steampowered.com/app/1534460
+==================================================
+
+==================================================
+Name: Lily: Containment Protocol
+Release Date: Dec 29, 2026
+Price: $11.69 (-10%, was $12.99)
+Genres: Casual, Simulation
+Link: https://store.steampowered.com/app/5545000
+==================================================
+
+==================================================
+Name: K.O.T.L.O.V.K.A.: Rayon of Oblivion
+Release Date: Dec 29, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: RPG
+Link: https://store.steampowered.com/app/5436960
+==================================================
+
+==================================================
+Name: Ducky Clicker
+Release Date: Dec 29, 2026
+Price: $4.99
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5664440
+==================================================
+
+==================================================
+Name: Simple Life (Dad Edition)
+Release Date: Dec 29, 2026
+Price: $2.99 (-40%, was $4.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5808100
+==================================================
+
+==================================================
+Name: Super Mush Bros
+Release Date: Dec 29, 2026
+Price: Free to Play
+Genres: Adventure, Free To Play
+Link: https://store.steampowered.com/app/4945210
+==================================================
+
+==================================================
+Name: Teeth Are Money
+Release Date: Dec 29, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5295920
+==================================================
+
+==================================================
+Name: Blooming Courtyard
+Release Date: Dec 29, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5496360
+==================================================
+
+==================================================
+Name: Handle With Karma
+Release Date: Dec 29, 2026
+Price: $3.69
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5796290
+==================================================
+
+==================================================
+Name: Stretch King
+Release Date: Dec 29, 2026
+Price: $4.99
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5781380
+==================================================
+
