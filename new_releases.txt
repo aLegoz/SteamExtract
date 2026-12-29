@@ -138990,3 +138990,182 @@ Genres: Casual, Indie, Simulation
 Link: https://store.steampowered.com/app/5768690
 ==================================================
 
+
+--- Run: 2026-12-29 10:10:55 --- (22 new game(s) found)
+
+==================================================
+Name: CIRCLE
+Release Date: Dec 29, 2026
+Price: $0.89 (-10%, was $0.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5810010
+==================================================
+
+==================================================
+Name: Night Study: Korean Ghost Stories
+Release Date: Dec 29, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/5464180
+==================================================
+
+==================================================
+Name: Dome Sweet Dome
+Release Date: Dec 29, 2026
+Price: $5.39 (-10%, was $5.99)
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5804740
+==================================================
+
+==================================================
+Name: SK:Frenemy
+Release Date: Dec 29, 2026
+Price: Free to Play
+Genres: Casual, Indie, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5692520
+==================================================
+
+==================================================
+Name: Bus Driving Game: Hamanodai City Bus
+Release Date: Dec 29, 2026
+Price: $17.99 (-10%, was $19.99)
+Genres: Simulation
+Link: https://store.steampowered.com/app/5817030
+==================================================
+
+==================================================
+Name: Kynterra
+Release Date: Dec 29, 2026
+Price: $10.99
+Genres: Action, Adventure, Indie, Strategy
+Link: https://store.steampowered.com/app/5795360
+==================================================
+
+==================================================
+Name: Idle Three Kingdoms
+Release Date: Dec 29, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/5797610
+==================================================
+
+==================================================
+Name: Quintward - Arcane Gomoku
+Release Date: Dec 29, 2026
+Price: Free to Play
+Genres: Casual, Indie, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5816960
+==================================================
+
+==================================================
+Name: Santa Needs You!
+Release Date: Dec 28, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5806490
+==================================================
+
+==================================================
+Name: Sloth Sledding Extreme
+Release Date: Dec 28, 2026
+Price: $12.40
+Genres: Action, Adventure, Racing
+Link: https://store.steampowered.com/app/5662810
+==================================================
+
+==================================================
+Name: Hearthrealm Idle
+Release Date: Dec 28, 2026
+Price: Free to Play
+Genres: Casual, Indie, RPG, Simulation, Free To Play
+Link: https://store.steampowered.com/app/5684440
+==================================================
+
+==================================================
+Name: Ekoman
+Release Date: Dec 28, 2026
+Price: $11.24 (-25%, was $14.99)
+Genres: Action, Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/4074400
+==================================================
+
+==================================================
+Name: 万古仙途
+Release Date: Dec 28, 2026
+Price: $3.59 (-10%, was $3.99)
+Genres: Indie, RPG
+Link: https://store.steampowered.com/app/5117110
+==================================================
+
+==================================================
+Name: Seam of the Abyss
+Release Date: Dec 28, 2026
+Price: $5.99 (-40%, was $9.99)
+Genres: Action, Indie, RPG
+Link: https://store.steampowered.com/app/5771360
+==================================================
+
+==================================================
+Name: 天尊传奇
+Release Date: Dec 28, 2026
+Price: Free to Play
+Genres: Action, Massively Multiplayer, RPG, Free To Play
+Link: https://store.steampowered.com/app/5673080
+==================================================
+
+==================================================
+Name: Star Colony
+Release Date: Dec 28, 2026
+Price: $3.59 (-10%, was $3.99)
+Genres: Casual, Simulation, Strategy
+Link: https://store.steampowered.com/app/4591530
+==================================================
+
+==================================================
+Name: Lost Cat Showa Town
+Release Date: Dec 28, 2026
+Price: $3.39 (-15%, was $3.99)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/5117710
+==================================================
+
+==================================================
+Name: DEAR SANTA, FUCK ME!
+Release Date: Dec 28, 2026
+Price: $5.99
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5767800
+==================================================
+
+==================================================
+Name: Wok Battle
+Release Date: Dec 28, 2026
+Price: $5.59 (-20%, was $6.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5822120
+==================================================
+
+==================================================
+Name: Tier List Werewolf
+Release Date: Dec 28, 2026
+Price: $3.74 (-25%, was $4.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5783190
+==================================================
+
+==================================================
+Name: ガッチャ！サバイバー
+Release Date: Dec 28, 2026
+Price: $7.19 (-20%, was $8.99)
+Genres: Action
+Link: https://store.steampowered.com/app/4560870
+==================================================
+
+==================================================
+Name: Oaktop: Board & Card Games
+Release Date: Dec 28, 2026
+Price: $11.89 (-15%, was $13.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5638800
+==================================================
+
