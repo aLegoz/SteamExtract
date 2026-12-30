@@ -139583,3 +139583,70 @@ Genres: Casual, Indie
 Link: https://store.steampowered.com/app/5781380
 ==================================================
 
+
+--- Run: 2026-12-30 04:53:02 --- (8 new game(s) found)
+
+==================================================
+Name: Aidacra
+Release Date: Coming soon
+Price: Free to Play
+Genres: Free To Play
+Link: https://store.steampowered.com/app/5817250
+==================================================
+
+==================================================
+Name: Hakuroku Game Collection
+Release Date: Dec 29, 2026
+Price: $16.19 (-10%, was $17.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/4334780
+==================================================
+
+==================================================
+Name: Toast Cat: Scratch & Win
+Release Date: Dec 29, 2026
+Price: $2.39 (-20%, was $2.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5119860
+==================================================
+
+==================================================
+Name: 任意杂货铺
+Release Date: Dec 29, 2026
+Price: $6.39 (-20%, was $7.99)
+Genres: Casual, RPG, Simulation, Strategy
+Link: https://store.steampowered.com/app/5218790
+==================================================
+
+==================================================
+Name: The Last Sentinel
+Release Date: Dec 29, 2026
+Price: $11.69 (-10%, was $12.99)
+Genres: Action, Adventure, Indie, RPG
+Link: https://store.steampowered.com/app/5584260
+==================================================
+
+==================================================
+Name: NeonWave Casino
+Release Date: Dec 29, 2026
+Price: $16.00 (-20%, was $20.00)
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5698260
+==================================================
+
+==================================================
+Name: Basement to Mars
+Release Date: Dec 29, 2026
+Price: $9.89 (-34%, was $14.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5669640
+==================================================
+
+==================================================
+Name: Love in the Time of Regime Change
+Release Date: Dec 29, 2026
+Price: $2.39 (-40%, was $3.99)
+Genres: Adventure, Simulation
+Link: https://store.steampowered.com/app/5646500
+==================================================
+
