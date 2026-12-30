@@ -139885,3 +139885,246 @@ Genres: Casual, Indie, Simulation, Strategy
 Link: https://store.steampowered.com/app/4593890
 ==================================================
 
+
+--- Run: 2026-12-30 19:59:01 --- (30 new game(s) found)
+
+==================================================
+Name: Remaindr
+Release Date: Dec 30, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Indie
+Link: https://store.steampowered.com/app/5631780
+==================================================
+
+==================================================
+Name: WHERE IS MABEL?
+Release Date: Dec 30, 2026
+Price: $2.99 (-40%, was $4.99)
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/4228330
+==================================================
+
+==================================================
+Name: Starcrown Destiny's Guide
+Release Date: Dec 30, 2026
+Price: $8.75 (-30%, was $12.50)
+Genres: Adventure, Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5817960
+==================================================
+
+==================================================
+Name: An Incremental Game About Poo
+Release Date: Dec 30, 2026
+Price: $3.49 (-30%, was $4.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5602790
+==================================================
+
+==================================================
+Name: International Waters
+Release Date: Dec 30, 2026
+Price: $4.99
+Genres: Action, Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/4387550
+==================================================
+
+==================================================
+Name: Wrong Funeral
+Release Date: Dec 30, 2026
+Price: $5.99
+Genres: Indie
+Link: https://store.steampowered.com/app/5799670
+==================================================
+
+==================================================
+Name: PC Market Simulator
+Release Date: Dec 30, 2026
+Price: $3.39 (-15%, was $3.99)
+Genres: Indie, Simulation
+Link: https://store.steampowered.com/app/5439270
+==================================================
+
+==================================================
+Name: Crown of Debt
+Release Date: Dec 30, 2026
+Price: $2.39 (-20%, was $2.99)
+Genres: Strategy
+Link: https://store.steampowered.com/app/4843260
+==================================================
+
+==================================================
+Name: King's Descent
+Release Date: Dec 30, 2026
+Price: $4.99
+Genres: Adventure, RPG
+Link: https://store.steampowered.com/app/5217150
+==================================================
+
+==================================================
+Name: Before Tuonela
+Release Date: Dec 30, 2026
+Price: Free to Play
+Genres: Indie, Massively Multiplayer, Free To Play
+Link: https://store.steampowered.com/app/5824390
+==================================================
+
+==================================================
+Name: Selling Bro Simulator
+Release Date: Dec 30, 2026
+Price: $11.24 (-25%, was $14.99)
+Genres: Indie, Simulation
+Link: https://store.steampowered.com/app/5545420
+==================================================
+
+==================================================
+Name: The Last Tavern
+Release Date: Dec 30, 2026
+Price: $4.95 (-38%, was $7.99)
+Genres: Adventure, Indie, RPG
+Link: https://store.steampowered.com/app/5225570
+==================================================
+
+==================================================
+Name: Flake It Till You Make It
+Release Date: Dec 30, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Casual
+Link: https://store.steampowered.com/app/5762760
+==================================================
+
+==================================================
+Name: Plastic Noodles: Connector
+Release Date: Dec 30, 2026
+Price: $5.99 (-40%, was $9.99)
+Genres: Action, Adventure, RPG, Strategy
+Link: https://store.steampowered.com/app/5481880
+==================================================
+
+==================================================
+Name: Who's My Manito?
+Release Date: Dec 30, 2026
+Price: $13.99
+Genres: Indie, Simulation
+Link: https://store.steampowered.com/app/4543760
+==================================================
+
+==================================================
+Name: Fuse Bead Workshop
+Release Date: Dec 30, 2026
+Price: $1.59 (-20%, was $1.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/4975450
+==================================================
+
+==================================================
+Name: Shurigatto
+Release Date: Dec 30, 2026
+Price: $4.79 (-40%, was $7.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/4344230
+==================================================
+
+==================================================
+Name: Crunky's Critter Collector
+Release Date: Dec 30, 2026
+Price: Free to Play
+Genres: Casual, Indie, Simulation, Free To Play
+Link: https://store.steampowered.com/app/5676500
+==================================================
+
+==================================================
+Name: Prepackaged Food Industry
+Release Date: Dec 30, 2026
+Price: $8.99 (-10%, was $9.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5705460
+==================================================
+
+==================================================
+Name: Vesper Observatory
+Release Date: Dec 30, 2026
+Price: Free to Play
+Genres: Action, Adventure, Indie, RPG, Free To Play
+Link: https://store.steampowered.com/app/5022160
+==================================================
+
+==================================================
+Name: The Infinite Tower
+Release Date: Dec 30, 2026
+Price: $7.19 (-10%, was $7.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5244320
+==================================================
+
+==================================================
+Name: 无名作
+Release Date: Dec 30, 2026
+Price: Free to Play
+Genres: Adventure, Casual, Indie, Free To Play
+Link: https://store.steampowered.com/app/4705100
+==================================================
+
+==================================================
+Name: BladeSplit
+Release Date: Dec 30, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: Action, Casual, Indie, Massively Multiplayer
+Link: https://store.steampowered.com/app/5543460
+==================================================
+
+==================================================
+Name: Warrior Is Just Going
+Release Date: Dec 30, 2026
+Price: $8.79 (-20%, was $10.99)
+Genres: Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/3932900
+==================================================
+
+==================================================
+Name: Android Fuck Machine Simulator
+Release Date: Dec 30, 2026
+Price: $6.29 (-10%, was $6.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5819180
+==================================================
+
+==================================================
+Name: Break Crush
+Release Date: Dec 30, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Casual, Indie, RPG
+Link: https://store.steampowered.com/app/5819400
+==================================================
+
+==================================================
+Name: Ellie's Travel Diary
+Release Date: Dec 30, 2026
+Price: $4.49 (-50%, was $8.99)
+Genres: Adventure, Casual
+Link: https://store.steampowered.com/app/1450020
+==================================================
+
+==================================================
+Name: EMA: Showdown
+Release Date: Dec 30, 2026
+Price: $7.19 (-20%, was $8.99)
+Genres: Action, Indie, Sports
+Link: https://store.steampowered.com/app/5656020
+==================================================
+
+==================================================
+Name: Chibi Desk
+Release Date: Dec 30, 2026
+Price: $2.37 (-15%, was $2.79)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5570120
+==================================================
+
+==================================================
+Name: Was Silence
+Release Date: Dec 30, 2026
+Price: $9.99
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/4552590
+==================================================
+
