@@ -139650,3 +139650,238 @@ Genres: Adventure, Simulation
 Link: https://store.steampowered.com/app/5646500
 ==================================================
 
+
+--- Run: 2026-12-30 12:24:07 --- (29 new game(s) found)
+
+==================================================
+Name: A WOOL WAR
+Release Date: Dec 30, 2026
+Price: Free to Play
+Genres: Indie, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5676370
+==================================================
+
+==================================================
+Name: WhiskerRoam: Desktop Cat
+Release Date: Dec 30, 2026
+Price: $3.99
+Genres: Utilities
+Link: https://store.steampowered.com/app/5668090
+==================================================
+
+==================================================
+Name: Poop Digger
+Release Date: Dec 30, 2026
+Price: $3.19 (-20%, was $3.99)
+Genres: Casual, Indie, Massively Multiplayer, Simulation
+Link: https://store.steampowered.com/app/5675330
+==================================================
+
+==================================================
+Name: Nations Classic 2000
+Release Date: Dec 30, 2026
+Price: $11.65 (-10%, was $12.95)
+Genres: Indie, Sports
+Link: https://store.steampowered.com/app/5799300
+==================================================
+
+==================================================
+Name: Animal Farm Early Learning Preschool Numbers Game for Kids & Toddlers
+Release Date: Dec 30, 2026
+Price: $10.39 (-20%, was $12.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5795750
+==================================================
+
+==================================================
+Name: Frog Record
+Release Date: Dec 30, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5786590
+==================================================
+
+==================================================
+Name: Long March: 25000 Li
+Release Date: Dec 30, 2026
+Price: $8.49 (-15%, was $9.99)
+Genres: Indie, Strategy
+Link: https://store.steampowered.com/app/5467170
+==================================================
+
+==================================================
+Name: Before the Song Falls
+Release Date: Dec 30, 2026
+Price: $8.09 (-10%, was $8.99)
+Genres: Simulation, Strategy
+Link: https://store.steampowered.com/app/5019710
+==================================================
+
+==================================================
+Name: So You're the Plant Director？
+Release Date: Dec 30, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Casual, Simulation, Strategy
+Link: https://store.steampowered.com/app/5796070
+==================================================
+
+==================================================
+Name: Viaduct
+Release Date: Dec 30, 2026
+Price: $7.19 (-10%, was $7.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5833590
+==================================================
+
+==================================================
+Name: 罐头危机
+Release Date: Dec 30, 2026
+Price: $6.99
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/5619810
+==================================================
+
+==================================================
+Name: Sanctuary of Beasts
+Release Date: Dec 30, 2026
+Price: $7.19 (-20%, was $8.99)
+Genres: Action
+Link: https://store.steampowered.com/app/2752030
+==================================================
+
+==================================================
+Name: Toys for the FX Artist
+Release Date: Dec 30, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Design & Illustration, Photo Editing, Game Development
+Link: https://store.steampowered.com/app/3956290
+==================================================
+
+==================================================
+Name: Modakbul
+Release Date: Dec 30, 2026
+Price: $7.19 (-10%, was $7.99)
+Genres: Indie, Simulation
+Link: https://store.steampowered.com/app/5777800
+==================================================
+
+==================================================
+Name: Ore Ascension
+Release Date: Dec 29, 2026
+Price: $3.49 (-30%, was $4.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5676230
+==================================================
+
+==================================================
+Name: Shatterbelt
+Release Date: Dec 29, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/2623060
+==================================================
+
+==================================================
+Name: Fairyland Online
+Release Date: Dec 29, 2026
+Price: Free to Play
+Genres: Massively Multiplayer, RPG, Free To Play
+Link: https://store.steampowered.com/app/4766400
+==================================================
+
+==================================================
+Name: NodeVox: Game Programmer Simulator
+Release Date: Dec 29, 2026
+Price: $8.99 (-10%, was $9.99)
+Genres: Simulation
+Link: https://store.steampowered.com/app/5158010
+==================================================
+
+==================================================
+Name: Card Duel: Black Rite
+Release Date: Dec 29, 2026
+Price: $8.09 (-10%, was $8.99)
+Genres: Indie, Strategy
+Link: https://store.steampowered.com/app/5044990
+==================================================
+
+==================================================
+Name: Hoard Road
+Release Date: Dec 29, 2026
+Price: Free to Play
+Genres: Adventure, Casual, Indie, Free To Play
+Link: https://store.steampowered.com/app/5775490
+==================================================
+
+==================================================
+Name: ローマ帝国の逆襲　Counter Attack of Roman Empire
+Release Date: Dec 29, 2026
+Price: Free to Play
+Genres: Indie, RPG, Simulation, Strategy, Free To Play
+Link: https://store.steampowered.com/app/4997430
+==================================================
+
+==================================================
+Name: Clack Clack Band: Idle Taskbar Jam
+Release Date: Dec 29, 2026
+Price: $2.69 (-10%, was $2.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5533530
+==================================================
+
+==================================================
+Name: DFC : Desktop Football Club
+Release Date: Dec 29, 2026
+Price: Free to Play
+Genres: Simulation, Sports, Free To Play
+Link: https://store.steampowered.com/app/5527700
+==================================================
+
+==================================================
+Name: RoundRulet
+Release Date: Dec 29, 2026
+Price: $2.99
+Genres: Action, Indie, Massively Multiplayer
+Link: https://store.steampowered.com/app/4419490
+==================================================
+
+==================================================
+Name: Tetrilaunch
+Release Date: Dec 29, 2026
+Price: $2.54 (-15%, was $2.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5270760
+==================================================
+
+==================================================
+Name: Sanity Shooter
+Release Date: Dec 29, 2026
+Price: $7.64 (-15%, was $8.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5494700
+==================================================
+
+==================================================
+Name: TheBanya
+Release Date: Dec 29, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Casual
+Link: https://store.steampowered.com/app/5790860
+==================================================
+
+==================================================
+Name: Way Out
+Release Date: Dec 29, 2026
+Price: $1.99 (-20%, was $2.49)
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/3134190
+==================================================
+
+==================================================
+Name: Desktop Planet
+Release Date: Dec 29, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/4593890
+==================================================
+
