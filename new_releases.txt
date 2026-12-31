@@ -140259,3 +140259,182 @@ Genres: Action, Adventure, Casual, Indie, RPG, Strategy
 Link: https://store.steampowered.com/app/2404240
 ==================================================
 
+
+--- Run: 2026-12-31 07:31:40 --- (22 new game(s) found)
+
+==================================================
+Name: Interest Maths
+Release Date: Dec 30, 2026
+Price: $2.99 (-40%, was $4.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5761900
+==================================================
+
+==================================================
+Name: The Last Night of Olivia Harrow
+Release Date: Dec 30, 2026
+Price: $14.99
+Genres: Adventure
+Link: https://store.steampowered.com/app/4923200
+==================================================
+
+==================================================
+Name: ZOMBIEEARTH
+Release Date: Dec 30, 2026
+Price: Free to Play
+Genres: Casual, Indie, Simulation, Free To Play
+Link: https://store.steampowered.com/app/5178530
+==================================================
+
+==================================================
+Name: Tower of Sequence
+Release Date: Dec 30, 2026
+Price: $0.99
+Genres: Adventure, Casual, Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/5289450
+==================================================
+
+==================================================
+Name: Dig n Fight
+Release Date: Dec 30, 2026
+Price: $2.99 (-25%, was $3.99)
+Genres: Casual, Indie, RPG
+Link: https://store.steampowered.com/app/4486230
+==================================================
+
+==================================================
+Name: Café au Lewd Live! Don't Let Chat Find Out...
+Release Date: Dec 30, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5223840
+==================================================
+
+==================================================
+Name: VoxelShooters
+Release Date: Dec 30, 2026
+Price: $9.99
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5265590
+==================================================
+
+==================================================
+Name: The Water Listens
+Release Date: Dec 30, 2026
+Price: $7.64 (-15%, was $8.99)
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/5582460
+==================================================
+
+==================================================
+Name: Dear Sa_
+Release Date: Dec 30, 2026
+Price: $2.99
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5715710
+==================================================
+
+==================================================
+Name: The Wicked Isles
+Release Date: Dec 30, 2026
+Price: $9.00
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/4284760
+==================================================
+
+==================================================
+Name: ShuiMu Ⅱ
+Release Date: Dec 30, 2026
+Price: $2.99
+Genres: Adventure, Casual, Racing, Strategy
+Link: https://store.steampowered.com/app/5162890
+==================================================
+
+==================================================
+Name: Dimension Contortion Lover!!
+Release Date: Dec 30, 2026
+Price: $22.49 (-10%, was $24.99)
+Genres: Casual
+Link: https://store.steampowered.com/app/4733370
+==================================================
+
+==================================================
+Name: Bimaadizi
+Release Date: Dec 30, 2026
+Price: $8.49 (-15%, was $9.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5626080
+==================================================
+
+==================================================
+Name: Out of Earshot
+Release Date: Dec 30, 2026
+Price: $4.14 (-17%, was $4.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5714180
+==================================================
+
+==================================================
+Name: DokiDoki Hanetsuki VR: Paddle & Ink
+Release Date: Dec 30, 2026
+Price: $11.24 (-25%, was $14.99)
+Genres: Casual, Indie, Simulation, Sports
+Link: https://store.steampowered.com/app/3341010
+==================================================
+
+==================================================
+Name: Twas the Sort Before Christmas
+Release Date: Dec 30, 2026
+Price: $5.09 (-15%, was $5.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5829750
+==================================================
+
+==================================================
+Name: The Beauty's Plan - Mahjong
+Release Date: Dec 30, 2026
+Price: $2.39 (-20%, was $2.99)
+Genres: Casual
+Link: https://store.steampowered.com/app/5685240
+==================================================
+
+==================================================
+Name: Akashic
+Release Date: Dec 30, 2026
+Price: $26.99 (-10%, was $29.99)
+Genres: Adventure, Casual, Indie, RPG
+Link: https://store.steampowered.com/app/3852130
+==================================================
+
+==================================================
+Name: Gnome Gnomeson's Shenanigans
+Release Date: Dec 30, 2026
+Price: $4.24 (-15%, was $4.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5813440
+==================================================
+
+==================================================
+Name: Elemental Glass
+Release Date: Dec 30, 2026
+Price: $3.39 (-15%, was $3.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5819090
+==================================================
+
+==================================================
+Name: Troll Tower: Save Christmas
+Release Date: Dec 30, 2026
+Price: $5.39 (-10%, was $5.99)
+Genres: Action, Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/5834100
+==================================================
+
+==================================================
+Name: Cat's Endless Stroll
+Release Date: Dec 30, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5417450
+==================================================
+
