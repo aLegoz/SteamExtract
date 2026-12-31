@@ -140673,3 +140673,222 @@ Genres: Action, Indie
 Link: https://store.steampowered.com/app/5843130
 ==================================================
 
+
+--- Run: 2026-12-31 21:38:57 --- (27 new game(s) found)
+
+==================================================
+Name: Frod
+Release Date: Dec 31, 2026
+Price: Free to Play
+Genres: Adventure, Indie, RPG, Free To Play
+Link: https://store.steampowered.com/app/4820160
+==================================================
+
+==================================================
+Name: Kinblade
+Release Date: Dec 31, 2026
+Price: $7.99 (-20%, was $9.99)
+Genres: Indie, RPG, Strategy
+Link: https://store.steampowered.com/app/5504300
+==================================================
+
+==================================================
+Name: Bug City: Antlantis
+Release Date: Dec 31, 2026
+Price: Free to Play
+Genres: Casual, Indie, Strategy, Free To Play
+Link: https://store.steampowered.com/app/4897380
+==================================================
+
+==================================================
+Name: Void Frontier
+Release Date: Dec 31, 2026
+Price: Free to Play
+Genres: Action, Adventure, Massively Multiplayer, RPG, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5410880
+==================================================
+
+==================================================
+Name: Pluck Off
+Release Date: Dec 31, 2026
+Price: $3.11 (-22%, was $3.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5819260
+==================================================
+
+==================================================
+Name: Infinite Loop
+Release Date: Dec 31, 2026
+Price: $4.24 (-15%, was $4.99)
+Genres: Action, Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/4733470
+==================================================
+
+==================================================
+Name: Blackjack o'Lantern
+Release Date: Dec 31, 2026
+Price: $5.00
+Genres: Casual
+Link: https://store.steampowered.com/app/5899360
+==================================================
+
+==================================================
+Name: Dubbed
+Release Date: Dec 31, 2026
+Price: Free to Play
+Genres: Casual, Indie, Free To Play
+Link: https://store.steampowered.com/app/5111470
+==================================================
+
+==================================================
+Name: Drone Horizon: Force & Effect
+Release Date: Dec 31, 2026
+Price: $5.99 (-40%, was $9.99)
+Genres: Simulation
+Link: https://store.steampowered.com/app/5139400
+==================================================
+
+==================================================
+Name: HiPet!
+Release Date: Dec 31, 2026
+Price: $4.24 (-15%, was $4.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/4132690
+==================================================
+
+==================================================
+Name: It's Wedgie Time! Butt Dials
+Release Date: Dec 31, 2026
+Price: $4.99
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5676790
+==================================================
+
+==================================================
+Name: Cakebaker
+Release Date: Dec 31, 2026
+Price: $5.99 (-40%, was $9.99)
+Genres: Casual, Simulation
+Link: https://store.steampowered.com/app/5843120
+==================================================
+
+==================================================
+Name: Escape from the Collector
+Release Date: Dec 31, 2026
+Price: Free to Play
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/2668600
+==================================================
+
+==================================================
+Name: WEAPONS FREE
+Release Date: Dec 31, 2026
+Price: $6.79 (-15%, was $7.99)
+Genres: Action
+Link: https://store.steampowered.com/app/5025360
+==================================================
+
+==================================================
+Name: Karnage: The Legend Grows
+Release Date: Dec 31, 2026
+Price: $3.99
+Genres: Action, Indie, RPG
+Link: https://store.steampowered.com/app/4713320
+==================================================
+
+==================================================
+Name: Sweet New Year 2
+Release Date: Dec 31, 2026
+Price: $0.89 (-10%, was $0.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5353970
+==================================================
+
+==================================================
+Name: Digital Hunger
+Release Date: Dec 31, 2026
+Price: $11.04 (-15%, was $12.99)
+Genres: Adventure, Indie, Simulation
+Link: https://store.steampowered.com/app/5020270
+==================================================
+
+==================================================
+Name: Pabilo the Candle
+Release Date: Dec 31, 2026
+Price: $5.99
+Genres: Adventure
+Link: https://store.steampowered.com/app/5807810
+==================================================
+
+==================================================
+Name: One duck too many
+Release Date: Dec 31, 2026
+Price: $1.79 (-10%, was $1.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5236150
+==================================================
+
+==================================================
+Name: 残卷
+Release Date: Dec 31, 2026
+Price: $5.59 (-30%, was $7.99)
+Genres: Indie, Strategy
+Link: https://store.steampowered.com/app/5614180
+==================================================
+
+==================================================
+Name: Kittysaurus
+Release Date: Dec 31, 2026
+Price: Free to Play
+Genres: Free To Play
+Link: https://store.steampowered.com/app/5594910
+==================================================
+
+==================================================
+Name: Jankrigged
+Release Date: Dec 31, 2026
+Price: $4.99
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5044470
+==================================================
+
+==================================================
+Name: One More Egg
+Release Date: Dec 31, 2026
+Price: $4.24 (-15%, was $4.99)
+Genres: Casual, Strategy
+Link: https://store.steampowered.com/app/5817260
+==================================================
+
+==================================================
+Name: CORE SIEGE
+Release Date: Dec 31, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Action, Casual
+Link: https://store.steampowered.com/app/5773110
+==================================================
+
+==================================================
+Name: ALKKAGI
+Release Date: Dec 31, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Indie, Simulation
+Link: https://store.steampowered.com/app/5629410
+==================================================
+
+==================================================
+Name: Grassroots
+Release Date: Dec 31, 2026
+Price: $5.59 (-20%, was $6.99)
+Genres: Simulation, Sports
+Link: https://store.steampowered.com/app/5711540
+==================================================
+
+==================================================
+Name: Beneath the Surface
+Release Date: Dec 31, 2026
+Price: $0.59 (-40%, was $0.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5779960
+==================================================
+
