@@ -141266,3 +141266,246 @@ Genres: Action, Indie, Simulation, Strategy
 Link: https://store.steampowered.com/app/5696060
 ==================================================
 
+
+--- Run: 2027-01-01 18:38:18 --- (30 new game(s) found)
+
+==================================================
+Name: Dundustry
+Release Date: Jan 1, 2027
+Price: $8.09 (-10%, was $8.99)
+Genres: Casual, Simulation
+Link: https://store.steampowered.com/app/5818110
+==================================================
+
+==================================================
+Name: Tiny Realms
+Release Date: Jan 1, 2027
+Price: Free to Play
+Genres: Action, Adventure, Casual, Indie, Massively Multiplayer, RPG, Free To Play
+Link: https://store.steampowered.com/app/4068830
+==================================================
+
+==================================================
+Name: DEATH ROVER
+Release Date: Jan 1, 2027
+Price: $4.99
+Genres: Action
+Link: https://store.steampowered.com/app/5715370
+==================================================
+
+==================================================
+Name: ArcMages
+Release Date: Jan 1, 2027
+Price: Free to Play
+Genres: Casual, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5305850
+==================================================
+
+==================================================
+Name: Mercenary Operator: Wolves
+Release Date: Jan 1, 2027
+Price: $6.99 (-30%, was $9.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/1656740
+==================================================
+
+==================================================
+Name: FLEETING ESCAPE
+Release Date: Jan 1, 2027
+Price: $7.64 (-15%, was $8.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/4440440
+==================================================
+
+==================================================
+Name: Night Noodles
+Release Date: Jan 1, 2027
+Price: $3.99 (-20%, was $4.99)
+Genres: Action, Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/4860520
+==================================================
+
+==================================================
+Name: Pair Power Party Plot
+Release Date: Jan 1, 2027
+Price: $3.59 (-10%, was $3.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5733960
+==================================================
+
+==================================================
+Name: Fable Grove
+Release Date: Jan 1, 2027
+Price: Free to Play
+Genres: Casual, Indie, Free To Play
+Link: https://store.steampowered.com/app/3089760
+==================================================
+
+==================================================
+Name: Egguevo Over The Breakfast Tower
+Release Date: Jan 1, 2027
+Price: $8.99 (-40%, was $14.99)
+Genres: Action, Adventure, Casual
+Link: https://store.steampowered.com/app/5827780
+==================================================
+
+==================================================
+Name: Hush Darling
+Release Date: Jan 1, 2027
+Price: Free to Play
+Genres: Casual, Indie, Free To Play
+Link: https://store.steampowered.com/app/5040960
+==================================================
+
+==================================================
+Name: Task Bar Farm
+Release Date: Jan 1, 2027
+Price: Free to Play
+Genres: Casual, Indie, RPG, Free To Play
+Link: https://store.steampowered.com/app/5212930
+==================================================
+
+==================================================
+Name: Eureka's Puff Kitty
+Release Date: Jan 1, 2027
+Price: $9.89 (-10%, was $10.99)
+Genres: Indie
+Link: https://store.steampowered.com/app/5268510
+==================================================
+
+==================================================
+Name: ai.ai
+Release Date: Jan 1, 2027
+Price: $8.49 (-15%, was $9.99)
+Genres: Adventure
+Link: https://store.steampowered.com/app/4713090
+==================================================
+
+==================================================
+Name: Upscale Video Photo Image - Huiyu AI
+Release Date: Jan 1, 2027
+Price: $4.19 (-30%, was $5.99)
+Genres: Photo Editing, Utilities, Video Production
+Link: https://store.steampowered.com/app/4845440
+==================================================
+
+==================================================
+Name: A Moment of Your Time
+Release Date: Jan 1, 2027
+Price: $2.00
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/5267020
+==================================================
+
+==================================================
+Name: Akviyo
+Release Date: Jan 1, 2027
+Price: Free to Play
+Genres: Casual, Indie, Simulation, Free To Play
+Link: https://store.steampowered.com/app/5705110
+==================================================
+
+==================================================
+Name: MannyTD
+Release Date: Jan 1, 2027
+Price: $2.99
+Genres: Action, Strategy
+Link: https://store.steampowered.com/app/2225730
+==================================================
+
+==================================================
+Name: Gods Formation
+Release Date: Jan 1, 2027
+Price: $4.79 (-20%, was $5.99)
+Genres: Indie, Strategy
+Link: https://store.steampowered.com/app/5384870
+==================================================
+
+==================================================
+Name: Just More Doors : REFRAMED & REDACTED
+Release Date: Jan 1, 2027
+Price: $7.99
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/4572930
+==================================================
+
+==================================================
+Name: EMP: Welcome to Ed's Spa
+Release Date: Jan 1, 2027
+Price: $12.00
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5871390
+==================================================
+
+==================================================
+Name: Slime All Pools!
+Release Date: Jan 1, 2027
+Price: $2.69 (-10%, was $2.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5830020
+==================================================
+
+==================================================
+Name: GET FIT - Men's Fitness
+Release Date: Jan 1, 2027
+Price: $7.49 (-25%, was $9.99)
+Genres: Simulation, Sports
+Link: https://store.steampowered.com/app/5528770
+==================================================
+
+==================================================
+Name: GET FIT - Women’s Fitness
+Release Date: Jan 1, 2027
+Price: $7.49 (-25%, was $9.99)
+Genres: Simulation, Sports
+Link: https://store.steampowered.com/app/5528760
+==================================================
+
+==================================================
+Name: Gun Dealer Simulator
+Release Date: Jan 1, 2027
+Price: $11.99 (-40%, was $19.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/4659410
+==================================================
+
+==================================================
+Name: Ruckus Wars
+Release Date: Jan 1, 2027
+Price: $8.39 (-30%, was $11.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5731980
+==================================================
+
+==================================================
+Name: American Craps
+Release Date: Jan 1, 2027
+Price: $14.99
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5674150
+==================================================
+
+==================================================
+Name: Sanpo Overlay
+Release Date: Jan 1, 2027
+Price: Free to Play
+Genres: Free To Play, Utilities
+Link: https://store.steampowered.com/app/5563480
+==================================================
+
+==================================================
+Name: Vector Core
+Release Date: Jan 1, 2027
+Price: $3.00
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5831030
+==================================================
+
+==================================================
+Name: すばらしきこの異界へ
+Release Date: Jan 1, 2027
+Price: $8.99 (-10%, was $9.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5635340
+==================================================
+
