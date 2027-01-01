@@ -140892,3 +140892,142 @@ Genres: Casual, Indie
 Link: https://store.steampowered.com/app/5779960
 ==================================================
 
+
+--- Run: 2027-01-01 02:17:30 --- (17 new game(s) found)
+
+==================================================
+Name: DeadLoot
+Release Date: Dec 31, 2026
+Price: $10.99
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/5808270
+==================================================
+
+==================================================
+Name: Cozy Cat Gomoku
+Release Date: Dec 31, 2026
+Price: Free to Play
+Genres: Casual, Indie, Strategy, Free To Play
+Link: https://store.steampowered.com/app/5766390
+==================================================
+
+==================================================
+Name: Desktop Anthill
+Release Date: Dec 31, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5818590
+==================================================
+
+==================================================
+Name: Rocket
+Release Date: Dec 31, 2026
+Price: $3.19 (-20%, was $3.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/5080560
+==================================================
+
+==================================================
+Name: TideBox
+Release Date: Dec 31, 2026
+Price: $5.99 (-25%, was $7.99)
+Genres: Indie, Simulation
+Link: https://store.steampowered.com/app/5183070
+==================================================
+
+==================================================
+Name: Robot Vacuum Simulator
+Release Date: Dec 31, 2026
+Price: $9.99
+Genres: Adventure, Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/4981700
+==================================================
+
+==================================================
+Name: Caravans of the Cutting Sands
+Release Date: Dec 31, 2026
+Price: $2.00 (-20%, was $2.50)
+Genres: Simulation
+Link: https://store.steampowered.com/app/4765690
+==================================================
+
+==================================================
+Name: QUADRATO
+Release Date: Dec 31, 2026
+Price: $1.19 (-40%, was $1.99)
+Genres: Action, Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/5684850
+==================================================
+
+==================================================
+Name: The Tower to God
+Release Date: Dec 31, 2026
+Price: Free to Play
+Genres: Action, Adventure, Indie, Free To Play
+Link: https://store.steampowered.com/app/3223200
+==================================================
+
+==================================================
+Name: Lootwake
+Release Date: Dec 31, 2026
+Price: Free to Play
+Genres: Indie, Massively Multiplayer, RPG, Free To Play
+Link: https://store.steampowered.com/app/5774110
+==================================================
+
+==================================================
+Name: Glaring Flaw
+Release Date: Dec 31, 2026
+Price: $3.19 (-20%, was $3.99)
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/4672560
+==================================================
+
+==================================================
+Name: Spear, Sword & Bow
+Release Date: Dec 31, 2026
+Price: $8.19 (-18%, was $9.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5778760
+==================================================
+
+==================================================
+Name: TerryRun
+Release Date: Dec 31, 2026
+Price: $4.79 (-20%, was $5.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5808670
+==================================================
+
+==================================================
+Name: Beer Baron: The Brewery Tycoon
+Release Date: Dec 31, 2026
+Price: $10.39 (-20%, was $12.99)
+Genres: Simulation
+Link: https://store.steampowered.com/app/4704630
+==================================================
+
+==================================================
+Name: Forge Flow
+Release Date: Dec 31, 2026
+Price: $4.99
+Genres: Casual
+Link: https://store.steampowered.com/app/4690130
+==================================================
+
+==================================================
+Name: Endless Deep
+Release Date: Dec 31, 2026
+Price: $5.59 (-20%, was $6.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5654630
+==================================================
+
+==================================================
+Name: Fast Charging Tycoon
+Release Date: Dec 31, 2026
+Price: $14.99
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/4946930
+==================================================
+
