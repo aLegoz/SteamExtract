@@ -141031,3 +141031,238 @@ Genres: Indie, Simulation, Strategy
 Link: https://store.steampowered.com/app/4946930
 ==================================================
 
+
+--- Run: 2027-01-01 10:25:41 --- (29 new game(s) found)
+
+==================================================
+Name: Custom Chess & Checkers 3D
+Release Date: Jan 1, 2027
+Price: $3.34 (-33%, was $4.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5850170
+==================================================
+
+==================================================
+Name: UNFIT
+Release Date: Jan 1, 2027
+Price: $7.99
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5402540
+==================================================
+
+==================================================
+Name: KALUVEK!
+Release Date: Jan 1, 2027
+Price: $4.24 (-15%, was $4.99)
+Genres: Casual, Indie, RPG
+Link: https://store.steampowered.com/app/5871130
+==================================================
+
+==================================================
+Name: Sunwash
+Release Date: Jan 1, 2027
+Price: $6.29 (-10%, was $6.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5877630
+==================================================
+
+==================================================
+Name: Sânet
+Release Date: Jan 1, 2027
+Price: $3.99 (-20%, was $4.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5634840
+==================================================
+
+==================================================
+Name: Unglamorous
+Release Date: Jan 1, 2027
+Price: Free to Play
+Genres: Indie, Racing, Sports, Free To Play
+Link: https://store.steampowered.com/app/5200180
+==================================================
+
+==================================================
+Name: LCD to CRT
+Release Date: Dec 31, 2026
+Price: $5.94 (-15%, was $6.99)
+Genres: Utilities
+Link: https://store.steampowered.com/app/5801680
+==================================================
+
+==================================================
+Name: Sgt. Smiles
+Release Date: Dec 31, 2026
+Price: $4.99
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/2754460
+==================================================
+
+==================================================
+Name: The Glass of Vaeldimorr
+Release Date: Dec 31, 2026
+Price: $3.74 (-25%, was $4.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5651350
+==================================================
+
+==================================================
+Name: MeMe Fight
+Release Date: Dec 31, 2026
+Price: Free to Play
+Genres: Casual, Indie, Free To Play
+Link: https://store.steampowered.com/app/5021190
+==================================================
+
+==================================================
+Name: GetupWriter
+Release Date: Dec 31, 2026
+Price: $8.00
+Genres: Design & Illustration, Web Publishing, Game Development
+Link: https://store.steampowered.com/app/5260200
+==================================================
+
+==================================================
+Name: Massive Frontier
+Release Date: Dec 31, 2026
+Price: Free to Play
+Genres: Action, Massively Multiplayer, RPG, Simulation, Strategy, Free To Play
+Link: https://store.steampowered.com/app/4578730
+==================================================
+
+==================================================
+Name: Rogue Space Convoy
+Release Date: Dec 31, 2026
+Price: $7.79 (-40%, was $12.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5068000
+==================================================
+
+==================================================
+Name: Journey to the Planet Neptune
+Release Date: Dec 31, 2026
+Price: $14.99
+Genres: Action, Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/5638250
+==================================================
+
+==================================================
+Name: Best Beast Battle
+Release Date: Dec 31, 2026
+Price: $4.66 (-40%, was $7.77)
+Genres: Action, Casual
+Link: https://store.steampowered.com/app/4945200
+==================================================
+
+==================================================
+Name: Arena 2006
+Release Date: Dec 31, 2026
+Price: $10.04 (-33%, was $14.99)
+Genres: Action, Indie
+Link: https://store.steampowered.com/app/4690270
+==================================================
+
+==================================================
+Name: Iron Lord
+Release Date: Dec 31, 2026
+Price: $8.49 (-15%, was $9.99)
+Genres: Simulation, Strategy
+Link: https://store.steampowered.com/app/5841280
+==================================================
+
+==================================================
+Name: The Far Off Up
+Release Date: Dec 31, 2026
+Price: $3.99 (-20%, was $4.99)
+Genres: Action, Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/5541820
+==================================================
+
+==================================================
+Name: Signal Zero
+Release Date: Dec 31, 2026
+Price: $3.39 (-15%, was $3.99)
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/4639410
+==================================================
+
+==================================================
+Name: Pico Arcade
+Release Date: Dec 31, 2026
+Price: $4.99
+Genres: Action
+Link: https://store.steampowered.com/app/5835070
+==================================================
+
+==================================================
+Name: Ember Drift
+Release Date: Dec 31, 2026
+Price: $4.49 (-10%, was $4.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5660980
+==================================================
+
+==================================================
+Name: First Curse
+Release Date: Dec 31, 2026
+Price: $3.99
+Genres: Adventure, RPG
+Link: https://store.steampowered.com/app/4897820
+==================================================
+
+==================================================
+Name: Total Biology
+Release Date: Dec 31, 2026
+Price: $9.99
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5641480
+==================================================
+
+==================================================
+Name: LifeNook
+Release Date: Dec 31, 2026
+Price: $1.79 (-40%, was $2.99)
+Genres: Casual, RPG, Simulation
+Link: https://store.steampowered.com/app/4645310
+==================================================
+
+==================================================
+Name: Semantichords
+Release Date: Dec 31, 2026
+Price: $3.19 (-20%, was $3.99)
+Genres: Indie
+Link: https://store.steampowered.com/app/3684560
+==================================================
+
+==================================================
+Name: Hentai Tales: Neko Addiction - Please Adopt Me Too Senpai
+Release Date: Dec 31, 2026
+Price: $0.59 (-40%, was $0.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5488210
+==================================================
+
+==================================================
+Name: World of Buh
+Release Date: Dec 31, 2026
+Price: $9.99
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/1970290
+==================================================
+
+==================================================
+Name: 最后防线
+Release Date: Dec 31, 2026
+Price: $1.19 (-11%, was $1.33)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5649280
+==================================================
+
+==================================================
+Name: EVERYONE CHEATS
+Release Date: Dec 31, 2026
+Price: $1.71 (-10%, was $1.90)
+Genres: Action, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5696060
+==================================================
+
