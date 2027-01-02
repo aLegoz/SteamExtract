@@ -141509,3 +141509,222 @@ Genres: Action, Indie
 Link: https://store.steampowered.com/app/5635340
 ==================================================
 
+
+--- Run: 2027-01-02 00:21:33 --- (27 new game(s) found)
+
+==================================================
+Name: Wild Magic
+Release Date: Jan 1, 2027
+Price: Free to Play
+Genres: Action, Indie, Free To Play
+Link: https://store.steampowered.com/app/4783880
+==================================================
+
+==================================================
+Name: Ueru
+Release Date: Jan 1, 2027
+Price: $6.59 (-40%, was $10.99)
+Genres: Adventure, Indie
+Link: https://store.steampowered.com/app/5584590
+==================================================
+
+==================================================
+Name: Housewife Simulator
+Release Date: Jan 1, 2027
+Price: $7.49 (-25%, was $9.99)
+Genres: Casual
+Link: https://store.steampowered.com/app/4561460
+==================================================
+
+==================================================
+Name: CATINZACO
+Release Date: Jan 1, 2027
+Price: $17.99 (-10%, was $19.99)
+Genres: Action, Adventure, Indie, RPG
+Link: https://store.steampowered.com/app/5431370
+==================================================
+
+==================================================
+Name: No Profit Here
+Release Date: Jan 1, 2027
+Price: $4.19 (-40%, was $6.99)
+Genres: Action, Adventure, Indie, Simulation
+Link: https://store.steampowered.com/app/3633230
+==================================================
+
+==================================================
+Name: Blobbardment
+Release Date: Jan 1, 2027
+Price: $5.99 (-40%, was $9.99)
+Genres: Action, Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/5576280
+==================================================
+
+==================================================
+Name: Lewd Manager : World Cup
+Release Date: Jan 1, 2027
+Price: $11.99
+Genres: Casual, Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5791480
+==================================================
+
+==================================================
+Name: Jetsam
+Release Date: Jan 1, 2027
+Price: $7.19 (-10%, was $7.99)
+Genres: Action, Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/5710800
+==================================================
+
+==================================================
+Name: Blunder Begone!
+Release Date: Jan 1, 2027
+Price: $3.99
+Genres: Strategy
+Link: https://store.steampowered.com/app/5794520
+==================================================
+
+==================================================
+Name: Mournhill
+Release Date: Jan 1, 2027
+Price: $5.09 (-15%, was $5.99)
+Genres: Adventure, Casual, Indie
+Link: https://store.steampowered.com/app/5202570
+==================================================
+
+==================================================
+Name: Forge and Empire
+Release Date: Jan 1, 2027
+Price: $4.24 (-15%, was $4.99)
+Genres: Casual, Indie, RPG, Simulation
+Link: https://store.steampowered.com/app/5717460
+==================================================
+
+==================================================
+Name: Hack Protocol
+Release Date: Jan 1, 2027
+Price: $8.09 (-10%, was $8.99)
+Genres: Massively Multiplayer, Simulation
+Link: https://store.steampowered.com/app/4588890
+==================================================
+
+==================================================
+Name: Çiğdem
+Release Date: Jan 1, 2027
+Price: $2.79 (-30%, was $3.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5679500
+==================================================
+
+==================================================
+Name: Spot The Word
+Release Date: Jan 1, 2027
+Price: $1.86 (-25%, was $2.49)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/4033820
+==================================================
+
+==================================================
+Name: Octo Reticula - Desert Mountains
+Release Date: Jan 1, 2027
+Price: Free to Play
+Genres: Casual, Free To Play
+Link: https://store.steampowered.com/app/5590970
+==================================================
+
+==================================================
+Name: A Little Grass on Mars
+Release Date: Jan 1, 2027
+Price: $6.79 (-15%, was $7.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5852230
+==================================================
+
+==================================================
+Name: Freight Empire
+Release Date: Jan 1, 2027
+Price: $16.99 (-15%, was $19.99)
+Genres: Indie, Simulation, Strategy
+Link: https://store.steampowered.com/app/5849740
+==================================================
+
+==================================================
+Name: 1 Billion Pigs
+Release Date: Jan 1, 2027
+Price: $4.99
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5783990
+==================================================
+
+==================================================
+Name: Kiss Me Between Blackouts
+Release Date: Jan 1, 2027
+Price: $4.19 (-40%, was $6.99)
+Genres: Adventure, Simulation
+Link: https://store.steampowered.com/app/5622920
+==================================================
+
+==================================================
+Name: Midnight Monitor: Anomaly Watch
+Release Date: Jan 1, 2027
+Price: $6.99 (-30%, was $9.99)
+Genres: Casual, Indie, Strategy
+Link: https://store.steampowered.com/app/2551780
+==================================================
+
+==================================================
+Name: Pixel Sweep
+Release Date: Jan 1, 2027
+Price: $6.79 (-15%, was $7.99)
+Genres: Casual, Indie, Simulation
+Link: https://store.steampowered.com/app/5619180
+==================================================
+
+==================================================
+Name: Me is What?
+Release Date: Jan 1, 2027
+Price: $5.39 (-10%, was $5.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5597660
+==================================================
+
+==================================================
+Name: Window Washer
+Release Date: Jan 1, 2027
+Price: $2.99 (-40%, was $4.99)
+Genres: Simulation
+Link: https://store.steampowered.com/app/5865520
+==================================================
+
+==================================================
+Name: Boop Squad
+Release Date: Jan 1, 2027
+Price: Free to Play
+Genres: Casual, Indie, Simulation, Free To Play
+Link: https://store.steampowered.com/app/5835230
+==================================================
+
+==================================================
+Name: Gilded Vigil
+Release Date: Jan 1, 2027
+Price: $3.60 (-10%, was $4.00)
+Genres: Action, Adventure, Casual, Indie, RPG
+Link: https://store.steampowered.com/app/5865920
+==================================================
+
+==================================================
+Name: Don't Get Greedy
+Release Date: Jan 1, 2027
+Price: $3.99
+Genres: Casual
+Link: https://store.steampowered.com/app/5849640
+==================================================
+
+==================================================
+Name: HexCorp: Corporate Expansion
+Release Date: Jan 1, 2027
+Price: $3.62
+Genres: Casual
+Link: https://store.steampowered.com/app/5767220
+==================================================
+
