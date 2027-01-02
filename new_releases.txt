@@ -141728,3 +141728,158 @@ Genres: Casual
 Link: https://store.steampowered.com/app/5767220
 ==================================================
 
+
+--- Run: 2027-01-02 07:19:19 --- (19 new game(s) found)
+
+==================================================
+Name: DAYSOWN
+Release Date: Jan 1, 2027
+Price: $11.99 (-20%, was $14.99)
+Genres: Adventure, Indie, Simulation
+Link: https://store.steampowered.com/app/5459930
+==================================================
+
+==================================================
+Name: Dungeon Agents
+Release Date: Jan 1, 2027
+Price: $2.99 (-40%, was $4.99)
+Genres: Action, Adventure, Indie, RPG
+Link: https://store.steampowered.com/app/5845530
+==================================================
+
+==================================================
+Name: Dragon Eggs: Survivors
+Release Date: Jan 1, 2027
+Price: $0.70 (-30%, was $1.00)
+Genres: Action, Adventure, Casual, Indie, RPG
+Link: https://store.steampowered.com/app/4535750
+==================================================
+
+==================================================
+Name: Insane Town
+Release Date: Jan 1, 2027
+Price: Free to Play
+Genres: Action, Indie, Free To Play
+Link: https://store.steampowered.com/app/1605140
+==================================================
+
+==================================================
+Name: 弗朗辛Francine
+Release Date: Jan 1, 2027
+Price: $2.99
+Genres: Casual, Indie, RPG, Simulation, Strategy
+Link: https://store.steampowered.com/app/5607920
+==================================================
+
+==================================================
+Name: Patodromo Quack To A Billion
+Release Date: Jan 1, 2027
+Price: $8.99 (-40%, was $14.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5841580
+==================================================
+
+==================================================
+Name: Paradox Shift
+Release Date: Jan 1, 2027
+Price: $8.49 (-15%, was $9.99)
+Genres: Strategy
+Link: https://store.steampowered.com/app/5628260
+==================================================
+
+==================================================
+Name: Prison Ball 2: Hard Time!
+Release Date: Jan 1, 2027
+Price: $8.99 (-10%, was $9.99)
+Genres: Action, Indie, Sports
+Link: https://store.steampowered.com/app/5409480
+==================================================
+
+==================================================
+Name: RecycleShopECO
+Release Date: Jan 1, 2027
+Price: Free to Play
+Genres: Casual, Indie, Free To Play
+Link: https://store.steampowered.com/app/5110300
+==================================================
+
+==================================================
+Name: CASINO SMASH
+Release Date: Jan 1, 2027
+Price: $6.29 (-10%, was $6.99)
+Genres: Action, Casual, Simulation
+Link: https://store.steampowered.com/app/5858920
+==================================================
+
+==================================================
+Name: Animunch
+Release Date: Jan 1, 2027
+Price: $8.99 (-10%, was $9.99)
+Genres: Casual, Indie
+Link: https://store.steampowered.com/app/5627230
+==================================================
+
+==================================================
+Name: Anima PlayDEX
+Release Date: Jan 1, 2027
+Price: $4.24 (-15%, was $4.99)
+Genres: Action, Casual, Indie, Racing, Sports
+Link: https://store.steampowered.com/app/5190360
+==================================================
+
+==================================================
+Name: Witch Potion Shop
+Release Date: Jan 1, 2027
+Price: $19.99 (-20%, was $24.99)
+Genres: Indie, Simulation
+Link: https://store.steampowered.com/app/5714400
+==================================================
+
+==================================================
+Name: Konbini Shift
+Release Date: Jan 1, 2027
+Price: $6.74 (-25%, was $8.99)
+Genres: Action, Casual, Indie
+Link: https://store.steampowered.com/app/5043370
+==================================================
+
+==================================================
+Name: Chains of Vithra
+Release Date: Jan 1, 2027
+Price: $49.99
+Genres: Adventure, RPG
+Link: https://store.steampowered.com/app/4602110
+==================================================
+
+==================================================
+Name: MK-ULTRA Psychic Defense
+Release Date: Jan 1, 2027
+Price: $3.50 (-50%, was $7.00)
+Genres: Indie, Strategy
+Link: https://store.steampowered.com/app/3121430
+==================================================
+
+==================================================
+Name: That Letter
+Release Date: Jan 1, 2027
+Price: $1.86 (-25%, was $2.49)
+Genres: RPG
+Link: https://store.steampowered.com/app/4841980
+==================================================
+
+==================================================
+Name: Around the World with Seoha
+Release Date: Jan 1, 2027
+Price: $4.99
+Genres: Adventure
+Link: https://store.steampowered.com/app/5678500
+==================================================
+
+==================================================
+Name: ATONEMENT
+Release Date: Jan 1, 2027
+Price: $4.49 (-10%, was $4.99)
+Genres: Action, Adventure, Indie
+Link: https://store.steampowered.com/app/5862550
+==================================================
+
